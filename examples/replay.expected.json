@@ -1,0 +1,19 @@
+{
+  "duplicates": 1,
+  "stale": 1,
+  "messages": 3,
+  "contacts": [
+    {
+      "account": "a",
+      "contact": "buyer07",
+      "seq": 2,
+      "owner": "B"
+    },
+    {
+      "account": "b",
+      "contact": "buyer07",
+      "seq": 1,
+      "owner": "C"
+    }
+  ]
+}

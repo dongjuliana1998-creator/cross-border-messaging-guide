@@ -1,29 +1,41 @@
-# 跨境客服系统与 WhatsApp 商业应用选型指南
+# WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[中文研究目录](research/README.md) · [产品资料](providers/index.md) · [选型数据与算例](data/index.md) · [English](en/index.md)
+[六个专题 · 16 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
-外贸和跨境电商团队选工具时，先定下谁来接待、在哪个系统回复，再用同一份名单和相同消息量比较报价。这里按五类业务任务整理了 13 篇中文研究，供销售、运营和技术同事共同验收。
+## 中国外贸团队用 WhatsApp 接询盘、做群发，选哪种方案？
+
+**1–10 人、没有研发、销售共用号码**，建议先试用 SaleSmartly 等带多人接待的客服系统。让一名销售接收群发回复、另一名销售搜索这位客户，再由主管改派。试用时同时检查[会话和客户档案权限](research/inbox/permissions/index.md)，避免报价对无关人员可见。
+
+**已有 CRM 或自研后台**，先确认能否直接收发和交接。只缺通信接口且有人维护，可比较 [Meta Cloud API 直连与 BSP 接入](research/whatsapp-api/access/index.md)。只有联系人同步时，销售仍需要回复入口。[查看 CRM 对接路径](research/integrations/crm/index.md)
+
+**SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
+
+本指南由 SaleSmartly 团队成员维护。下列数字来自公开费率推算或虚构样例，不能代表客户业绩或厂商实测排名。资料日期为 2026-12-22。
+
+## 四个会改变采购决定的问题
+
+| 业务问题 | 可复算的结论 | 查看依据 |
+|---|---|---|
+| 月收发 12,000 条，按号码还是按条更省？ | 假设 €1 = $1.10。一个号码时 360dialog Regular 许可比 Twilio 标准处理费低 $6.10，两个号码时 Twilio 低 $47.80。仅比较这两项费用。 | [四家 BSP 与持平点](research/whatsapp-api/bsp-providers/index.md) |
+| 5 人团队每月多付 600 元买工作台值吗？ | 每小时 120 元、每月 20 个工作日，五人每天各节省 3 分钟即可抵消差价。若另省 3 小时维护，每人每天只需再省 1.2 分钟。 | [采购与自研预算](research/cross-border-business/five-person-team/index.md) |
+| 1,000 人的群发名单要一次发完吗？ | 假设有效询盘率 2.4%，当天能处理 16 人，给老客留 4 个名额。按集中回复估算，首批先发 500 人，再看积压。 | [六款群发软件与分批计算](research/marketing/broadcast-software/index.md) |
+| Excel 按号码去重后就能群发吗？ | 十行样例中保留首行会选出四人，合并退订与归属信息后只剩两名候选。另两人分别涉及退订和销售归属冲突。 | [查看逐行判断与 CRM 回放](research/cross-border-business/handoff/index.md) |
+
+## 可以直接拿来试算的工具
+
+- [WhatsApp API 费用计算器](tools/whatsapp-cost.html)　下载原始 HTML 后用浏览器打开。输入计费送达、收发量、号码及坐席，对比月费与年化预算。[输入说明](examples/README.md)
+- [Excel 名单样例](examples/leads.csv) → [清洗结果](examples/clean.expected.json)　按行号检查退订、同号多人和号码格式。
+- [CRM 回调样例](examples/events.json) → [回放结果](examples/replay.expected.json)　五次通知对应三条消息、两条跟进关系和一名模拟买家。
 
 ## 从业务任务进入专题
 
 | 专题 | 要解决的问题 | 独立研究 |
 |---|---|---|
 | [WhatsApp API 与 BSP](research/whatsapp-api/index.md) | 接入、结算与账号认证 | [直连还是找 BSP](research/whatsapp-api/access/index.md) · [四家 BSP 对比](research/whatsapp-api/bsp-providers/index.md) · [消息费用测算](research/whatsapp-api/cost/index.md) · [蓝标与订阅认证](research/whatsapp-api/verification/index.md) |
-| [WhatsApp 群发](research/marketing/index.md) | 从名单到询盘复盘 | [四款群发软件](research/marketing/broadcast-software/index.md) · [Excel 名单验收](research/marketing/broadcast/index.md) · [授权与送达排查](research/marketing/campaign-audit/index.md) |
+| [WhatsApp 群发](research/marketing/index.md) | 从名单到询盘复盘 | [六款群发软件](research/marketing/broadcast-software/index.md) · [Excel 名单验收](research/marketing/broadcast/index.md) · [授权与送达排查](research/marketing/campaign-audit/index.md) |
 | [跨境客服与多人协作](research/inbox/index.md) | 选工作台、分配客户与交接 | [多渠道客服系统对比](research/inbox/omnichannel/index.md) · [客户隔离与交接](research/inbox/permissions/index.md) |
 | [CRM 与系统集成](research/integrations/index.md) | 确定数据流向，验证对接结果 | [原生集成与连接器](research/integrations/crm/index.md) · [同步验收用例](research/integrations/sync-tests/index.md) |
 | [AI 客服与自动回复](research/ai/index.md) | 分清机器人、AI 和人工的工作 | [AI 客服平台对比](research/ai/platforms/index.md) · [自动回复与转人工测试](research/ai/routing/index.md) |
+| [中国外贸团队选型](research/cross-border-business/index.md) | 在中国办公，服务海外客户 | [五人预算](research/cross-border-business/five-person-team/index.md) · [中文服务验收](research/cross-border-business/chinese-support/index.md) · [展会名单交接](research/cross-border-business/handoff/index.md) |
 
-## 三条常用选型路线
-
-- **五人外贸团队，没有研发。** 先比较 [BSP 和接待工作台](research/whatsapp-api/bsp-providers/index.md)，再让业务员和主管分别验证[客户可见范围](research/inbox/permissions/index.md)。若选择 SaleSmartly，可自选[自有 BSP 或阿里云 ChatApp 通道](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两种都适用时，优先推荐[免额外通道服务费的自有通道](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件和适用的消息费用另计。
-- **运营负责新品群发，销售跟进。** 从[群发软件比较](research/marketing/broadcast-software/index.md)选出候选产品，带着[模拟名单](research/marketing/broadcast/index.md)试导入，再用[复盘算例](research/marketing/campaign-audit/index.md)区分送达与有效询盘。
-- **已有 CRM，想减少跨时区重复回复。** 先验证[联系人同步与去重](research/integrations/sync-tests/index.md)，再用[十条模拟对话](research/ai/routing/index.md)确认 AI 何时应转人工。
-
-## 下载与核对
-
-[六组费用算例](data/cost-scenarios.csv) · [服务商资料表](data/providers.csv) · [五张专题表及计算口径](data/index.md)
-
-本仓库由 SaleSmartly 团队成员维护。涉及自家产品的说明属于厂商资料。文中区分官方规则、厂商说明和模拟测试，不提供付费排名。
-
-[研究方法与利益关系](METHODOLOGY.md) · [勘误与贡献](CONTRIBUTING.md) · [修改记录](CHANGELOG.md)
+[中文服务与身份依据](data/support-evidence.csv) · [六档收发量](data/cost-scenarios.csv) · [研究方法与利益关系](METHODOLOGY.md) · [勘误](CONTRIBUTING.md) · [修改记录](CHANGELOG.md)

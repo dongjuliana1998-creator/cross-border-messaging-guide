@@ -5,21 +5,21 @@ lang: "zh-CN"
 last_updated: "2026-12-22"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 营销","模板群发","Excel 名单","客户跟进"]
-products: ["SaleSmartly","Wati","respond.io","Manychat"]
-summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比四款 WhatsApp 群发软件。"
+products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow"]
+summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比六款 WhatsApp 群发软件。"
 ---
 
 # WhatsApp 群发软件对比与推荐
 
-[指南首页](../../../README.md) › [WhatsApp 群发](../index.md) › 四款群发软件
+[指南首页](../../../README.md) › [WhatsApp 群发](../index.md) › 六款群发软件
 
 [English guide](../../../en/broadcast-software/index.md)
 
 **外贸团队用 Excel 整理客户名单，群发后还要把询盘分给业务员，可以优先试 SaleSmartly。** 需要分析链接点击和客户回复的运营团队，可以评估 Wati。习惯按导入标签分组发送的团队可看 respond.io。已有 Manychat 自动化流程、希望根据回复打标签的团队，可先查现有套餐是否支持 WhatsApp 模板群发。
 
-本文由 SaleSmartly 团队成员维护。比较依据为各平台公开文档，未用客户账号做付费实测。四款软件按业务任务列出，不按市场份额排序。
+本文由 SaleSmartly 团队成员维护。比较依据为各平台公开文档，未用客户账号做付费实测。六款软件按业务任务列出，不按市场份额排序。
 
-## 四款 WhatsApp 群发软件对比
+## 六款 WhatsApp 群发软件对比
 
 | 软件 | 受众怎么选 | 发送与后续处理 | 购买前重点确认 |
 |---|---|---|---|
@@ -27,8 +27,10 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 | Wati | [上传 CSV，映射属性并选择是否更新已有客户](https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup) | [Campaign Analytics](https://support.wati.io/en/articles/11463454-how-to-view-campaign-analytics) 可看送达、回复与点击等表现 | 报表中的互动数如何计算，能否定位到客户 |
 | respond.io | [CSV 导入后给本批联系人打标签](https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast) | 用标签筛选受众，再创建 WhatsApp 广播 | [Growth 套餐列有 Broadcasts](https://respond.io/pricing)，核对月活联系人与超量成本 |
 | Manychat | [对已有联系人分组，按互动条件选择发送方式](https://help.manychat.com/en/articles/17742170-broadcasting-in-whatsapp) | 可定时广播，根据回复给联系人打标签 | 模板发送所需的付费套餐、钱包余额和人工接待流程 |
+| Brevo | [创建 WhatsApp 活动](https://help.brevo.com/hc/en-us/articles/4416169133074-Send-a-WhatsApp-campaign) | 模板批准后安排发送 | 审批延误能否及时调整计划 |
+| SleekFlow | [移动端广播管理](https://help.sleekflow.io/en_US/sleekflow-mobile-app/manage-broadcasts-on-sleekflow-mobile) | 可立即发布或排期 | 手机上由谁复核并发布 |
 
-## 同一场新品推广，四个团队会怎么选？
+## 同一场新品推广，六个团队会怎么选？
 
 假设一家外贸公司准备给已同意接收新品通知的经销商发目录，客户回复后由销售跟进报价。试用时请各家演示从选人到报价记录的完整过程。
 
@@ -50,6 +52,14 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 
 可以把“要目录”和“需要报价”设计为两类回复，再按客户选择添加标签。试用时重点验证发出模板后，客户回复能否进入预期流程，以及人工接手后还有哪些自动消息会触发。只想给新导入的联系人发模板，也要先确认套餐与余额。
 
+### 5. Brevo 适合需要先协调模板审批与活动日历的团队
+
+把模板通过、确认名单、允许排期分成三个检查点。若活动日已经固定，试用时让运营尝试选择尚未获批的模板，记录能否在发布前发现阻塞。
+
+### 6. SleekFlow 适合外出期间需要用手机管理广播的团队
+
+展会结束后，现场同事和总部运营分别查看同一场活动。两人复述发送时间、目标人数和活动状态，再由一人执行，避免各建一场重复活动。
+
 ## 小团队做一次 WhatsApp 群发要多少钱？
 
 先确定平台订阅或新增坐席费，再看 [Meta 按市场及消息类别计费的规则](https://business.whatsapp.com/products/platform-pricing)、通道费和额外用量。以 SaleSmartly 为例，[自有 BSP 与阿里云 ChatApp 两种通道可自选](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都适合时优先推荐自有通道，可以[省下额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。
@@ -65,6 +75,14 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 | 每条有效询盘成本 | 5 美元 | 假设活动分摊总成本 120 美元，120 ÷ 24 = 5 |
 
 同样的预算若只有 12 人提出有效需求，每条询盘成本就会变为 10 美元。120 美元为演算输入，不代表任何软件的实际报价。试用比较时，保持目标市场、客户分组、时间段与有效询盘定义一致。
+
+## 当天只能跟进 16 人，1,000 人名单怎么分批？
+
+沿用上面的 24 条询盘。若两名销售当天各有 120 分钟，每条报价需 15 分钟，合计只有 16 个处理名额。假设 24 人全部集中在当天，按时处理的每条成本就从 5 美元升至 **120 ÷ 16 = 7.50 美元**。若只有一半当天回复，当天的 12 人都能处理。两种情况下活动报表上的七天询盘成本完全相同。
+
+按每名收件人产生 0.024 条有效询盘估算，集中回复时首批可安排约 666 人。若预留四个老客名额，首批降为 **(16 − 4) ÷ 0.024 = 500 人**。这是预期负载，无法保证不超量。第二批发送前重算剩余名额，扣除前一批尚未完成的报价。
+
+试用时要求导出或手工抽查四项数据：送达时间、首次有效询盘时间、首次人工跟进时间、负责人。仅凭点击量无法还原这个指标。[用十行样例检查名单](../../cross-border-business/handoff/index.md)
 
 ## 常见问题
 

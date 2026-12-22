@@ -58,10 +58,13 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 ## 延伸阅读
 
-[四款群发软件](../broadcast-software/index.md) · [授权与送达排查](../campaign-audit/index.md)
+[六款群发软件](../broadcast-software/index.md) · [授权与送达排查](../campaign-audit/index.md)
 
 产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [respond.io](../../../providers/respond-io/index.md)
 
 [WhatsApp 群发专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[十行名单与冲突处理](../../../research/cross-border-business/handoff/index.md)

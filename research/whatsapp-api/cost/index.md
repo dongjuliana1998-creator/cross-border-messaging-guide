@@ -63,3 +63,6 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 [WhatsApp API 与 BSP 专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[离线试算与计费送达示例](../../../examples/README.md)

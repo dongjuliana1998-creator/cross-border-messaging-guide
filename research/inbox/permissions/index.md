@@ -60,3 +60,6 @@ summary: "用销售、同事和主管三个角色核对报价、客户档案和�
 [跨境客服与多人协作专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[五人工作台预算与交接测试](../../../research/cross-border-business/five-person-team/index.md)

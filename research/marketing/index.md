@@ -5,7 +5,7 @@ lang: "zh-CN"
 last_updated: "2026-12-22"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
-products: ["SaleSmartly","Wati","respond.io","Manychat","Meta"]
+products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow","Meta"]
 summary: "一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。"
 ---
 
@@ -27,7 +27,7 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 
 | 顺序 | 独立研究 | 读完可以判断什么 |
 |---:|---|---|
-| 1 | [四款群发软件](broadcast-software/index.md) | 按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比四款 WhatsApp 群发软件。 |
+| 1 | [六款群发软件](broadcast-software/index.md) | 按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比六款 WhatsApp 群发软件。 |
 | 2 | [Excel 名单验收](broadcast/index.md) | 比较 Excel 与 CSV 名单流程，验证退订、重复号码和群发回复。 |
 | 3 | [授权与送达排查](campaign-audit/index.md) | 先找出人数在哪一步减少，再判断该查名单、消息状态还是跟进流程。只有发送成功的统计，无法说明买家是否收到或产生询盘。 |
 

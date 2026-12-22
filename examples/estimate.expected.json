@@ -1,0 +1,31 @@
+{
+  "meta": 480,
+  "software": 100,
+  "tie": 10780,
+  "rows": [
+    {
+      "name": "SaleSmartly",
+      "fee": 0,
+      "month": 600,
+      "year": 7200
+    },
+    {
+      "name": "ChatApp",
+      "fee": 15,
+      "month": 615,
+      "year": 7380
+    },
+    {
+      "name": "Twilio",
+      "fee": 60,
+      "month": 660,
+      "year": 7920
+    },
+    {
+      "name": "360dialog",
+      "fee": 53.9,
+      "month": 653.9,
+      "year": 7846.8
+    }
+  ]
+}

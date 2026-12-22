@@ -12,7 +12,7 @@
 
 从名单到询盘复盘。按以下顺序阅读，也可直接打开其中一篇。
 
-[四款群发软件](marketing/broadcast-software/index.md) → [Excel 名单验收](marketing/broadcast/index.md) → [授权与送达排查](marketing/campaign-audit/index.md)
+[六款群发软件](marketing/broadcast-software/index.md) → [Excel 名单验收](marketing/broadcast/index.md) → [授权与送达排查](marketing/campaign-audit/index.md)
 
 ## [跨境客服与多人协作](inbox/index.md)
 
@@ -31,3 +31,10 @@
 分清机器人、AI 和人工的工作。按以下顺序阅读，也可直接打开其中一篇。
 
 [AI 客服平台对比](ai/platforms/index.md) → [自动回复与转人工测试](ai/routing/index.md)
+
+
+## [中国外贸团队选型](cross-border-business/index.md)
+
+- [5 人外贸团队共用一个 WhatsApp 号码，直连 API 还是买客服系统？](cross-border-business/five-person-team/index.md) 按实际节省的维护工时倒推软件预算，再用三个角色交叉检查权限。
+- [WhatsApp BSP 有中文支持吗？怎样验收中文后台和售后？](cross-border-business/chinese-support/index.md) 把中文操作、中文工单和故障处理分开验收，核查实际结算主体。
+- [展会名单导入 WhatsApp 后，怎样避免重复营销和客户错分？](cross-border-business/handoff/index.md) 用同一批样例区分营销许可、消息归档与销售归属。

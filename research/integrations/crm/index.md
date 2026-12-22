@@ -67,3 +67,6 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 [CRM 与系统集成专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[同一买家联系两个账号的回放](../../../research/cross-border-business/handoff/index.md)

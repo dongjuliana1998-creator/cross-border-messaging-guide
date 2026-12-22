@@ -1,0 +1,54 @@
+{
+  "input": 10,
+  "hold": false,
+  "candidates": 2,
+  "results": [
+    {
+      "ids": [
+        "L08"
+      ],
+      "reason": "format",
+      "block": false
+    },
+    {
+      "ids": [
+        "L09"
+      ],
+      "reason": "format",
+      "block": false
+    },
+    {
+      "ids": [
+        "L01",
+        "L02"
+      ],
+      "reason": "opt-out"
+    },
+    {
+      "ids": [
+        "L03",
+        "L04"
+      ],
+      "reason": "owner-review"
+    },
+    {
+      "ids": [
+        "L05",
+        "L06"
+      ],
+      "reason": "candidate"
+    },
+    {
+      "ids": [
+        "L07"
+      ],
+      "reason": "consent-review"
+    },
+    {
+      "ids": [
+        "L10"
+      ],
+      "reason": "candidate"
+    }
+  ]
+}

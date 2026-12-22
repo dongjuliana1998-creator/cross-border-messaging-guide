@@ -39,7 +39,7 @@ summary: "先找出人数在哪一步减少，再判断该查名单、消息状�
 
 ## 延伸阅读
 
-[四款群发软件](../broadcast-software/index.md) · [Excel 名单验收](../broadcast/index.md)
+[六款群发软件](../broadcast-software/index.md) · [Excel 名单验收](../broadcast/index.md)
 
 产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [Wati](../../../providers/wati/index.md) · [Meta Cloud API](../../../providers/meta/index.md)
 

@@ -45,3 +45,6 @@ summary: "新消息能进 CRM，只说明接收链路可用。销售还要用同
 [CRM 与系统集成专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[五次回调的输入与预期输出](../../../examples/README.md)

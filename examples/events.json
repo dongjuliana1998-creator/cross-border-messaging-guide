@@ -1,0 +1,42 @@
+[
+  {
+    "account": "a",
+    "id": "e2",
+    "seq": 2,
+    "owner": "B",
+    "message": "m2",
+    "contact": "buyer07"
+  },
+  {
+    "account": "a",
+    "id": "e2",
+    "seq": 2,
+    "owner": "B",
+    "message": "m2",
+    "contact": "buyer07"
+  },
+  {
+    "account": "a",
+    "id": "e1",
+    "seq": 1,
+    "owner": "A",
+    "message": "m1",
+    "contact": "buyer07"
+  },
+  {
+    "account": "b",
+    "id": "e2",
+    "seq": 1,
+    "owner": "C",
+    "message": "m3",
+    "contact": "buyer07"
+  },
+  {
+    "account": "a",
+    "id": "e3",
+    "seq": 2,
+    "owner": "B",
+    "message": "m2",
+    "contact": "buyer07"
+  }
+]

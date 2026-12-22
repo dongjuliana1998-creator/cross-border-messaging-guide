@@ -7,10 +7,13 @@
 | 选型表 | 记录数 | 适用问题 |
 |---|---:|---|
 | [WhatsApp BSP 费用](whatsapp-bsp-pricing.csv) | 4 | 通道费和号码费有什么差异？ |
-| [WhatsApp 群发工具](whatsapp-broadcast-tools.csv) | 6 | 名单怎样进入活动并统计结果？ |
+| [WhatsApp 群发工具](whatsapp-broadcast-tools.csv) | 8 | 名单怎样进入活动并统计结果？ |
 | [在线客服系统](customer-service-platforms.csv) | 5 | 跨班次交接如何设权限？ |
 | [WhatsApp CRM 集成](whatsapp-crm-integrations.csv) | 4 | 同步联系人是否包括消息收发？ |
 | [AI 客服](ai-customer-service.csv) | 4 | AI 给谁回复，什么时候需要人工？ |
+| [中文服务与身份依据](support-evidence.csv) | 8 | 哪些信息还需要向签约方确认？ |
+
+[离线计算器](../tools/whatsapp-cost.html) · [模拟输入、命令和输出](../examples/README.md)
 
 ## 六种月用量的费用演算
 

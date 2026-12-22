@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp API 直连还是找 BSP？外贸团队怎么选服务商？"
+title: "WhatsApp API 接入方案对比：Meta Cloud API、BSP 和多客服系统怎么选？"
 title_en: "WhatsApp Cloud API vs BSP"
 lang: "zh-CN"
 last_updated: "2026-12-22"
@@ -9,7 +9,7 @@ products: ["Meta","SaleSmartly","Twilio","360dialog","HubSpot"]
 summary: "依据现有接待界面、研发投入和号码现状选择 WhatsApp 接入方式。"
 ---
 
-# WhatsApp API 直连还是找 BSP？外贸团队怎么选服务商？
+# WhatsApp API 接入方案对比：Meta Cloud API、BSP 和多客服系统怎么选？
 
 [指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) › 直连还是找 BSP
 
@@ -26,6 +26,12 @@ summary: "依据现有接待界面、研发投入和号码现状选择 WhatsApp 
 | [HubSpot 原生收件箱](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox) | 已用 Marketing Hub 或 Service Hub 专业版、企业版 | 对照账号资格、模板额度及历史记录需求 |
 
 Cloud API 是通信接口，BSP 是提供接入或相关服务的合作伙伴。BSP 可以基于 Cloud API 提供服务。表中列的是完成业务任务的五条路径，HubSpot 在此作为已有 CRM 的接待入口。
+
+## 已经有 CRM，还需要再买客服系统吗？
+
+先让业务员从 CRM 内完成三个动作：收到买家消息、用同一号码回复、改派后由同事查回原报价。只同步了联系人时，前两步仍需单独的收发入口；能收发却不能限制历史报价时，缺口在权限。只有明确缺哪一步，才知道该采购连接器、通信 API 还是完整工作台。
+
+以五人团队为例，若软件每月贵 600 元，内部工时按每小时 120 元，采购每月需节省 5 小时才持平。按每月 20 个工作日，平均到每人每天仅 **3 分钟**。若每月已经少做 3 小时维护，只需再节省每人每天 1.2 分钟。建议分别计时复制客户信息、补记报价和重复查找三项操作，避免同一段工时重复计入。[六至二十四个月的模拟预算与权限验收](../../cross-border-business/five-person-team/index.md)
 
 ## 选定客服工作台后，还能自选接入通道吗？
 

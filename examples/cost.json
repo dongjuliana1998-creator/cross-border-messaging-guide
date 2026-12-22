@@ -1,0 +1,14 @@
+{
+  "sent": 10000,
+  "inbound": 2000,
+  "billable": 9600,
+  "numbers": 1,
+  "seats": 5,
+  "included": 3,
+  "rate": 0.05,
+  "fx": 1.1,
+  "plan": 80,
+  "extra": 10,
+  "other": 20,
+  "chatApp": 15
+}

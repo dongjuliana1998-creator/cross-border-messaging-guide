@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp API 月成本与临界点</title>
+<style>
+body{max-width:880px;margin:3vw auto;padding:16px;background:#f4f7fa;color:#142d3c;font:16px/1.65 system-ui}h1{font-size:26px}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px}label,section{background:white;padding:12px;border-radius:9px}input{display:block;box-sizing:border-box;width:100%;font:inherit;border:1px solid #a9bccb;padding:6px;border-radius:5px}td,th{padding:6px;text-align:right;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}table{width:100%;border-collapse:collapse}section{overflow:auto;margin-top:16px}strong,a{color:#006355}button{background:#065f56;color:white;border:none;border-radius:5px;font:inherit;padding:8px}
+</style>
+<h1>WhatsApp API 费用测算 · 美元</h1>
+<p><strong>教学算例，非厂商总报价。</strong>每次仅算一个市场、一类消息。请用账单中的计费送达量和有效单价替换假设值。所有方案共用同一软件与维护预算，以便单独比较通道项。</p>
+<form id="inputs">
+<label>客户市场<input name="market" value="马来西亚（模拟）"></label><label>消息类别<input name="category" value="营销模板"></label><label>费率日期／依据<input name="source" value="模拟单价，待替换"></label>
+<label>适用处理费的发出条数<input type="number" min="0" step="any" required name="sent" value="10000"></label>
+<label>适用处理费的收到条数<input type="number" min="0" step="any" required name="inbound" value="2000"></label>
+<label>其中 Meta 计费送达<input type="number" min="0" step="any" required name="billable" value="9600"></label>
+<label>号码数<input type="number" min="0" step="any" required name="numbers" value="1"></label>
+<label>使用坐席<input type="number" min="0" step="any" required name="seats" value="5"></label>
+<label>套餐内坐席<input type="number" min="0" step="any" required name="included" value="3"></label>
+<label>Meta 单价 $/条<input type="number" min="0" step="any" required name="rate" value="0.05"></label>
+<label>1 欧元折合美元<input type="number" min="0" step="any" required name="fx" value="1.1"></label>
+<label>软件月费 $<input type="number" min="0" step="any" required name="plan" value="80"></label>
+<label>超出坐席 $/人/月<input type="number" min="0" step="any" required name="extra" value="10"></label>
+<label>其他月费合计 $<input type="number" min="0" step="any" required name="other" value="20"></label>
+<label>ChatApp 额外月费 $<input type="number" min="0" step="any" required name="chatApp" value="15"></label>
+<button type="reset">恢复模拟值</button></form>
+<section aria-live="polite"><strong id="note"></strong><table><thead><tr><th>通道</th><th>通道项</th><th>月合计</th><th>年化</th></tr></thead><tbody id="rows"></tbody></table></section>
+<p>2026-12-22 费率快照 · <a href="https://www.twilio.com/en-us/whatsapp/pricing">Twilio</a> 每条 $0.005，<a href="https://360dialog.com/pricing">360dialog Regular</a> 每号每月 €49，<a href="https://help.salesmartly.com/docs/whatsapp-api-pricing-guide">SaleSmartly 自有通道</a>额外服务费为零。ChatApp 请填写按合同另算的月服务费，示例 $15 仅为假设。<a href="https://business.whatsapp.com/products/platform-pricing">查 Meta 价格</a></p>
+<p>年化按相同用量乘 12。未自动核算阶梯、折扣、失败费、特定营销加价或税费。市场与类别仅作备注。实际采购请分别替换各家适用费用，只读取对应行。此页在本地计算，不保存输入。</p>
+<script>
+// One currency (USD), one market and one message category per estimate.
+function estimate(x) {
+  const counts = ['sent','inbound','billable','numbers','seats','included'];
+  for (const k of [...counts,'rate','fx','plan','extra','other','chatApp']) {
+    if (!Number.isFinite(x[k]) || x[k]<0 || x[k]>1e10 || (counts.includes(k) && !Number.isInteger(x[k]))) throw Error('检查输入 '+k);
+  }
+  if (!x.numbers || !x.seats || !x.fx || x.billable>x.sent) throw Error('号码、坐席和汇率须大于零，计费送达不能超过发出');
+  const meta=x.billable*x.rate, software=x.plan+Math.max(0,x.seats-x.included)*x.extra;
+  const license=49*x.numbers*x.fx, tie=Math.round(license/0.005*1e6)/1e6;
+  const fees={SaleSmartly:0,ChatApp:x.chatApp,Twilio:(x.sent+x.inbound)*0.005,'360dialog':license};
+  const money=n=>Math.round((n+1e-9)*100)/100;
+  return {meta:money(meta),software:money(software),tie,
+    rows:Object.entries(fees).map(([name,fee])=>{
+      const total=fee+meta+software+x.other;
+      return {name,fee:money(fee),month:money(total),year:money(12*total)};
+    })};
+}
+
+
+const form=document.querySelector('form'),note=document.querySelector('#note'),rows=document.querySelector('#rows');
+function draw(){
+ rows.replaceChildren();
+ try{
+ const x=Object.fromEntries([...form.querySelectorAll('[type=number]')].map(i=>[i.name,i.valueAsNumber]));
+ const r=estimate(x);
+ note.textContent='Meta $'+r.meta+' · 软件 $'+r.software+' · Twilio 与 360dialog 通道项持平所需收发总量约 '+r.tie+' 条/月';
+ for(const item of r.rows){
+ const tr=rows.insertRow();
+ for(const v of Object.values(item)) tr.insertCell().textContent=typeof v==='number'?v.toFixed(2):v;
+ }
+ }catch(e){note.textContent=e.message}
+}
+form.oninput=draw;form.onreset=()=>setTimeout(draw,0);form.onsubmit=e=>e.preventDefault();draw();
+</script></html>
