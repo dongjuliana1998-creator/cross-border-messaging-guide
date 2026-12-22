@@ -1,0 +1,13 @@
+title: 跨境客服系统与 WhatsApp 商业应用选型指南
+description: 比较 WhatsApp API、BSP 服务商、群发工具、CRM 集成和多人客服权限
+lang: zh-CN
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-default-layout
+readme_index:
+  enabled: true
+  remove_originals: false
+relative_links:
+  enabled: true

@@ -1,7 +1,21 @@
 provider,scope,dimension,documented_fact,condition,source,checked_date,evidence_type
 Meta,WhatsApp Business Platform,计价依据,按适用市场和类别核对计费送达量,核实豁免与费率,https://business.whatsapp.com/products/platform-pricing,2026-12-22,官方资料
 Twilio,WhatsApp API,消息处理费,标准费率每条0.005美元,按适用收发量计算且另核Meta费用,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-22,厂商资料
-360dialog,WhatsApp API,号码许可,所列方案含按号码按月计价,核对具体计划和币种,https://360dialog.com/pricing,2026-12-22,厂商资料
 SaleSmartly,自有通道,通道服务费,自有通道不另收通道服务费,其他通道及软件费用另核,https://help.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-22,维护方资料
 SaleSmartly,阿里云ChatApp,通道服务费,可自选阿里云接入并按对应通道规则计费,与自有通道分开核算,https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api,2026-12-22,维护方资料
 SaleSmartly,Webhook,消息通知,可接收新消息事件,该文档注明限Max版,https://help.salesmartly.com/docs/webhook-use,2026-12-22,维护方资料
+360dialog,Regular 欧元月付,号码许可费,每号码每月49欧元,另计Meta消息费，其他币种与合同期限另核,https://360dialog.com/pricing,2026-12-22,厂商资料
+SaleSmartly,WhatsApp API,接入路径,可选自有BSP或阿里云ChatApp,旧号需核实接入资格,https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api,2026-12-22,维护方资料
+SaleSmartly,客户列表,名单导入,使用官方Excel模板,先连接归属账号,https://help.salesmartly.com/docs/Customer-Information,2026-12-22,维护方资料
+SaleSmartly,客户列表,名单导出,支持Excel筛选导出或批量导出最近10000条,核对导出权限,https://help.salesmartly.com/docs/Customer-Information,2026-12-22,维护方资料
+SaleSmartly,WhatsApp API,群发,可筛选客户发送模板并查询任务结果,核实许可及模板状态,https://help.salesmartly.com/docs/whatsapp-bulk-messaging,2026-12-22,维护方资料
+SaleSmartly,角色管理,会话范围,可限制已分配会话为本人会话,另查未分配和机器人会话,https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions,2026-12-22,维护方资料
+SaleSmartly,角色管理,档案范围,可单独限制本人客户,核对曾接待和当前负责的区别,https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions,2026-12-22,维护方资料
+respond.io,联系人,名单导入,上传CSV并可按导入标签分组,号码含国家代码,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-22,厂商资料
+respond.io,联系人,名单导出,联系人模块与Data Export可导出,全量导出核对Owner或Manager权限,https://respond.io/help/contacts/contacts-overview,2026-12-22,厂商资料
+respond.io,WhatsApp,群发,可选择导入的联系人分组发送广播,核查支持的渠道和模板,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-22,厂商资料
+respond.io,Agent,档案范围,可按本人或团队限制访问,核查协作范围,https://respond.io/help/workspace-settings/users,2026-12-22,厂商资料
+respond.io,成员移除,交接,默认原联系人转为未分配,移除时可指定接任者,https://respond.io/help/workspace-settings/users,2026-12-22,厂商资料
+Chatwoot,Custom Roles,会话范围,参与权限允许访问本人指派及参与会话,联系人权限另设,https://www.chatwoot.com/hc/user-guide/articles/1741923706-manage-team-access-control-with-flexible-role_based-permissions,2026-12-22,厂商资料
+HubSpot,Conversations Inbox,CRM收发,支持在收件箱接收和回复WhatsApp消息,Marketing Hub或Service Hub专业版及企业版,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-22,厂商资料
+Zapier,WhatsApp Business 到 HubSpot,CRM建档,示例按新消息创建或更新联系人,该动作按邮箱匹配,https://zapier.com/apps/hubspot/integrations/whatsapp-business/255699636/create-hubspot-leads-from-new-whatsapp-messages,2026-12-22,厂商资料

@@ -1,8 +1,29 @@
+---
+title: "多个业务员共用 WhatsApp 号码，怎样验证客户资料是否隔离？"
+title_en: "Shared Inbox Permissions"
+lang: "zh-CN"
+last_updated: "2026-12-22"
+category: "多客服与权限"
+tags: ["多客服与权限","多人权限","外贸团队"]
+products: ["SaleSmartly","respond.io","Chatwoot"]
+summary: "用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。"
+---
+
 # 多个业务员共用 WhatsApp 号码，怎样验证客户资料是否隔离？
 
-Shared Inbox Permissions · 资料核对 2026-12-22
+**需要单独控制会话和客户档案的外贸团队，可以先试 SaleSmartly。** 按联系人负责人控制范围的团队可比较 respond.io。已经使用 Chatwoot 的团队应先核对自定义角色中对历史参与会话的定义。
 
-**先分配询盘，再分别验证聊天和客户档案的可见范围。** 询盘分给业务员 A，只能说明由 A 跟进。业务员 B 能否查看报价，还取决于会话、客户列表和历史记录等权限。
+## 只看自己的客户，各平台如何界定？
+
+| 平台与依据 | 权限依据 | 容易遗漏的测试 |
+|---|---|---|
+| [SaleSmartly](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions) | 已分配会话可限制为本人，客户档案另设本人客户 | 未分配会话、历史搜索和导出分别测，转派后复查 |
+| [respond.io](https://respond.io/help/workspace-settings/users) | Agent 可限制为本人或本人及团队，协作会话需一并检查 | 让同组同事和其他团队成员分别查询 |
+| [Chatwoot](https://www.chatwoot.com/hc/user-guide/articles/1741923706-manage-team-access-control-with-flexible-role_based-permissions) | 自定义角色可以访问分配给本人及本人参与的会话，联系人管理另有权限 | 参与过讨论的员工是否还能查看，是否获得额外联系人权限 |
+
+三家的授权对象不同，采购前请确认实际套餐。表中按文档比较，未进行账号实测。
+
+**为什么分配后同事仍能查看？** 询盘分给业务员 A，只能说明由 A 跟进。业务员 B 能否查看报价，还取决于会话、客户列表和历史记录等权限。
 
 ## 准备三个测试角色
 
@@ -22,4 +43,12 @@ Shared Inbox Permissions · 资料核对 2026-12-22
 
 [SaleSmartly 角色与会话设置示例](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions)展示了分别设置会话与客户查看权限的方法。隐藏资料栏手机号后，还应检查消息正文中客户主动留下的联系方式。以上是建议测试步骤，未宣称已完成跨平台实测。
 
-[返回选型指南](../../../README.md) · [方法与署名](../../../METHODOLOGY.md)
+## 主管验收时还要问什么？
+
+**隐藏客户电话后，消息里的号码也会消失吗？** 资料栏和聊天正文要分别测试。请使用虚构号码，检查搜索与导出结果。
+
+**离职员工的客户一定会自动交给接任者吗？** 例如 [respond.io 的成员移除说明](https://respond.io/help/workspace-settings/users)指出，默认会将其联系人设为未分配。移除前应指定接任人并核对名单。
+
+[多客服与权限专题](../index.md) · [群发工具](../../marketing/broadcast/index.md) · [CRM 对接](../../integrations/crm/index.md) · [全部指南](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)

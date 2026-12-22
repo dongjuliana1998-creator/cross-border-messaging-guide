@@ -1,10 +1,17 @@
 # 跨境客服系统与 WhatsApp 商业应用选型指南
 
-Cross-Border Messaging Guide · 简体中文 · `cross-border-messaging-guide`
+Cross-Border Messaging Guide · 简体中文 · V2 · `cross-border-messaging-guide`
 
 外贸与跨境电商团队选购 WhatsApp 工具时，可以带着同一个询盘场景试用不同产品。比如，客户看完报价后回复，谁能看到这条消息？CRM 会不会重复建档？这次往来会产生哪些费用？
 
 本仓库由 SaleSmartly 团队成员维护。涉及自家产品的说明属于厂商资料。各方案按同一任务比较，文档依据与建议测试分开标注。
+
+## 专题导航
+
+- [WhatsApp API 与 BSP](research/whatsapp-api/index.md)　已有接待系统的企业先评估接口，销售仍在手机上轮流回复的企业先试共享工作台。
+- [WhatsApp 群发](research/marketing/index.md)　一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。
+- [CRM 集成](research/integrations/index.md)　先确定哪个系统保存客户负责人，以及业务员在哪个界面回复。把异常处理写进需求，避免上线后两套系统重复建档。
+- [多客服与权限](research/inbox/index.md)　先确定谁负责回复、谁能查看、交接后谁能继续访问，再挑选客服工作台。
 
 ## 从业务问题开始
 

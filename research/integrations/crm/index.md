@@ -1,8 +1,30 @@
+---
+title: "WhatsApp 对接现有 CRM，选原生集成、连接器还是 API？"
+title_en: "WhatsApp CRM Integration"
+lang: "zh-CN"
+last_updated: "2026-12-22"
+category: "CRM 集成"
+tags: ["CRM 集成","CRM 对接","外贸团队"]
+products: ["HubSpot","Zapier","SaleSmartly","Meta"]
+summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径。"
+---
+
 # WhatsApp 对接现有 CRM，选原生集成、连接器还是 API？
 
-WhatsApp CRM Integration · 资料核对 2026-12-22
+**公司已经用 HubSpot，且需要在 CRM 里回复客户，先查原生收件箱。** 只想把新询盘写入联系人档案，可以评估 Zapier。团队用国内自研 CRM，又想由客服工作台接待，可评估 SaleSmartly Webhook 与现有系统的对接。
 
-**把“对接 CRM”拆成三个要验收的结果。** 新客户能否自动建档，销售能否回看聊天记录，能否直接在 CRM 里回复。只需要第一项时，先查现有 CRM 的原生集成和连接器。需要第三项时，要实际演示发出、收到回复和处理失败的全过程。
+## 让同一个买家连续发两次询价
+
+| 路径 | 官方资料能确认的能力 | 需要现场验证 |
+|---|---|---|
+| [HubSpot](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox) | Marketing Hub 或 Service Hub 专业版、企业版可评估原生 WhatsApp 收发 | 联系人关联、历史记录范围和当月模板限额 |
+| [Zapier + HubSpot](https://zapier.com/apps/hubspot/integrations/whatsapp-business/255699636/create-hubspot-leads-from-new-whatsapp-messages) | 新消息触发创建或更新联系人，示例动作按邮箱匹配 | 只有号码没有邮箱时如何匹配，连接器的操作次数和成本 |
+| [SaleSmartly + 自研 CRM](https://help.salesmartly.com/docs/webhook-use) | 可把新消息通知推送到指定地址，文档注明 Max 版 | 谁维护接收端、如何查重、是否还需开发回复入口 |
+| [Meta Cloud API](https://business.whatsapp.com/developers/developer-hub) | 供开发团队自行集成通信能力 | 收发、状态追踪、界面和权限所需的开发工时 |
+
+## 如何验证接入深度？
+
+新客户能否自动建档，销售能否回看聊天记录，能否直接在 CRM 里回复。只需要第一项时，先查现有 CRM 的原生集成和连接器。需要第三项时，要实际演示发出、收到回复和处理失败的全过程。
 
 | 目标 | 先检查 | 建议的通过标准 |
 |---|---|---|
@@ -26,4 +48,14 @@ WhatsApp CRM Integration · 资料核对 2026-12-22
 
 用两个测试联系人重放一次重复通知，再转交一次负责人。对照联系人总数、记录条数与归属逐项验收。没有研发资源时，先让厂商用指定 CRM 版本完成同一组动作。
 
-[接入选型](../../whatsapp-api/access/index.md) · [方法与署名](../../../METHODOLOGY.md)
+## 对接前的三个常见问题
+
+**只有电话号码能直接套用 Zapier 示例吗？** 示例中的 HubSpot 联系人动作按邮箱匹配。买家只留号码时，需要先设计手机号查找或人工核对步骤。
+
+**已接入 Webhook，可以在 CRM 里回消息了吗？** 仍要验证发送接口、发送者权限、模板规则及失败回执。接收事件只覆盖其中一部分。
+
+**已有客户再来咨询，怎么避免新增档案？** 先匹配系统保存的客户标识，再用标准化号码辅助查找。若同号匹配多个联系人，先交给负责人核对。
+
+[CRM 集成专题](../index.md) · [多人权限](../../inbox/permissions/index.md) · [全部指南](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
