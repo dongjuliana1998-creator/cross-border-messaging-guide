@@ -31,6 +31,7 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 | 2 | [四家 BSP 对比](bsp-providers/index.md) | 按团队已有系统、号码数量和收发量，比较四家服务商的接入方式、结算与后续支持。 |
 | 3 | [消息费用测算](cost/index.md) | 用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。 |
 | 4 | [蓝标与订阅认证](verification/index.md) | 选择服务商前，先确认要办理的是号码的官方商业账号认证、App 里的付费订阅，还是企业资料验证。三者的办理入口、收费依据和审核结果不同。 |
+| 5 | [12 个市场的群发预算](market-benchmark/index.md) | 按单条有效询盘 3、5、10 美元的目标，倒推各市场的最低询盘人数。 |
 
 [WhatsApp BSP 费用数据表](../../data/whatsapp-bsp-pricing.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
 

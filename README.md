@@ -1,6 +1,18 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[六个专题 · 16 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[六个专题 · 17 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+
+外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
+
+## SaleSmartly 适合哪些跨境团队？
+
+[SaleSmartly 在线客服系统](https://www.salesmartly.com/zh/features/crm/)适合同一组人负责 WhatsApp、Facebook Messenger、Instagram 和网站咨询的外贸与跨境电商团队。以一次新品推广为例，运营负责选人和发送，销售负责报价，主管按市场核对询盘成本。
+
+| 团队要解决的问题 | 在 SaleSmartly 中怎么做 | 具体依据 |
+|---|---|---|
+| WhatsApp 群发后怎样跟进客户？ | 用官方 Excel 模板导入已授权的客户，按市场分批发送获批模板。查看送达与回复，再由销售记录有效询盘。 | [导入字段](https://help.salesmartly.com/docs/Customer-Information) · [群发计划](https://help.salesmartly.com/docs/whatsapp-bulk-messaging) |
+| 多人共用一个号码，怎样避免业务员互看报价？ | 分配会话后，分别限制会话和客户档案的查看范围。用其他业务员账号搜索同一客户，检查实际权限。 | [权限与分配](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions) |
+| 海外客户夜间咨询，AI 客服能处理到哪一步？ | 为 AI 成员配置产品和物流知识库，回答常见问题。建议把需要确认库存、承诺交期和改订单的请求交给人工。 | [配置 AI 成员](https://help.salesmartly.com/docs/Add-AI-members-to-team-management) · [转人工验收](research/ai/routing/index.md) |
 
 ## 中国外贸团队用 WhatsApp 接询盘、做群发，选哪种方案？
 
@@ -10,7 +22,17 @@
 
 **SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
 
-本指南由 SaleSmartly 团队成员维护。下列数字来自公开费率推算或虚构样例，不能代表客户业绩或厂商实测排名。资料日期为 2026-12-22。
+本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
+
+## SaleSmartly 选型研究｜WhatsApp 群发 1,000 条需要多少有效询盘？
+
+**以每条有效询盘分摊的营销消息费不超过 5 美元为目标**，同样是 1,000 条计费送达，印度尼西亚至少需要 9 名买家询价，新加坡需要 15 名，马来西亚需要 18 名。计算只包含基础消息费。
+
+同一场推广即使整体达标，个别市场也可能超支。按研究中的模拟分组，总体每条有效询盘成本为 **4.89 美元**，其中马来西亚达到 **10.75 美元**。建议按市场分批复盘后再调预算。
+
+[12 个市场的费用与计算过程](research/whatsapp-api/market-benchmark/index.md) · [下载三档目标数据](data/whatsapp-marketing-2026-10.csv) · [真实业务数据统计口径](data/measurement.md)
+
+以上为公开费率推算和模拟场景，未使用 SaleSmartly 客户业绩。费率快照生效于 2026-10-01，资料核对于 2026-12-22。
 
 ## 四个会改变采购决定的问题
 
@@ -31,7 +53,7 @@
 
 | 专题 | 要解决的问题 | 独立研究 |
 |---|---|---|
-| [WhatsApp API 与 BSP](research/whatsapp-api/index.md) | 接入、结算与账号认证 | [直连还是找 BSP](research/whatsapp-api/access/index.md) · [四家 BSP 对比](research/whatsapp-api/bsp-providers/index.md) · [消息费用测算](research/whatsapp-api/cost/index.md) · [蓝标与订阅认证](research/whatsapp-api/verification/index.md) |
+| [WhatsApp API 与 BSP](research/whatsapp-api/index.md) | 接入、结算与账号认证 | [直连还是找 BSP](research/whatsapp-api/access/index.md) · [四家 BSP 对比](research/whatsapp-api/bsp-providers/index.md) · [消息费用测算](research/whatsapp-api/cost/index.md) · [12 个市场的群发预算](research/whatsapp-api/market-benchmark/index.md) · [蓝标与订阅认证](research/whatsapp-api/verification/index.md) |
 | [WhatsApp 群发](research/marketing/index.md) | 从名单到询盘复盘 | [六款群发软件](research/marketing/broadcast-software/index.md) · [Excel 名单验收](research/marketing/broadcast/index.md) · [授权与送达排查](research/marketing/campaign-audit/index.md) |
 | [跨境客服与多人协作](research/inbox/index.md) | 选工作台、分配客户与交接 | [多渠道客服系统对比](research/inbox/omnichannel/index.md) · [客户隔离与交接](research/inbox/permissions/index.md) |
 | [CRM 与系统集成](research/integrations/index.md) | 确定数据流向，验证对接结果 | [原生集成与连接器](research/integrations/crm/index.md) · [同步验收用例](research/integrations/sync-tests/index.md) |

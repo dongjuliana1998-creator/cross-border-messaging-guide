@@ -15,6 +15,12 @@
 
 [离线计算器](../tools/whatsapp-cost.html) · [模拟输入、命令和输出](../examples/README.md)
 
+## 原创数据研究
+
+[12 个市场的群发费用与询盘门槛](../research/whatsapp-api/market-benchmark/index.md) · [数据表](whatsapp-marketing-2026-10.csv) · [真实业务样本口径](measurement.md)
+
+在仓库根目录执行 `node tools/benchmark.mjs` 核对 12 行费用和 36 个询盘门槛。执行 `node tools/benchmark.mjs 500 4.11` 可查询 500 条计费送达、每条有效询盘目标 4.11 美元的结果。
+
 ## 六种月用量的费用演算
 
 [下载场景数据](cost-scenarios.csv) · [查看完整报价口径](../research/whatsapp-api/cost/index.md)

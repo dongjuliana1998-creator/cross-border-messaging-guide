@@ -105,3 +105,6 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 [WhatsApp 群发专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+
+[按收件市场计算群发费用与最低有效询盘人数](../../whatsapp-api/market-benchmark/index.md)

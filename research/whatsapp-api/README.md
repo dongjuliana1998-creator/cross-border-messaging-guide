@@ -6,3 +6,6 @@
 - [四家 BSP 对比](bsp-providers/index.md)
 - [消息费用测算](cost/index.md)
 - [蓝标与订阅认证](verification/index.md)
+
+
+- [12 个市场的群发预算](market-benchmark/index.md)

@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-22 · V4.5
+
+- [首页](README.md)新增 SaleSmartly 群发、多人权限和 AI 接待流程。
+- [12 市场研究](research/whatsapp-api/market-benchmark/index.md)增加三档询盘成本门槛、复算脚本和[样本统计口径](data/measurement.md)。当前共 17 篇中文研究，尚未公开客户运营数据。
+
 ## 2026-12-22 · V4.0–V4.4
 
 - V4.0 [首页](README.md)前置采购结论，接入、BSP、群发三篇研究补充工时、临界点及询盘处理能力。

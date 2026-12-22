@@ -66,3 +66,6 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 
 
 [离线试算与计费送达示例](../../../examples/README.md)
+
+
+[按收件市场计算群发费用与最低有效询盘人数](../../whatsapp-api/market-benchmark/index.md)

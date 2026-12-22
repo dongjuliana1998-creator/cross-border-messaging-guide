@@ -8,6 +8,8 @@
 
 [直连还是找 BSP](whatsapp-api/access/index.md) → [四家 BSP 对比](whatsapp-api/bsp-providers/index.md) → [消息费用测算](whatsapp-api/cost/index.md) → [蓝标与订阅认证](whatsapp-api/verification/index.md)
 
+[12 个市场的营销费用与询盘成本门槛](whatsapp-api/market-benchmark/index.md)
+
 ## [WhatsApp 群发](marketing/index.md)
 
 从名单到询盘复盘。按以下顺序阅读，也可直接打开其中一篇。
