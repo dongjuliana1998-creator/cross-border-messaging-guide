@@ -1,0 +1,7 @@
+provider,scope,dimension,documented_fact,condition,source,checked_date,evidence_type
+Meta,WhatsApp Business Platform,计价依据,按适用市场和类别核对计费送达量,核实豁免与费率,https://business.whatsapp.com/products/platform-pricing,2026-12-22,官方资料
+Twilio,WhatsApp API,消息处理费,标准费率每条0.005美元,按适用收发量计算且另核Meta费用,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-22,厂商资料
+360dialog,WhatsApp API,号码许可,所列方案含按号码按月计价,核对具体计划和币种,https://360dialog.com/pricing,2026-12-22,厂商资料
+SaleSmartly,自有通道,通道服务费,自有通道不另收通道服务费,其他通道及软件费用另核,https://help.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-22,维护方资料
+SaleSmartly,阿里云ChatApp,通道服务费,可自选阿里云接入并按对应通道规则计费,与自有通道分开核算,https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api,2026-12-22,维护方资料
+SaleSmartly,Webhook,消息通知,可接收新消息事件,该文档注明限Max版,https://help.salesmartly.com/docs/webhook-use,2026-12-22,维护方资料
