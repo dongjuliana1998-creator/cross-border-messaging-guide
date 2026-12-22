@@ -15,6 +15,12 @@
 
 [离线计算器](../tools/whatsapp-cost.html) · [模拟输入、命令和输出](../examples/README.md)
 
+## 跨境团队业务指标
+
+[群发送达与回复](../research/marketing/delivery-replies/index.md) · [行业有效询盘](../research/marketing/industry-inquiries/index.md) · [AI 解决与转交](../research/ai/resolution-handoff/index.md)
+
+[统计口径和工具用法](measurement.md) · [活动模板](campaign-schema.csv) · [AI 模板](ai-schema.csv)
+
 ## 原创数据研究
 
 [12 个市场的群发费用与询盘门槛](../research/whatsapp-api/market-benchmark/index.md) · [数据表](whatsapp-marketing-2026-10.csv) · [真实业务样本口径](measurement.md)

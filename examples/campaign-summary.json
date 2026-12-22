@@ -1,0 +1,106 @@
+[
+  {
+    "group": [
+      "2026-10",
+      "制造",
+      "MY"
+    ],
+    "businesses": 3,
+    "rows": 3,
+    "zero_lead_rows": 1,
+    "delivery": {
+      "pooled": 0.9,
+      "valid": 3,
+      "p25": 0.9,
+      "median": 0.9,
+      "p75": 0.9
+    },
+    "reply": {
+      "pooled": 0.108333,
+      "valid": 3,
+      "p25": 0.1,
+      "median": 0.1,
+      "p75": 0.15
+    },
+    "qualified": {
+      "pooled": 0.025,
+      "valid": 3,
+      "p25": 0.01,
+      "median": 0.02,
+      "p75": 0.06
+    },
+    "reply_to_qualified": {
+      "pooled": 0.230769,
+      "valid": 3,
+      "p25": 0.1,
+      "median": 0.2,
+      "p75": 0.35
+    },
+    "message_usd_per_lead": {
+      "pooled": 3.44,
+      "valid": 2,
+      "p25": 1.72,
+      "median": 2.58,
+      "p75": 3.44
+    },
+    "allocated_usd_per_lead": {
+      "pooled": 4.921481,
+      "valid": 2,
+      "p25": 2.831111,
+      "median": 3.691111,
+      "p75": 4.551111
+    }
+  },
+  {
+    "group": [
+      "2026-10",
+      "教育",
+      "MY"
+    ],
+    "businesses": 1,
+    "rows": 1,
+    "zero_lead_rows": 0,
+    "delivery": {
+      "pooled": 0.9,
+      "valid": 1,
+      "p25": 0.9,
+      "median": 0.9,
+      "p75": 0.9
+    },
+    "reply": {
+      "pooled": 0.2,
+      "valid": 1,
+      "p25": 0.2,
+      "median": 0.2,
+      "p75": 0.2
+    },
+    "qualified": {
+      "pooled": 0.033333,
+      "valid": 1,
+      "p25": 0.033333,
+      "median": 0.033333,
+      "p75": 0.033333
+    },
+    "reply_to_qualified": {
+      "pooled": 0.166667,
+      "valid": 1,
+      "p25": 0.166667,
+      "median": 0.166667,
+      "p75": 0.166667
+    },
+    "message_usd_per_lead": {
+      "pooled": 2.58,
+      "valid": 1,
+      "p25": 2.58,
+      "median": 2.58,
+      "p75": 2.58
+    },
+    "allocated_usd_per_lead": {
+      "pooled": 4.246667,
+      "valid": 1,
+      "p25": 4.246667,
+      "median": 4.246667,
+      "p75": 4.246667
+    }
+  }
+]

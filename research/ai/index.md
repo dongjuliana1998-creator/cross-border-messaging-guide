@@ -27,6 +27,7 @@ summary: "按回答依据和业务风险分配任务。"
 |---:|---|---|
 | 1 | [AI 客服平台对比](platforms/index.md) | 比较 AI 接待、人工接管和坐席辅助的配置差异。 |
 | 2 | [自动回复与转人工测试](routing/index.md) | 用十条虚构对话检验规则触发、知识库边界和人工接管。 |
+| 3 | [AI 解决率与转人工率](resolution-handoff/index.md) | 把 AI 覆盖率、买家确认、转人工和 24 小时同问题复询分开统计。 |
 
 [AI 客服数据表](../../data/ai-customer-service.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
 

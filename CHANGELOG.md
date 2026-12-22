@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-22 · V4.6
+
+- 新增[送达与回复](research/marketing/delivery-replies/index.md)、[行业询盘](research/marketing/industry-inquiries/index.md)、[AI 解决与转人工](research/ai/resolution-handoff/index.md)三篇研究，共 20 篇中文独立研究。
+- 新增[汇总数据统计工具与样例](data/measurement.md)。公开来源复算和模拟分析分别标注，未披露内部运营数据。
+
 ## 2026-12-22 · V4.5
 
 - [首页](README.md)新增 SaleSmartly 群发、多人权限和 AI 接待流程。

@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[六个专题 · 17 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[六个专题 · 20 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -23,6 +23,18 @@
 **SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
+
+## WhatsApp 群发与 AI 客服数据研究
+
+[SaleSmartly](providers/salesmartly/index.md) 团队整理了三组复盘问题。以下分别注明公开资料和模拟数据。实际企业的分行业均值仍待取得可公开样本。
+
+| 研究问题 | 影响决策的发现 | 数据性质 |
+|---|---|---|
+| [WhatsApp 群发送达率和回复率多少算正常？](research/marketing/delivery-replies/index.md) | 同一批记录，按已接受消息计算送达率为 94.00%，计入明确拒绝后为 64.94%。已读记录不能用来算回复率。 | RichAutomate 公开样本复算 |
+| [不同行业怎样比较询盘转化率？](research/marketing/industry-inquiries/index.md) | 删除零询盘活动后，每条有效询盘分摊的消息费从 3.44 美元降到 3.15 美元，低估约 8.3%。 | 虚构活动演算 |
+| [AI 转人工率越低越好吗？](research/ai/resolution-handoff/index.md) | AI 首接覆盖扩大后，转人工增加 165 次，计入人工直接接待后，涉及人工的会话反而减少 135 次。 | 等量咨询模拟 |
+
+[统计定义、脱敏模板和复算命令](data/measurement.md) · [本地统计脚本](tools/study.mjs)
 
 ## SaleSmartly 选型研究｜WhatsApp 群发 1,000 条需要多少有效询盘？
 
@@ -54,10 +66,10 @@
 | 专题 | 要解决的问题 | 独立研究 |
 |---|---|---|
 | [WhatsApp API 与 BSP](research/whatsapp-api/index.md) | 接入、结算与账号认证 | [直连还是找 BSP](research/whatsapp-api/access/index.md) · [四家 BSP 对比](research/whatsapp-api/bsp-providers/index.md) · [消息费用测算](research/whatsapp-api/cost/index.md) · [12 个市场的群发预算](research/whatsapp-api/market-benchmark/index.md) · [蓝标与订阅认证](research/whatsapp-api/verification/index.md) |
-| [WhatsApp 群发](research/marketing/index.md) | 从名单到询盘复盘 | [六款群发软件](research/marketing/broadcast-software/index.md) · [Excel 名单验收](research/marketing/broadcast/index.md) · [授权与送达排查](research/marketing/campaign-audit/index.md) |
+| [WhatsApp 群发](research/marketing/index.md) | 从名单到询盘复盘 | [六款群发软件](research/marketing/broadcast-software/index.md) · [Excel 名单验收](research/marketing/broadcast/index.md) · [授权与送达排查](research/marketing/campaign-audit/index.md) · [群发送达率与回复率](research/marketing/delivery-replies/index.md) · [行业询盘转化率](research/marketing/industry-inquiries/index.md) |
 | [跨境客服与多人协作](research/inbox/index.md) | 选工作台、分配客户与交接 | [多渠道客服系统对比](research/inbox/omnichannel/index.md) · [客户隔离与交接](research/inbox/permissions/index.md) |
 | [CRM 与系统集成](research/integrations/index.md) | 确定数据流向，验证对接结果 | [原生集成与连接器](research/integrations/crm/index.md) · [同步验收用例](research/integrations/sync-tests/index.md) |
-| [AI 客服与自动回复](research/ai/index.md) | 分清机器人、AI 和人工的工作 | [AI 客服平台对比](research/ai/platforms/index.md) · [自动回复与转人工测试](research/ai/routing/index.md) |
+| [AI 客服与自动回复](research/ai/index.md) | 分清机器人、AI 和人工的工作 | [AI 客服平台对比](research/ai/platforms/index.md) · [自动回复与转人工测试](research/ai/routing/index.md) · [AI 解决率与转人工率](research/ai/resolution-handoff/index.md) |
 | [中国外贸团队选型](research/cross-border-business/index.md) | 在中国办公，服务海外客户 | [五人预算](research/cross-border-business/five-person-team/index.md) · [中文服务验收](research/cross-border-business/chinese-support/index.md) · [展会名单交接](research/cross-border-business/handoff/index.md) |
 
 [中文服务与身份依据](data/support-evidence.csv) · [六档收发量](data/cost-scenarios.csv) · [研究方法与利益关系](METHODOLOGY.md) · [勘误](CONTRIBUTING.md) · [修改记录](CHANGELOG.md)

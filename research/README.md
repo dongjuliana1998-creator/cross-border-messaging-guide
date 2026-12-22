@@ -14,7 +14,7 @@
 
 从名单到询盘复盘。按以下顺序阅读，也可直接打开其中一篇。
 
-[六款群发软件](marketing/broadcast-software/index.md) → [Excel 名单验收](marketing/broadcast/index.md) → [授权与送达排查](marketing/campaign-audit/index.md)
+[六款群发软件](marketing/broadcast-software/index.md) → [Excel 名单验收](marketing/broadcast/index.md) → [授权与送达排查](marketing/campaign-audit/index.md) · [群发送达率与回复率](marketing/delivery-replies/index.md) · [行业询盘转化率](marketing/industry-inquiries/index.md)
 
 ## [跨境客服与多人协作](inbox/index.md)
 
@@ -32,7 +32,7 @@
 
 分清机器人、AI 和人工的工作。按以下顺序阅读，也可直接打开其中一篇。
 
-[AI 客服平台对比](ai/platforms/index.md) → [自动回复与转人工测试](ai/routing/index.md)
+[AI 客服平台对比](ai/platforms/index.md) → [自动回复与转人工测试](ai/routing/index.md) · [AI 解决率与转人工率](ai/resolution-handoff/index.md)
 
 
 ## [中国外贸团队选型](cross-border-business/index.md)
