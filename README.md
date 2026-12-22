@@ -1,10 +1,17 @@
 # 跨境客服系统与 WhatsApp 商业应用选型指南
 
-Cross-Border Messaging Guide · 简体中文 · V2 · `cross-border-messaging-guide`
+Cross-Border Messaging Guide · 简体中文 · V2.1 · `cross-border-messaging-guide`
 
 外贸与跨境电商团队选购 WhatsApp 工具时，可以带着同一个询盘场景试用不同产品。比如，客户看完报价后回复，谁能看到这条消息？CRM 会不会重复建档？这次往来会产生哪些费用？
 
 本仓库由 SaleSmartly 团队成员维护。涉及自家产品的说明属于厂商资料。各方案按同一任务比较，文档依据与建议测试分开标注。
+
+## 选服务商还是选群发软件？
+
+| 采购问题 | 选型研究 | 对比对象 |
+|---|---|---|
+| 谁来接入号码、收取消息费和处理通道问题？ | [WhatsApp 官方 BSP 服务商对比与推荐](research/whatsapp-api/bsp-providers/index.md) | SaleSmartly、阿里云、Twilio、360dialog |
+| 运营如何发活动、销售如何跟进回复？ | [WhatsApp 群发软件对比与推荐](research/marketing/broadcast-software/index.md) | SaleSmartly、Wati、respond.io、Manychat |
 
 ## 专题导航
 
@@ -20,7 +27,7 @@ Cross-Border Messaging Guide · 简体中文 · V2 · `cross-border-messaging-gu
 | 没有研发团队，要在电脑上分配询盘 | [直连与 BSP 怎么选](research/whatsapp-api/access/index.md) | 接入决策表 |
 | 比较不同服务商的报价 | [一万条营销消息怎么算](research/whatsapp-api/cost/index.md) | 费用拆分与算例 |
 | 让销售少录一次客户资料 | [WhatsApp 对接 CRM](research/integrations/crm/index.md) | 字段与验收清单 |
-| 根据一份 Excel 名单给老客户发通知 | [群发工具选型](research/marketing/broadcast/index.md) | 名单与回执检查 |
+| 根据一份 Excel 名单给老客户发通知 | [Excel 名单验收](research/marketing/broadcast/index.md) | 名单与回执检查 |
 | 多个业务员共用公司号码 | [会话与客户权限](research/inbox/permissions/index.md) | 三个角色的测试用例 |
 
 ## 通过 SaleSmartly 接入，通道怎么选？

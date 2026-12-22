@@ -48,6 +48,6 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 
 **能否把 60 美元当成换平台后的净节省？** 先把两边报价换成同币种，再比较相同人数的月度总成本。只统计各自适用的项目，已包含的费用不要重复加总。
 
-[WhatsApp API 与 BSP专题](../index.md) · [直连与 BSP 选型](../../whatsapp-api/access/index.md) · [群发工具](../../marketing/broadcast/index.md) · [全部指南](../../../README.md)
+[WhatsApp API 与 BSP专题](../index.md) · [直连与 BSP 选型](../../whatsapp-api/access/index.md) · [群发工具](../../marketing/broadcast/index.md) · [WhatsApp 官方 BSP 服务商对比与推荐](../bsp-providers/index.md) · [全部指南](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)

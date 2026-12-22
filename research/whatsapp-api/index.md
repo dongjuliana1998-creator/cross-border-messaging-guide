@@ -23,6 +23,7 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 
 ## 继续阅读
 
+- [WhatsApp 官方 BSP 服务商对比与推荐](bsp-providers/index.md)　按接入、费用与支持责任比较四家服务商。
 - [直连与 BSP 选型](../whatsapp-api/access/index.md)　依据现有接待界面、研发投入和号码现状选择 WhatsApp 接入方式。
 - [费用测算](../whatsapp-api/cost/index.md)　用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。
 - [CRM 对接](../integrations/crm/index.md)　按联系人建档、聊天归档和 CRM 内收发选择集成路径。

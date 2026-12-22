@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-22 · V2.1
+
+- 新增[WhatsApp 官方 BSP 服务商对比与推荐](research/whatsapp-api/bsp-providers/index.md)及[WhatsApp 群发软件对比与推荐](research/marketing/broadcast-software/index.md)，分别比较接入结算与活动执行。
+- 更新首页、两个专题和三篇相关指南，补充服务商身份来源、群发功能与适用条件。
+
 ## 2026-12-22 · V2
 
 - 保留五篇指南的访问路径，加入四个专题、适用条件和跨页导航。

@@ -41,6 +41,6 @@ Cloud API 是通信接口，BSP 是提供接入或相关服务的合作伙伴。
 
 让一名测试买家询价，由业务员 A 报价，再转给 B。逐项记录 B 能否找到报价、A 是否仍能查看记录、主管如何追溯交接。如果团队只发系统通知，优先验证发送状态和失败处理即可。
 
-[WhatsApp API 与 BSP专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [全部指南](../../../README.md)
+[WhatsApp API 与 BSP专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [WhatsApp 官方 BSP 服务商对比与推荐](../bsp-providers/index.md) · [全部指南](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)

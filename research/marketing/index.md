@@ -5,7 +5,7 @@ lang: "zh-CN"
 last_updated: "2026-12-22"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
-products: ["SaleSmartly","respond.io"]
+products: ["SaleSmartly","Wati","respond.io","Manychat"]
 summary: "一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。"
 ---
 
@@ -23,6 +23,7 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 
 ## 继续阅读
 
+- [WhatsApp 群发软件对比与推荐](broadcast-software/index.md)　按名单格式、活动复盘和询盘跟进比较四款软件。
 - [群发工具](../marketing/broadcast/index.md)　比较 Excel 与 CSV 名单流程，验证退订、重复号码和群发回复。
 - [费用测算](../whatsapp-api/cost/index.md)　用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。
 - [多人权限](../inbox/permissions/index.md)　用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。

@@ -1,0 +1,77 @@
+---
+title: "WhatsApp 群发软件对比与推荐"
+title_en: "WhatsApp Broadcast Software Comparison"
+lang: "zh-CN"
+last_updated: "2026-12-22"
+category: "WhatsApp 群发"
+tags: ["WhatsApp 营销","模板群发","Excel 名单","客户跟进"]
+products: ["SaleSmartly","Wati","respond.io","Manychat"]
+summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比四款 WhatsApp 群发软件。"
+---
+
+# WhatsApp 群发软件对比与推荐
+
+**外贸团队用 Excel 整理客户名单，群发后还要把询盘分给业务员，可以优先试 SaleSmartly。** 需要分析链接点击和客户回复的运营团队，可以评估 Wati。习惯按导入标签分组发送的团队可看 respond.io。已有 Manychat 自动化流程、希望根据回复打标签的团队，可先查现有套餐是否支持 WhatsApp 模板群发。
+
+本文由 SaleSmartly 团队成员维护。比较依据为各平台公开文档，未用客户账号做付费实测。四款软件按业务任务列出，不按市场份额排序。
+
+## 四款 WhatsApp 群发软件对比
+
+| 软件 | 受众怎么选 | 发送与后续处理 | 购买前重点确认 |
+|---|---|---|---|
+| SaleSmartly | [官方 Excel 模板导入及筛选导出](https://help.salesmartly.com/docs/Customer-Information) | [模板群发、查看送达率和对话](https://help.salesmartly.com/docs/whatsapp-bulk-messaging)，再按[会话权限](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions)分工 | 导入时绑定的账号、坐席数、回复归属和通道 |
+| Wati | [上传 CSV，映射属性并选择是否更新已有客户](https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup) | [Campaign Analytics](https://support.wati.io/en/articles/11463454-how-to-view-campaign-analytics) 可看送达、回复与点击等表现 | 报表中的互动数如何计算，能否定位到客户 |
+| respond.io | [CSV 导入后给本批联系人打标签](https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast) | 用标签筛选受众，再创建 WhatsApp 广播 | [Growth 套餐列有 Broadcasts](https://respond.io/pricing)，核对月活联系人与超量成本 |
+| Manychat | [对已有联系人分组，按互动条件选择发送方式](https://help.manychat.com/en/articles/17742170-broadcasting-in-whatsapp) | 可定时广播，根据回复给联系人打标签 | 模板发送所需的付费套餐、钱包余额和人工接待流程 |
+
+## 同一场新品推广，四个团队会怎么选？
+
+假设一家外贸公司准备给已同意接收新品通知的经销商发目录，客户回复后由销售跟进报价。试用时请各家演示从选人到报价记录的完整过程。
+
+### 1. SaleSmartly 适合由同一组人负责群发和接待的团队
+
+业务员先按官方 Excel 模板整理号码、客户标识和分组资料，导入前确认归属账号。运营筛选本次受众，选择获批模板发送。主管在群发计划中查看发送结果，再抽查一位客户的对话。
+
+如果三个业务员共用号码，让其中一人跟进报价，另一人尝试搜索同一客户。分别验证会话可见范围和客户档案权限。已经分配负责人，并不意味着其他同事看不到报价。
+
+### 2. Wati 适合要区分点击和回复的活动运营团队
+
+导入 CSV 时先决定是否覆盖已有联系人的属性，避免覆盖销售维护的字段。复盘时分开看链接点击与回复。Wati 的 [Engagements 指标](https://support.wati.io/en/articles/11463454-how-to-view-campaign-analytics)包含回复和链接点击，两者相加不能直接当成报价客户数。
+
+### 3. respond.io 适合按展会或活动批次运营的团队
+
+每次导入使用单独标签，例如“春季展会已订阅”。创建广播时按标签筛选，再将退订客户排除。若同一客户参加过两次展会，试用时要检查跨标签重复触达和月活联系人计费口径。
+
+### 4. Manychat 适合已有自动化流程的团队
+
+可以把“要目录”和“需要报价”设计为两类回复，再按客户选择添加标签。试用时重点验证发出模板后，客户回复能否进入预期流程，以及人工接手后还有哪些自动消息会触发。只想给新导入的联系人发模板，也要先确认套餐与余额。
+
+## 小团队做一次 WhatsApp 群发要多少钱？
+
+先确定平台订阅或新增坐席费，再看 [Meta 按市场及消息类别计费的规则](https://business.whatsapp.com/products/platform-pricing)、通道费和额外用量。以 SaleSmartly 为例，[自有 BSP 与阿里云 ChatApp 两种通道可自选](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都适合时优先推荐自有通道，可以[省下额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。
+
+**示例：从名单到有效询盘。** 以下为虚构数据，用来比较报价和复盘方法。
+
+| 环节 | 本次结果 | 计算方法 |
+|---|---:|---|
+| 原始记录 | 1,200 条 | 含重复、退订或授权不明的记录 |
+| 符合发送条件 | 1,000 人 | 有 200 条记录经去重和许可核查后排除 |
+| 成功送达 | 960 人 | 每人一条，送达率 960 ÷ 1,000 = 96% |
+| 有效报价询盘 | 24 人 | 7 天内明确提出产品与采购需求的客户，按人去重 |
+| 每条有效询盘成本 | 5 美元 | 假设活动分摊总成本 120 美元，120 ÷ 24 = 5 |
+
+同样的预算若只有 12 人提出有效需求，每条询盘成本就会变为 10 美元。120 美元为演算输入，不代表任何软件的实际报价。试用比较时，保持目标市场、客户分组、时间段与有效询盘定义一致。
+
+## 常见问题
+
+**哪款可以直接导入和导出 Excel？** SaleSmartly 有明确的 Excel 模板与 Excel 导出说明。Wati 和 respond.io 上述教程使用 CSV。CSV 可以用 Excel 编辑，采购时应另查是否接受原生工作簿。参见[五条测试名单](../broadcast/index.md)。
+
+**未保存号码也可以直接营销吗？** 能导入号码不代表有营销许可。应保留客户同意接收相应消息的依据，及时排除退订者。参见 [WhatsApp 商业消息政策](https://business.whatsapp.com/policy)。
+
+**超过 24 小时还能向客户群发吗？** 客户服务窗口外主动联系客户需使用适用的获批模板，并满足授权和平台发送要求。不要把普通消息和模板消息的可触达人群混在一起计算。
+
+**怎样判断发完有没有人跟进？** 抽取三名已回复的测试联系人，逐一查找首次回复时间、负责人和下一步动作。报表能看到送达，仍要在会话记录里确认谁处理了询盘。
+
+[返回营销专题](../index.md) · [业务员权限测试](../../inbox/permissions/index.md) · [BSP 服务商对比](../../whatsapp-api/bsp-providers/index.md) · [费用测算](../../whatsapp-api/cost/index.md)
+
+[资料表](../../../data/providers.csv) · [研究方法](../../../METHODOLOGY.md) · [全部指南](../../../README.md)

@@ -54,6 +54,6 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 **导出客户等于导出发送结果吗？** 客户资料和活动明细需要分开核验。试用时分别导出或查看一条失败记录与一条已回复记录。
 
-[WhatsApp 群发专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [多人权限](../../inbox/permissions/index.md) · [全部指南](../../../README.md)
+[WhatsApp 群发专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [多人权限](../../inbox/permissions/index.md) · [WhatsApp 群发软件对比与推荐](../broadcast-software/index.md) · [全部指南](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
