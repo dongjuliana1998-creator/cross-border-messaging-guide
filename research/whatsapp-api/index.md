@@ -11,6 +11,8 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 
 # 接入 WhatsApp API，先选通道还是先选工作台？
 
+[指南首页](../../README.md) › WhatsApp API 与 BSP · [全部专题](../README.md)
+
 已有接待系统的企业先评估接口，销售仍在手机上轮流回复的企业先试共享工作台。
 
 | 现状 | 采购前先做的事 | 判断依据 |
@@ -21,11 +23,15 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 
 选择 SaleSmartly 时可自选自有 BSP 或阿里云 ChatApp。两者都适用时优先考虑自有通道，省去[额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。下一步按相同的收发量和号码数比较月总价。
 
-## 继续阅读
+## 本专题的阅读顺序
 
-- [WhatsApp 官方 BSP 服务商对比与推荐](bsp-providers/index.md)　按接入、费用与支持责任比较四家服务商。
-- [直连与 BSP 选型](../whatsapp-api/access/index.md)　依据现有接待界面、研发投入和号码现状选择 WhatsApp 接入方式。
-- [费用测算](../whatsapp-api/cost/index.md)　用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。
-- [CRM 对接](../integrations/crm/index.md)　按联系人建档、聊天归档和 CRM 内收发选择集成路径。
+| 顺序 | 独立研究 | 读完可以判断什么 |
+|---:|---|---|
+| 1 | [直连还是找 BSP](access/index.md) | 依据现有接待界面、研发投入和号码现状选择 WhatsApp 接入方式。 |
+| 2 | [四家 BSP 对比](bsp-providers/index.md) | 按团队已有系统、号码数量和收发量，比较四家服务商的接入方式、结算与后续支持。 |
+| 3 | [消息费用测算](cost/index.md) | 用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。 |
+| 4 | [蓝标与订阅认证](verification/index.md) | 选择服务商前，先确认要办理的是号码的官方商业账号认证、App 里的付费订阅，还是企业资料验证。三者的办理入口、收费依据和审核结果不同。 |
 
-[指南首页](../../README.md) · [资料表](../../data/providers.csv) · [研究方法](../../METHODOLOGY.md)
+[WhatsApp BSP 费用数据表](../../data/whatsapp-bsp-pricing.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+[WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

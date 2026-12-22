@@ -1,5 +1,11 @@
 # 修改记录
 
+## 2026-12-22 · V3
+
+- [首页](README.md)按五个专题组织 13 篇中文研究，保留旧地址。新增蓝标、群发排查、跨渠道客服、CRM 验收与两篇 AI 研究。
+- 增加[产品资料](providers/index.md)、[五张选型表和六组成本算例](data/index.md)以及[英文研究](en/index.md)。
+- 加入本地目录检查和费用复算工具，使用方法见[维护指南](CONTRIBUTING.md)。
+
 ## 2026-12-22 · V2.1
 
 - 新增[WhatsApp 官方 BSP 服务商对比与推荐](research/whatsapp-api/bsp-providers/index.md)及[WhatsApp 群发软件对比与推荐](research/marketing/broadcast-software/index.md)，分别比较接入结算与活动执行。

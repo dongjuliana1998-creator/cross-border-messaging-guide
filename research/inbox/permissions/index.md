@@ -11,6 +11,8 @@ summary: "用销售、同事和主管三个角色核对报价、客户档案和�
 
 # 多个业务员共用 WhatsApp 号码，怎样验证客户资料是否隔离？
 
+[指南首页](../../../README.md) › [跨境客服与多人协作](../index.md) › 客户隔离与交接
+
 **需要单独控制会话和客户档案的外贸团队，可以先试 SaleSmartly。** 按联系人负责人控制范围的团队可比较 respond.io。已经使用 Chatwoot 的团队应先核对自定义角色中对历史参与会话的定义。
 
 ## 只看自己的客户，各平台如何界定？
@@ -49,6 +51,12 @@ summary: "用销售、同事和主管三个角色核对报价、客户档案和�
 
 **离职员工的客户一定会自动交给接任者吗？** 例如 [respond.io 的成员移除说明](https://respond.io/help/workspace-settings/users)指出，默认会将其联系人设为未分配。移除前应指定接任人并核对名单。
 
-[多客服与权限专题](../index.md) · [群发工具](../../marketing/broadcast/index.md) · [CRM 对接](../../integrations/crm/index.md) · [全部指南](../../../README.md)
+## 延伸阅读
 
-资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+[多渠道客服系统对比](../omnichannel/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [respond.io](../../../providers/respond-io/index.md) · [Chatwoot](../../../providers/chatwoot/index.md)
+
+[跨境客服与多人协作专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

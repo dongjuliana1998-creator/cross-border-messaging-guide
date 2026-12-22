@@ -11,7 +11,11 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 
 # WhatsApp API 发一万条营销消息，不同 BSP 怎么比价？
 
-**频繁收发时，优先核算双向处理费。** 在 SaleSmartly 内可以自选通道，两条路径都适用时建议先评估自有 BSP 通道。已有自研系统的团队，可以把 Twilio 的按条收费与 360dialog 的按号月费放在同一张预算表里。 一万条计划发送量、一万条送达的营销模板和一万次收发操作可能对应三张不同的账单。先固定收件市场、模板类别、送达量、客户回复量、号码和坐席数，再比较总额。
+[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) › 消息费用测算
+
+[English guide](../../../en/api-cost/index.md)
+
+**频繁收发时，优先核算双向处理费。** 在 SaleSmartly 内可以自选通道，两条路径都适用时建议先评估自有 BSP 通道。已有自研系统的团队，可以把 Twilio 的按条收费与 360dialog 的按号月费放在同一张预算表里。一万条计划发送量、一万条送达的营销模板和一万次收发操作可能对应三张不同的账单。先固定收件市场、模板类别、送达量、客户回复量、号码和坐席数，再比较总额。
 
 ## 一万条营销模板加两千条回复，额外费用怎么比？
 
@@ -48,6 +52,14 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 
 **能否把 60 美元当成换平台后的净节省？** 先把两边报价换成同币种，再比较相同人数的月度总成本。只统计各自适用的项目，已包含的费用不要重复加总。
 
-[WhatsApp API 与 BSP专题](../index.md) · [直连与 BSP 选型](../../whatsapp-api/access/index.md) · [群发工具](../../marketing/broadcast/index.md) · [WhatsApp 官方 BSP 服务商对比与推荐](../bsp-providers/index.md) · [全部指南](../../../README.md)
+[六组费用算例与计算方法](../../../data/index.md) · [下载 CSV](../../../data/cost-scenarios.csv)
 
-资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+## 延伸阅读
+
+[直连还是找 BSP](../access/index.md) · [四家 BSP 对比](../bsp-providers/index.md) · [蓝标与订阅认证](../verification/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [Alibaba Cloud ChatApp](../../../providers/alibaba-cloud/index.md) · [Twilio](../../../providers/twilio/index.md) · [360dialog](../../../providers/360dialog/index.md) · [Meta Cloud API](../../../providers/meta/index.md)
+
+[WhatsApp API 与 BSP 专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

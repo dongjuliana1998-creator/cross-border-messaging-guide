@@ -5,11 +5,13 @@ lang: "zh-CN"
 last_updated: "2026-12-22"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
-products: ["SaleSmartly","Wati","respond.io","Manychat"]
+products: ["SaleSmartly","Wati","respond.io","Manychat","Meta"]
 summary: "一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。"
 ---
 
 # WhatsApp 营销活动从名单到回复怎么分工？
+
+[指南首页](../../README.md) › WhatsApp 群发 · [全部专题](../README.md)
 
 一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。
 
@@ -21,11 +23,14 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 
 例如展会后只有一部分客户订阅了新品通知，应先筛出具备相应许可的联系人。活动结束后，分别看送达和有效询盘数量。观察期内同一个客户重复问价，只计一次有效询盘。参考 [WhatsApp 商业消息政策](https://business.whatsapp.com/policy)。
 
-## 继续阅读
+## 本专题的阅读顺序
 
-- [WhatsApp 群发软件对比与推荐](broadcast-software/index.md)　按名单格式、活动复盘和询盘跟进比较四款软件。
-- [群发工具](../marketing/broadcast/index.md)　比较 Excel 与 CSV 名单流程，验证退订、重复号码和群发回复。
-- [费用测算](../whatsapp-api/cost/index.md)　用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。
-- [多人权限](../inbox/permissions/index.md)　用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。
+| 顺序 | 独立研究 | 读完可以判断什么 |
+|---:|---|---|
+| 1 | [四款群发软件](broadcast-software/index.md) | 按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进，对比四款 WhatsApp 群发软件。 |
+| 2 | [Excel 名单验收](broadcast/index.md) | 比较 Excel 与 CSV 名单流程，验证退订、重复号码和群发回复。 |
+| 3 | [授权与送达排查](campaign-audit/index.md) | 先找出人数在哪一步减少，再判断该查名单、消息状态还是跟进流程。只有发送成功的统计，无法说明买家是否收到或产生询盘。 |
 
-[指南首页](../../README.md) · [资料表](../../data/providers.csv) · [研究方法](../../METHODOLOGY.md)
+[WhatsApp 群发工具数据表](../../data/whatsapp-broadcast-tools.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+[WhatsApp API 与 BSP](../whatsapp-api/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

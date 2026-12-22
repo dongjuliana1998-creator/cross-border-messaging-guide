@@ -1,0 +1,7 @@
+monthly_outbound,inbound,agents,numbers,twilio_processing_usd,regular_360dialog_eur,salesmartly_own_channel_fee_usd
+1000,200,2,1,6.00,49,0
+5000,1000,3,1,30.00,49,0
+10000,2000,5,1,60.00,49,0
+50000,10000,10,2,300.00,98,0
+100000,20000,20,3,600.00,147,0
+1000000,200000,50,5,6000.00,245,0

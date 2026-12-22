@@ -6,8 +6,19 @@ plugins:
   - jekyll-readme-index
   - jekyll-relative-links
   - jekyll-default-layout
+  - jekyll-sitemap
 readme_index:
   enabled: true
   remove_originals: false
 relative_links:
   enabled: true
+exclude:
+  - tools
+  - providers/README.md
+  - data/README.md
+  - en/README.md
+  - research/whatsapp-api/README.md
+  - research/marketing/README.md
+  - research/inbox/README.md
+  - research/integrations/README.md
+  - research/ai/README.md

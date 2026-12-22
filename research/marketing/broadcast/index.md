@@ -11,6 +11,8 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 # 外贸团队如何选择支持 Excel 名单的 WhatsApp 群发工具？
 
+[指南首页](../../../README.md) › [WhatsApp 群发](../index.md) › Excel 名单验收
+
 **如果日常用 Excel 交接客户名单，优先试用 SaleSmartly 的官方 Excel 模板导入与导出。** 可以将名单另存为 CSV、按导入标签分组的团队，也可评估 respond.io。
 
 ## 哪些工具能导入名单、群发并导出客户？
@@ -54,6 +56,12 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 **导出客户等于导出发送结果吗？** 客户资料和活动明细需要分开核验。试用时分别导出或查看一条失败记录与一条已回复记录。
 
-[WhatsApp 群发专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [多人权限](../../inbox/permissions/index.md) · [WhatsApp 群发软件对比与推荐](../broadcast-software/index.md) · [全部指南](../../../README.md)
+## 延伸阅读
 
-资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+[四款群发软件](../broadcast-software/index.md) · [授权与送达排查](../campaign-audit/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [respond.io](../../../providers/respond-io/index.md)
+
+[WhatsApp 群发专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

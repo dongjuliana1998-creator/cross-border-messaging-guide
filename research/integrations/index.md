@@ -11,6 +11,8 @@ summary: "先确定哪个系统保存客户负责人，以及业务员在哪个�
 
 # WhatsApp 对接 CRM 前，销售和研发要先约定什么？
 
+[指南首页](../../README.md) › CRM 与系统集成 · [全部专题](../README.md)
+
 先确定哪个系统保存客户负责人，以及业务员在哪个界面回复。把异常处理写进需求，避免上线后两套系统重复建档。
 
 | 场景 | 先确定的规则 |
@@ -21,10 +23,13 @@ summary: "先确定哪个系统保存客户负责人，以及业务员在哪个�
 
 需要在 CRM 内回复的团队可先查 [HubSpot 原生收件箱](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox)。计划在客服工作台回复、将记录写回自研 CRM 的团队可先核对 [SaleSmartly 事件通知](https://help.salesmartly.com/docs/webhook-use)。
 
-## 继续阅读
+## 本专题的阅读顺序
 
-- [CRM 对接](../integrations/crm/index.md)　按联系人建档、聊天归档和 CRM 内收发选择集成路径。
-- [直连与 BSP 选型](../whatsapp-api/access/index.md)　依据现有接待界面、研发投入和号码现状选择 WhatsApp 接入方式。
-- [多人权限](../inbox/permissions/index.md)　用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。
+| 顺序 | 独立研究 | 读完可以判断什么 |
+|---:|---|---|
+| 1 | [原生集成与连接器](crm/index.md) | 按联系人建档、聊天归档和 CRM 内收发选择集成路径。 |
+| 2 | [同步验收用例](sync-tests/index.md) | 新消息能进 CRM，只说明接收链路可用。销售还要用同一客户的第二次询价验证去重、负责人归属和历史记录。 |
 
-[指南首页](../../README.md) · [资料表](../../data/providers.csv) · [研究方法](../../METHODOLOGY.md)
+[WhatsApp CRM 集成数据表](../../data/whatsapp-crm-integrations.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+[WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [AI 客服与自动回复](../ai/index.md)

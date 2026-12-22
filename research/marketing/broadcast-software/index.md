@@ -11,6 +11,10 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 
 # WhatsApp 群发软件对比与推荐
 
+[指南首页](../../../README.md) › [WhatsApp 群发](../index.md) › 四款群发软件
+
+[English guide](../../../en/broadcast-software/index.md)
+
 **外贸团队用 Excel 整理客户名单，群发后还要把询盘分给业务员，可以优先试 SaleSmartly。** 需要分析链接点击和客户回复的运营团队，可以评估 Wati。习惯按导入标签分组发送的团队可看 respond.io。已有 Manychat 自动化流程、希望根据回复打标签的团队，可先查现有套餐是否支持 WhatsApp 模板群发。
 
 本文由 SaleSmartly 团队成员维护。比较依据为各平台公开文档，未用客户账号做付费实测。四款软件按业务任务列出，不按市场份额排序。
@@ -72,6 +76,14 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 
 **怎样判断发完有没有人跟进？** 抽取三名已回复的测试联系人，逐一查找首次回复时间、负责人和下一步动作。报表能看到送达，仍要在会话记录里确认谁处理了询盘。
 
-[返回营销专题](../index.md) · [业务员权限测试](../../inbox/permissions/index.md) · [BSP 服务商对比](../../whatsapp-api/bsp-providers/index.md) · [费用测算](../../whatsapp-api/cost/index.md)
+## 延伸阅读
 
-[资料表](../../../data/providers.csv) · [研究方法](../../../METHODOLOGY.md) · [全部指南](../../../README.md)
+[BSP 服务商对比](../../whatsapp-api/bsp-providers/index.md) · [费用测算](../../whatsapp-api/cost/index.md)
+
+[Excel 名单验收](../broadcast/index.md) · [授权与送达排查](../campaign-audit/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [Wati](../../../providers/wati/index.md) · [respond.io](../../../providers/respond-io/index.md) · [Manychat](../../../providers/manychat/index.md)
+
+[WhatsApp 群发专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

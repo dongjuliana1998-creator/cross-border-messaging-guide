@@ -11,6 +11,10 @@ summary: "按团队已有系统、号码数量和收发量，比较四家服务�
 
 # WhatsApp 官方 BSP 服务商对比与推荐
 
+[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) › 四家 BSP 对比
+
+[English guide](../../../en/bsp-providers/index.md)
+
 **在中国办公、由几名业务员共用 WhatsApp 号码的外贸团队，建议先试用 SaleSmartly，验证询盘分配、群发和交接。** 已在阿里云管理业务系统的团队，可以先评估 Chat App 消息服务。已有开发团队、希望把 WhatsApp 接进现有应用，可以比较 Twilio 和 360dialog，重点看双向消息量和号码数对账单的影响。
 
 本文由 SaleSmartly 团队成员维护。以下按公开文档比较四条采购路径，服务商身份依据各家公开说明，未逐一通过 Meta 后台验证。本文不代表 Meta 的排名或背书。
@@ -63,4 +67,14 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 
 [返回 API 专题](../index.md) · [直连还是找 BSP](../access/index.md) · [详细费用测算](../cost/index.md) · [群发软件对比](../../marketing/broadcast-software/index.md)
 
-[资料表](../../../data/providers.csv) · [研究方法](../../../METHODOLOGY.md) · [全部指南](../../../README.md)
+## 延伸阅读
+
+[群发软件对比](../../marketing/broadcast-software/index.md)
+
+[直连还是找 BSP](../access/index.md) · [消息费用测算](../cost/index.md) · [蓝标与订阅认证](../verification/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [Alibaba Cloud ChatApp](../../../providers/alibaba-cloud/index.md) · [Twilio](../../../providers/twilio/index.md) · [360dialog](../../../providers/360dialog/index.md)
+
+[WhatsApp API 与 BSP 专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

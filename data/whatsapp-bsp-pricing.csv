@@ -1,0 +1,5 @@
+服务商,产品或路径,收费项目,计费口径,另行核对,来源,核对日期
+SaleSmartly,自有 BSP,通道服务费,0,Meta 消息费及软件坐席,https://help.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-22
+Alibaba Cloud,ChatApp,服务费,按适用模板及服务会话等规则,合同费率及会话数,https://www.alibabacloud.com/help/en/chatapp/notice-on-the-change-of-whatsapp-billing-rules-and-the-latest-catalog-price,2026-12-22
+Twilio,WhatsApp API,处理费,适用收发每条 0.005 美元,Meta 费用与特殊合同,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-22
+360dialog,Regular 欧元月付,号码月费,每号码 49 欧元每月,消息费与工作台,https://360dialog.com/pricing,2026-12-22

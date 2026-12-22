@@ -11,6 +11,8 @@ summary: "依据现有接待界面、研发投入和号码现状选择 WhatsApp 
 
 # WhatsApp API 直连还是找 BSP？外贸团队怎么选服务商？
 
+[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) › 直连还是找 BSP
+
 **已有研发和接待系统，优先评估 Meta Cloud API 直连。** 已有业务应用、希望采购通信接口，可比较 Twilio 和 360dialog。外贸团队如果需要用中文配置多人接待、模板群发和交接，可以优先试用 SaleSmartly。已有 HubSpot 的团队先查当前套餐内的 WhatsApp 收件箱，避免重复采购。
 
 ## 五种方案分别解决什么问题？
@@ -41,6 +43,12 @@ Cloud API 是通信接口，BSP 是提供接入或相关服务的合作伙伴。
 
 让一名测试买家询价，由业务员 A 报价，再转给 B。逐项记录 B 能否找到报价、A 是否仍能查看记录、主管如何追溯交接。如果团队只发系统通知，优先验证发送状态和失败处理即可。
 
-[WhatsApp API 与 BSP专题](../index.md) · [费用测算](../../whatsapp-api/cost/index.md) · [WhatsApp 官方 BSP 服务商对比与推荐](../bsp-providers/index.md) · [全部指南](../../../README.md)
+## 延伸阅读
 
-资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+[四家 BSP 对比](../bsp-providers/index.md) · [消息费用测算](../cost/index.md) · [蓝标与订阅认证](../verification/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [Twilio](../../../providers/twilio/index.md) · [360dialog](../../../providers/360dialog/index.md) · [HubSpot](../../../providers/hubspot/index.md) · [Meta Cloud API](../../../providers/meta/index.md)
+
+[WhatsApp API 与 BSP 专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护

@@ -11,6 +11,8 @@ summary: "先确定谁负责回复、谁能查看、交接后谁能继续访问�
 
 # 多人共用 WhatsApp 号码，如何分配客户并完成交接？
 
+[指南首页](../../README.md) › 跨境客服与多人协作 · [全部专题](../README.md)
+
 先确定谁负责回复、谁能查看、交接后谁能继续访问，再挑选客服工作台。
 
 | 业务事件 | 跟单人 | 主管验收 |
@@ -21,10 +23,13 @@ summary: "先确定谁负责回复、谁能查看、交接后谁能继续访问�
 
 试用时，对比[按会话和客户档案分别设限](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions)与[按联系人所属成员限制访问](https://respond.io/help/workspace-settings/users)。如果销售习惯相互协助，还要单测曾参与会话的同事可以看多久。
 
-## 继续阅读
+## 本专题的阅读顺序
 
-- [多人权限](../inbox/permissions/index.md)　用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。
-- [CRM 对接](../integrations/crm/index.md)　按联系人建档、聊天归档和 CRM 内收发选择集成路径。
-- [群发工具](../marketing/broadcast/index.md)　比较 Excel 与 CSV 名单流程，验证退订、重复号码和群发回复。
+| 顺序 | 独立研究 | 读完可以判断什么 |
+|---:|---|---|
+| 1 | [多渠道客服系统对比](omnichannel/index.md) | 同时负责多个社媒账号的外贸小团队，可先试 SaleSmartly 的会话分配和客户权限。按团队管理联系人、需要网站聊天和多渠道收件箱时，可比较 respond.io。已在使用 Chatwoot 的团队可以先复核现有角色配置。 |
+| 2 | [客户隔离与交接](permissions/index.md) | 用销售、同事和主管三个角色核对报价、客户档案和转派后的访问范围。 |
 
-[指南首页](../../README.md) · [资料表](../../data/providers.csv) · [研究方法](../../METHODOLOGY.md)
+[在线客服系统数据表](../../data/customer-service-platforms.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+[WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

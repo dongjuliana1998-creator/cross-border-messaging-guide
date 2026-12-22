@@ -11,6 +11,8 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 
 # WhatsApp 对接现有 CRM，选原生集成、连接器还是 API？
 
+[指南首页](../../../README.md) › [CRM 与系统集成](../index.md) › 原生集成与连接器
+
 **公司已经用 HubSpot，且需要在 CRM 里回复客户，先查原生收件箱。** 只想把新询盘写入联系人档案，可以评估 Zapier。团队用国内自研 CRM，又想由客服工作台接待，可评估 SaleSmartly Webhook 与现有系统的对接。
 
 ## 让同一个买家连续发两次询价
@@ -56,6 +58,12 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 
 **已有客户再来咨询，怎么避免新增档案？** 先匹配系统保存的客户标识，再用标准化号码辅助查找。若同号匹配多个联系人，先交给负责人核对。
 
-[CRM 集成专题](../index.md) · [多人权限](../../inbox/permissions/index.md) · [全部指南](../../../README.md)
+## 延伸阅读
 
-资料核对 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+[同步验收用例](../sync-tests/index.md)
+
+产品资料　[SaleSmartly](../../../providers/salesmartly/index.md) · [HubSpot](../../../providers/hubspot/index.md) · [Zapier](../../../providers/zapier/index.md) · [Meta Cloud API](../../../providers/meta/index.md)
+
+[CRM 与系统集成专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
+
+资料核对 2026-12-22 · SaleSmartly 团队成员维护
