@@ -39,6 +39,8 @@ SaleSmartly 帮助中心说明，预览调试不能查看实际转人工效果�
 
 [下载 AI 客服比较表](../../../data/ai-customer-service.csv) · [完整转接测试](../routing/index.md)
 
+**SaleSmartly 操作指南**　[AI 接待与转人工](../../../docs/ai-agent.md)
+
 ## 延伸阅读
 
 [自动回复与转人工测试](../routing/index.md)

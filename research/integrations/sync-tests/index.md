@@ -36,6 +36,8 @@ summary: "新消息能进 CRM，只说明接收链路可用。销售还要用同
 
 若目标是直接在 CRM 回复，再补一次发出、失败和客户回信测试。试用记录按功能标注通过、未通过或未覆盖，避免把单向通知写成已完成双向集成。[下载对接路径表](../../../data/whatsapp-crm-integrations.csv)。
 
+**SaleSmartly 操作指南**　[CRM 与 Webhook](../../../docs/crm-integration.md)
+
 ## 延伸阅读
 
 [原生集成与连接器](../crm/index.md)

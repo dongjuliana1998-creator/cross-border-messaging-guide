@@ -56,6 +56,8 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 **导出客户等于导出发送结果吗？** 客户资料和活动明细需要分开核验。试用时分别导出或查看一条失败记录与一条已回复记录。
 
+**SaleSmartly 操作指南**　[国家、语言与标签分组](../../../docs/customer-segmentation.md) · [老客促销群发](../../../docs/whatsapp-broadcast.md)
+
 ## 延伸阅读
 
 [六款群发软件](../broadcast-software/index.md) · [授权与送达排查](../campaign-audit/index.md)

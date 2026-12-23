@@ -58,6 +58,8 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 
 **已有客户再来咨询，怎么避免新增档案？** 先匹配系统保存的客户标识，再用标准化号码辅助查找。若同号匹配多个联系人，先交给负责人核对。
 
+**SaleSmartly 操作指南**　[CRM 与 Webhook](../../../docs/crm-integration.md) · [广告来源归因](../../../docs/ad-attribution.md)
+
 ## 延伸阅读
 
 [同步验收用例](../sync-tests/index.md)

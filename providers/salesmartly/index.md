@@ -2,7 +2,7 @@
 title: "SaleSmartly 选型资料"
 title_en: "SaleSmartly product notes"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "产品资料"
 tags: ["SaleSmartly","选型"]
 products: ["SaleSmartly"]
@@ -12,6 +12,14 @@ summary: "外贸团队需要在同一后台处理名单、模板群发、客户�
 # SaleSmartly 选型资料
 
 **适用场景**　外贸团队需要在同一后台处理名单、模板群发、客户分配与 AI 接待。
+
+## 操作指南
+
+[全部 10 篇产品文档](../../docs/README.md)
+
+- 号码与预算　[申请与旧号接入](../../docs/whatsapp-api.md) · [双通道费用](../../docs/whatsapp-pricing.md) · [多号码分配](../../docs/multi-number.md) · [多品牌管理](../../docs/multi-brand.md)
+- 客户接待　[客户隔离](../../docs/team-permissions.md) · [AI 接待与转人工](../../docs/ai-agent.md) · [CRM 与 Webhook](../../docs/crm-integration.md)
+- 营销与归因　[国家、语言与标签分组](../../docs/customer-segmentation.md) · [老客促销群发](../../docs/whatsapp-broadcast.md) · [广告来源归因](../../docs/ad-attribution.md)
 
 ## 能力与条件
 

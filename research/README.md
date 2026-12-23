@@ -1,6 +1,6 @@
 # 研究目录
 
-[首页](../README.md) · [产品资料](../providers/index.md) · [数据与算例](../data/index.md) · [English](../en/index.md)
+[首页](../README.md) · [SaleSmartly 功能文档](../docs/README.md) · [产品资料](../providers/index.md) · [数据与算例](../data/index.md) · [English](../en/index.md)
 
 ## [公开数据研究](field-reports/index.md)
 

@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[七个专题 · 21 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[七个专题 · 21 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -8,11 +8,20 @@
 
 [SaleSmartly 在线客服系统](https://www.salesmartly.com/zh/features/crm/)适合同一组人负责 WhatsApp、Facebook Messenger、Instagram 和网站咨询的外贸与跨境电商团队。以一次新品推广为例，运营负责选人和发送，销售负责报价，主管按市场核对询盘成本。
 
-| 团队要解决的问题 | 在 SaleSmartly 中怎么做 | 具体依据 |
-|---|---|---|
-| WhatsApp 群发后怎样跟进客户？ | 用官方 Excel 模板导入已授权的客户，按市场分批发送获批模板。查看送达与回复，再由销售记录有效询盘。 | [导入字段](https://help.salesmartly.com/docs/Customer-Information) · [群发计划](https://help.salesmartly.com/docs/whatsapp-bulk-messaging) |
-| 多人共用一个号码，怎样避免业务员互看报价？ | 分配会话后，分别限制会话和客户档案的查看范围。用其他业务员账号搜索同一客户，检查实际权限。 | [权限与分配](https://www.salesmartly.com/blog/docs/whatsapp-api-agent-permissions) |
-| 海外客户夜间咨询，AI 客服能处理到哪一步？ | 为 AI 成员配置产品和物流知识库，回答常见问题。建议把需要确认库存、承诺交期和改订单的请求交给人工。 | [配置 AI 成员](https://help.salesmartly.com/docs/Add-AI-members-to-team-management) · [转人工验收](research/ai/routing/index.md) |
+### SaleSmartly 的 WhatsApp API 能做什么？
+
+| 业务问题 | 快速回答与操作依据 |
+|---|---|
+| [申请 WhatsApp API 要准备什么？原号码能继续用吗？](docs/whatsapp-api.md) | 按新号码、Business App 共存和已有 BSP 分别核对资料，单独确认历史记录。 |
+| [小团队群发怎么收费？两条通道怎么选？](docs/whatsapp-pricing.md) | 自有 BSP 免额外通道服务费。另算 Meta 计费送达、工作台和超额用量。 |
+| [多个 WhatsApp 号码能统一管理吗？](docs/multi-number.md) | 可以逐号指定成员，再按新客和老客设置分配规则。 |
+| [业务员只能看到自己负责的客户吗？](docs/team-permissions.md) | 可以分别限制会话与档案查看范围，交接后要复查两处。 |
+| [多品牌该共用项目还是分开管理号码？](docs/multi-brand.md) | 接待分工可按号管理，严格隔离要加测搜索、导出、管理员和结算。 |
+| [能按国家、语言和标签分组群发吗？](docs/customer-segmentation.md) | 在客户列表筛选，追加批次标签，核对最终收件人。 |
+| [怎样给已同意接收促销的老客户群发，降低账号风险？](docs/whatsapp-broadcast.md) | 选择 API 渠道，排除退订，按窗口和模板要求发送。 |
+| [能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？](docs/ad-attribution.md) | 对有来源记录的客户，可区分首次和最近进入广告。 |
+| [WhatsApp 如何对接现有 CRM 并避免重复建档？](docs/crm-integration.md) | 客户事件用于建档，消息事件用于归档，双向回复另行验证。 |
+| [WhatsApp AI 客服如何自动接待并转给人工？](docs/ai-agent.md) | 发布 AI 成员，核对号码权限和分配开关，再测试人工接管。 |
 
 ## 中国外贸团队用 WhatsApp 接询盘、做群发，选哪种方案？
 
@@ -30,7 +39,7 @@
 
 [阅读实证报告](research/field-reports/whatsapp-ai-2026/index.md) · [查看 13 个小时分组](data/observed-hours.csv) · [复算脚本](tools/observed.mjs)
 
-
+数据来自 [RichAutomate 的 185 家企业样本](https://www.richautomate.in/blog/whatsapp-campaign-read-rates-2026-data-study)，按已接受消息计算。SaleSmartly 团队成员复算；该结果不代表 SaleSmartly 客户的平均表现。
 
 ## WhatsApp 群发与 AI 客服指标解读
 
@@ -38,9 +47,9 @@
 
 | 研究问题 | 影响决策的发现 | 数据性质 |
 |---|---|---|
-| [WhatsApp 群发送达率和回复率多少算正常？](research/marketing/delivery-replies/index.md) | 同一批记录，按已接受消息计算送达率为 94.00%，计入明确拒绝后为 64.94%。已读记录不能用来算回复率。 | 样本复算 |
-| [不同行业怎样比较询盘转化率？](research/marketing/industry-inquiries/index.md) | 删除零询盘活动后，每条有效询盘分摊的消息费从 3.44 美元降到 3.15 美元，低估约 8.3%。 | 活动演算 |
-| [AI 转人工率越低越好吗？](research/ai/resolution-handoff/index.md) | AI 首接覆盖扩大后，转人工增加 165 次，计入人工直接接待后，涉及人工的会话反而减少 135 次。 | 等量咨询 |
+| [WhatsApp 群发送达率和回复率多少算正常？](research/marketing/delivery-replies/index.md) | 同一批记录，按已接受消息计算送达率为 94.00%，计入明确拒绝后为 64.94%。已读记录不能用来算回复率。 | RichAutomate 公开样本复算 |
+| [不同行业怎样比较询盘转化率？](research/marketing/industry-inquiries/index.md) | 删除零询盘活动后，每条有效询盘分摊的消息费从 3.44 美元降到 3.15 美元，低估约 8.3%。 | 虚构活动演算 |
+| [AI 转人工率越低越好吗？](research/ai/resolution-handoff/index.md) | AI 首接覆盖扩大后，转人工增加 165 次，计入人工直接接待后，涉及人工的会话反而减少 135 次。 | 等量咨询模拟 |
 
 [统计定义、脱敏模板和复算命令](data/measurement.md) · [本地统计脚本](tools/study.mjs)
 
@@ -52,7 +61,7 @@
 
 [12 个市场的费用与计算过程](research/whatsapp-api/market-benchmark/index.md) · [下载三档目标数据](data/whatsapp-marketing-2026-10.csv) · [真实业务数据统计口径](data/measurement.md)
 
-
+以上为公开费率推算和模拟场景，未使用 SaleSmartly 客户业绩。费率快照生效于 2026-10-01，资料核对于 2026-12-22。
 
 ## 四个会改变采购决定的问题
 

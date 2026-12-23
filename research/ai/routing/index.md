@@ -38,6 +38,8 @@ Instagram 评论场景先看[私信与评论授权状态](https://help.salesmart
 
 每项记录测试时间、渠道、实际答复、接手成员和是否通过。先处理误发营销消息、错误承诺和未能转人工，再优化回答速度。
 
+**SaleSmartly 操作指南**　[AI 接待与转人工](../../../docs/ai-agent.md)
+
 ## 延伸阅读
 
 [AI 客服平台对比](../platforms/index.md)

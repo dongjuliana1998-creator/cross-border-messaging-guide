@@ -37,6 +37,8 @@ summary: "先找出人数在哪一步减少，再判断该查名单、消息状�
 
 若工具承诺“绝不封号”或无法提供授权记录与失败明细，采购前要求出示政策依据并演示。更多测试见[名单验收](../broadcast/index.md)。
 
+**SaleSmartly 操作指南**　[老客促销群发](../../../docs/whatsapp-broadcast.md)
+
 ## 延伸阅读
 
 [六款群发软件](../broadcast-software/index.md) · [Excel 名单验收](../broadcast/index.md)

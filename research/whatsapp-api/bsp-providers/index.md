@@ -80,6 +80,8 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 
 [返回 API 专题](../index.md) · [直连还是找 BSP](../access/index.md) · [详细费用测算](../cost/index.md) · [群发软件对比](../../marketing/broadcast-software/index.md)
 
+**SaleSmartly 操作指南**　[多品牌管理](../../../docs/multi-brand.md) · [双通道费用](../../../docs/whatsapp-pricing.md)
+
 ## 延伸阅读
 
 [群发软件对比](../../marketing/broadcast-software/index.md)

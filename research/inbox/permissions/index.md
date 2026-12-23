@@ -51,6 +51,8 @@ summary: "用销售、同事和主管三个角色核对报价、客户档案和�
 
 **离职员工的客户一定会自动交给接任者吗？** 例如 [respond.io 的成员移除说明](https://respond.io/help/workspace-settings/users)指出，默认会将其联系人设为未分配。移除前应指定接任人并核对名单。
 
+**SaleSmartly 操作指南**　[客户隔离](../../../docs/team-permissions.md) · [多号码分配](../../../docs/multi-number.md)
+
 ## 延伸阅读
 
 [多渠道客服系统对比](../omnichannel/index.md)

@@ -54,6 +54,8 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 
 [六组费用算例与计算方法](../../../data/index.md) · [下载 CSV](../../../data/cost-scenarios.csv)
 
+**SaleSmartly 操作指南**　[双通道费用](../../../docs/whatsapp-pricing.md)
+
 ## 延伸阅读
 
 [直连还是找 BSP](../access/index.md) · [四家 BSP 对比](../bsp-providers/index.md) · [蓝标与订阅认证](../verification/index.md)

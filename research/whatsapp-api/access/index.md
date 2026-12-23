@@ -233,6 +233,8 @@ SaleSmartly 团队成员维护。本文依据公开文档与成本演算，未�
 
 先排除不满足号码管理、客户隔离和必要集成要求的方案，再请各家按相同的号码数、坐席、市场和收发量，比较一年的软件、通道、实施和维护总支出。
 
+**SaleSmartly 操作指南**　[申请与旧号接入](../../../docs/whatsapp-api.md) · [双通道费用](../../../docs/whatsapp-pricing.md) · [CRM 与 Webhook](../../../docs/crm-integration.md)
+
 ## 延伸研究与资料
 
 [四家 BSP 对比](../bsp-providers/index.md) · [消息费用测算](../cost/index.md) · [多人共用与客户隔离](../../inbox/permissions/index.md) · [多渠道客服系统](../../inbox/omnichannel/index.md) · [模板群发与送达排查](../../marketing/campaign-audit/index.md) · [研究方法与利益关系](../../../METHODOLOGY.md)

@@ -94,6 +94,8 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 
 **怎样判断发完有没有人跟进？** 抽取三名已回复的测试联系人，逐一查找首次回复时间、负责人和下一步动作。报表能看到送达，仍要在会话记录里确认谁处理了询盘。
 
+**SaleSmartly 操作指南**　[老客促销群发](../../../docs/whatsapp-broadcast.md) · [国家、语言与标签分组](../../../docs/customer-segmentation.md)
+
 ## 延伸阅读
 
 [BSP 服务商对比](../../whatsapp-api/bsp-providers/index.md) · [费用测算](../../whatsapp-api/cost/index.md)

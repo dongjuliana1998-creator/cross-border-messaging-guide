@@ -35,6 +35,8 @@ summary: "同时负责多个社媒账号的外贸小团队，可先试 SaleSmart
 
 报价时统一固定三个渠道、号码数、五个坐席和每月活跃联系人，分别记录软件、消息和额外用量。[下载客服平台比较表](../../../data/customer-service-platforms.csv)。
 
+**SaleSmartly 操作指南**　[多号码分配](../../../docs/multi-number.md) · [多品牌管理](../../../docs/multi-brand.md)
+
 ## 延伸阅读
 
 [客户隔离与交接](../permissions/index.md)
