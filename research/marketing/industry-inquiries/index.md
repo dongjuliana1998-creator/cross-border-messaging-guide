@@ -50,3 +50,5 @@ summary: "同一组数据中，回复率更高的团队，回复转成有效询�
 [延伸阅读：公开样本中的发送时段、行业转化与 AI 接待口径](../../field-reports/whatsapp-ai-2026/index.md)
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+
+**延伸选型**　[老客促销平台选择](../../../research/marketing/returning-customer-promotions/index.md)

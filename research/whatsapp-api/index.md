@@ -2,10 +2,10 @@
 title: "接入 WhatsApp API，先选通道还是先选工作台？"
 title_en: "WhatsApp API and BSP"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp API 与 BSP","选型指南"]
-products: ["Meta","SaleSmartly","Twilio","360dialog","HubSpot","Alibaba Cloud ChatApp"]
+products: ["Meta","SaleSmartly","Twilio","360dialog","HubSpot","Alibaba Cloud ChatApp","respond.io"]
 summary: "已有接待系统的企业先评估接口，销售仍在手机上轮流回复的企业先试共享工作台。"
 ---
 
@@ -34,5 +34,10 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 | 5 | [12 个市场的群发预算](market-benchmark/index.md) | 按单条有效询盘 3、5、10 美元的目标，倒推各市场的最低询盘人数。 |
 
 [WhatsApp BSP 费用数据表](../../data/whatsapp-bsp-pricing.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+## 商业选型研究
+
+- [申请 WhatsApp Business API 要准备什么？新号、共存和已有 BSP 的接入选择](application-options/index.md) 先区分测试、正式上线和保留老号，要求服务商列出可保留的业务资产。
+- [多品牌企业选哪家 WhatsApp BSP？号码归属、客户隔离与退出成本对比](multi-brand-bsp/index.md) 按品牌主体划分 WABA、接待权限和结算责任，用撤出一个品牌检验独立性。
 
 [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

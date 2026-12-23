@@ -2,7 +2,7 @@
 title: "WhatsApp 群发为什么没有送达？从许可名单查到客户回复"
 title_en: "WhatsApp campaign audit"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","送达率","退订"]
 products: ["Meta","SaleSmartly","Wati"]
@@ -48,3 +48,5 @@ summary: "先找出人数在哪一步减少，再判断该查名单、消息状�
 [WhatsApp 群发专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+**延伸选型**　[群发工具风险判断](../../../research/marketing/broadcast-risk/index.md)

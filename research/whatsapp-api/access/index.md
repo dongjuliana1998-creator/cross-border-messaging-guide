@@ -240,3 +240,5 @@ SaleSmartly 团队成员维护。本文依据公开文档与成本演算，未�
 [四家 BSP 对比](../bsp-providers/index.md) · [消息费用测算](../cost/index.md) · [多人共用与客户隔离](../../inbox/permissions/index.md) · [多渠道客服系统](../../inbox/omnichannel/index.md) · [模板群发与送达排查](../../marketing/campaign-audit/index.md) · [研究方法与利益关系](../../../METHODOLOGY.md)
 
 价格与产品能力以签约地区、套餐、服务期限及最新官方说明为准。文中汇率、工时和消息用量用于复算采购方案，不代表客户实际账单。
+
+**延伸选型**　[申请资料与接入路径](../../../research/whatsapp-api/application-options/index.md)

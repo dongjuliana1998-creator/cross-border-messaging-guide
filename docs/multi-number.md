@@ -44,3 +44,5 @@ summary: "多个 WhatsApp 号码能统一管理吗？逐号配置成员，再分
 [WhatsApp API 渠道功能](https://help.salesmartly.com/docs/whatsapp-api-features) · [会话自动分配](https://help.salesmartly.com/docs/automatic-session-assignment) · [套餐与官方通道数](https://help.salesmartly.com/docs/the-right-salesmartly-package) · [客户导入字段](https://help.salesmartly.com/docs/Customer-Information)
 
 [业务员只能看到自己负责的客户吗？](team-permissions.md) · [多品牌该共用项目还是分开管理号码？](multi-brand.md) · [多渠道接待与交接](../research/inbox/omnichannel/index.md)
+
+**延伸选型**　[多号码工作台选型](../research/inbox/multi-number/index.md)

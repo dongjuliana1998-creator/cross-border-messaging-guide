@@ -55,3 +55,5 @@ summary: "能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？区分首�
 [2026 年 7 月更新日志](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open) · [在线聊天客户画像](https://help.salesmartly.com/docs/build-customer-profile-new) · [客户隐私加密展示](https://help.salesmartly.com/docs/customer-privacy-encryption-display) · [Webhook 使用说明](https://help.salesmartly.com/docs/webhook-use)
 
 [WhatsApp 如何对接现有 CRM 并避免重复建档？](crm-integration.md) · [能按国家、语言和标签分组群发吗？](customer-segmentation.md) · [广告线索与 CRM 对接](../research/integrations/crm/index.md)
+
+**延伸选型**　[广告来源与成交归因](../research/integrations/whatsapp-ad-attribution/index.md)

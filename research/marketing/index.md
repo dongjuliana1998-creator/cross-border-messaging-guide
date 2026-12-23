@@ -2,10 +2,10 @@
 title: "WhatsApp 营销活动从名单到回复怎么分工？"
 title_en: "WhatsApp Marketing"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
-products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow","Meta"]
+products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow","Meta","360dialog"]
 summary: "一次群发涉及名单许可、消息模板、费用和回复归属。用同一个活动编号串起这四项记录。"
 ---
 
@@ -34,5 +34,11 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 | 5 | [行业询盘转化率](industry-inquiries/index.md) | 同一组数据中，回复率更高的团队，回复转成有效询盘的比例可能更低。 |
 
 [WhatsApp 群发工具数据表](../../data/whatsapp-broadcast-tools.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+## 商业选型研究
+
+- [WhatsApp 群发软件怎么判断封号风险？官方 API 与非官方工具采购对比](broadcast-risk/index.md) 查号码归属、退订和异常处置，识别不能承担企业主号业务的方案。
+- [WhatsApp 能按国家、语言和标签分组群发吗？三种名单管理方案对比](audience-segmentation/index.md) 比较一次性名单、动态分组和排除名单，用发送前变更测试漏发与误发。
+- [给已同意接收促销的 WhatsApp 老客户发消息，选哪个营销平台？](returning-customer-promotions/index.md) 按老客复购、销售回访和退订流程选择平台，用对照组估算增量订单。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

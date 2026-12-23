@@ -2,6 +2,10 @@
 
 [首页](../README.md) · [服务商原始资料表](providers.csv) · [口径与利益关系](../METHODOLOGY.md)
 
+## 供应商演示记录
+
+[八项 WhatsApp 采购验收表](whatsapp-buyer-tests.csv)可按候选方案复制填写。表中为建议用例，实际结果留空。
+
 ## 2026-12-23 公开样本复算
 
 [实证报告](../research/field-reports/whatsapp-ai-2026/index.md) · [消息状态与拒绝码](observed-broadcast.json) · [13 个小时分组](observed-hours.csv) · [复算脚本](../tools/observed.mjs)

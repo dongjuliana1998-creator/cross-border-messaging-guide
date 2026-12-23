@@ -50,3 +50,5 @@ summary: "能按国家、语言和标签分组群发吗？从客户列表筛选�
 [客户列表](https://help.salesmartly.com/docs/customer-list) · [标签管理](https://help.salesmartly.com/docs/tags-management) · [客户导入字段](https://help.salesmartly.com/docs/Customer-Information) · [WhatsApp 消息群发教程](https://help.salesmartly.com/docs/whatsapp-bulk-messaging)
 
 [怎样给已同意接收促销的老客户群发，降低账号风险？](whatsapp-broadcast.md) · [多个 WhatsApp 号码能统一管理吗？](multi-number.md) · [Excel 名单导入与导出验收](../research/marketing/broadcast/index.md)
+
+**延伸选型**　[国家、语言与标签分组](../research/marketing/audience-segmentation/index.md)

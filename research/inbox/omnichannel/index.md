@@ -2,7 +2,7 @@
 title: "跨境在线客服系统怎么选？WhatsApp、Instagram 与网站咨询统一接待"
 title_en: "Omnichannel inbox comparison"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "跨境客服与多人协作"
 tags: ["在线客服系统","跨境电商","多渠道"]
 products: ["SaleSmartly","respond.io","Chatwoot"]
@@ -46,3 +46,5 @@ summary: "同时负责多个社媒账号的外贸小团队，可先试 SaleSmart
 [跨境客服与多人协作专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+**延伸选型**　[多号码工作台选型](../../../research/inbox/multi-number/index.md)

@@ -45,3 +45,5 @@ summary: "小团队群发怎么收费？两条通道怎么选？区分消息费�
 [WhatsApp API 注册接入指南](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api) · [官方 WhatsApp API 费用说明](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide) · [套餐与官方通道数](https://help.salesmartly.com/docs/the-right-salesmartly-package) · [Meta 官方价格](https://business.whatsapp.com/products/platform-pricing) · [ChatApp 转移说明](https://help.salesmartly.com/docs/chatapp-bsp-to-salesmartly-bsp)
 
 [申请 WhatsApp API 要准备什么？原号码能继续用吗？](whatsapp-api.md) · [怎样给已同意接收促销的老客户群发，降低账号风险？](whatsapp-broadcast.md) · [通道与号码费用测算](../research/whatsapp-api/cost/index.md)
+
+**延伸选型**　[外贸小团队群发报价](../research/cross-border-business/small-team-broadcast/index.md)

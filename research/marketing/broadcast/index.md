@@ -2,7 +2,7 @@
 title: "外贸团队如何选择支持 Excel 名单的 WhatsApp 群发工具？"
 title_en: "WhatsApp Broadcast Tools"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","群发工具","外贸团队"]
 products: ["SaleSmartly","respond.io"]
@@ -70,3 +70,5 @@ summary: "比较 Excel 与 CSV 名单流程，验证退订、重复号码和群�
 
 
 [十行名单与冲突处理](../../../research/cross-border-business/handoff/index.md)
+
+**延伸选型**　[国家、语言与标签分组](../../../research/marketing/audience-segmentation/index.md)

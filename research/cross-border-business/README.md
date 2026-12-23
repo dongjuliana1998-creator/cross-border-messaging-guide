@@ -4,4 +4,8 @@
 - [WhatsApp BSP 有中文支持吗？怎样验收中文后台和售后？](chinese-support/index.md) 把中文操作、中文工单和故障处理分开验收，核查实际结算主体。
 - [展会名单导入 WhatsApp 后，怎样避免重复营销和客户错分？](handoff/index.md) 用同一批样例区分营销许可、消息归档与销售归属。
 
+## 商业选型研究
+
+- [中国外贸小团队选哪款 WhatsApp 群发软件？同一后台接待回复与五人费用对比](small-team-broadcast/index.md) 按五人团队的收发量、活动频次与接待需求，算出何时值得多付软件月费。
+
 [全部专题](../README.md)

@@ -1,0 +1,9 @@
+采购问题,判断依据,建议演示,建议通过条件,要求提供的证据,研究路径,候选方案,实际结果,备注
+接入 API 后能分清哪条广告带来成交吗？,只查广告来源看会话记录，回传成交先验点击 ID,同一买家先后点两条广告并下单一次,首次与最近来源都有记录，单笔订单只回传一次,脱敏回调与订单日志,research/integrations/whatsapp-ad-attribution/index.md,,,
+申请 WhatsApp API 要准备什么？,新号看注册，保留手机看共存，已有 BSP 先算迁移费,提供当前号码类型与管理员权限清单,分别列出可沿用资产、需重建模板与停机安排,正式号码接入计划,research/whatsapp-api/application-options/index.md,,,
+多个号码能在一个后台接待吗？,先看晚班能否接手原客服的老客,同一买家联系两个号码且原客服下班,晚班能识别来信号码并从正确号码回复,分配记录与客户侧截图,research/inbox/multi-number/index.md,,,
+怎么判断群发软件的封号风险？,查发送路径、退订执行和失败原因,测试联系人退订后再次导入名单,退订仍有效，后台能区分失败原因,最终名单与失败明细,research/marketing/broadcast-risk/index.md,,,
+五人外贸团队群发怎么收费？,按相同号码数、回复量和人工耗时比月支出,五人两号分别按每月一轮与四轮询价,软件、消息、接口与工时分开列示,两档月报价,research/cross-border-business/small-team-broadcast/index.md,,,
+能按国家、语言、标签分组群发吗？,一次性审批看名单快照，持续运营看动态更新,剔除二十人并新增二十人,逐人核对最终名单，退订者不再出现,发送前后成员差异表,research/marketing/audience-segmentation/index.md,,,
+给已授权老客发促销选哪个平台？,销售回访看分配，复购预算看增量订单,买家随机分两组，仅一组发促销,按原分组匹配付款买家且可复核退款,去标识化分组与订单汇总,research/marketing/returning-customer-promotions/index.md,,,
+多品牌号码管理选哪家 BSP？,先查资产归属，再验客户隔离和退出费用,模拟撤出一个品牌并收回代运营权限,其余品牌收发正常，撤出品牌可单独核账,资产清单与解约报价,research/whatsapp-api/multi-brand-bsp/index.md,,,

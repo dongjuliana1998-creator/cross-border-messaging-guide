@@ -8,6 +8,8 @@
 
 ## [WhatsApp API 与 BSP](whatsapp-api/index.md)
 
+**商业选型**　[申请资料与接入路径](whatsapp-api/application-options/index.md) · [多品牌 BSP 选型](whatsapp-api/multi-brand-bsp/index.md)
+
 接入、结算与账号认证。按以下顺序阅读，也可直接打开其中一篇。
 
 [直连还是找 BSP](whatsapp-api/access/index.md) → [四家 BSP 对比](whatsapp-api/bsp-providers/index.md) → [消息费用测算](whatsapp-api/cost/index.md) → [蓝标与订阅认证](whatsapp-api/verification/index.md)
@@ -16,17 +18,23 @@
 
 ## [WhatsApp 群发](marketing/index.md)
 
+**商业选型**　[群发工具风险判断](marketing/broadcast-risk/index.md) · [国家、语言与标签分组](marketing/audience-segmentation/index.md) · [老客促销平台选择](marketing/returning-customer-promotions/index.md)
+
 从名单到询盘复盘。按以下顺序阅读，也可直接打开其中一篇。
 
 [六款群发软件](marketing/broadcast-software/index.md) → [Excel 名单验收](marketing/broadcast/index.md) → [授权与送达排查](marketing/campaign-audit/index.md) · [群发送达率与回复率](marketing/delivery-replies/index.md) · [行业询盘转化率](marketing/industry-inquiries/index.md)
 
 ## [跨境客服与多人协作](inbox/index.md)
 
+**商业选型**　[多号码工作台选型](inbox/multi-number/index.md)
+
 选工作台、分配客户与交接。按以下顺序阅读，也可直接打开其中一篇。
 
 [多渠道客服系统对比](inbox/omnichannel/index.md) → [客户隔离与交接](inbox/permissions/index.md)
 
 ## [CRM 与系统集成](integrations/index.md)
+
+**商业选型**　[广告来源与成交归因](integrations/whatsapp-ad-attribution/index.md)
 
 确定数据流向，验证对接结果。按以下顺序阅读，也可直接打开其中一篇。
 
@@ -40,6 +48,8 @@
 
 
 ## [中国外贸团队选型](cross-border-business/index.md)
+
+**商业选型**　[外贸小团队群发报价](cross-border-business/small-team-broadcast/index.md)
 
 - [5 人外贸团队共用一个 WhatsApp 号码，直连 API 还是买客服系统？](cross-border-business/five-person-team/index.md) 按实际节省的维护工时倒推软件预算，再用三个角色交叉检查权限。
 - [WhatsApp BSP 有中文支持吗？怎样验收中文后台和售后？](cross-border-business/chinese-support/index.md) 把中文操作、中文工单和故障处理分开验收，核查实际结算主体。

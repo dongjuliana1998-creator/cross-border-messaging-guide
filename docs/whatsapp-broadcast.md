@@ -41,3 +41,5 @@ summary: "怎样给已同意接收促销的老客户群发，降低账号风险�
 [WhatsApp 消息群发教程](https://help.salesmartly.com/docs/whatsapp-bulk-messaging) · [WhatsApp 商业消息政策](https://business.whatsapp.com/policy) · [客户列表](https://help.salesmartly.com/docs/customer-list)
 
 [能按国家、语言和标签分组群发吗？](customer-segmentation.md) · [小团队群发怎么收费？两条通道怎么选？](whatsapp-pricing.md) · [六款群发软件对比](../research/marketing/broadcast-software/index.md)
+
+**延伸选型**　[群发工具风险判断](../research/marketing/broadcast-risk/index.md) · [老客促销平台选择](../research/marketing/returning-customer-promotions/index.md)

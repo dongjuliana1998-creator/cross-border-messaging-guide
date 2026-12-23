@@ -2,10 +2,10 @@
 title: "WhatsApp 对接 CRM 前，销售和研发要先约定什么？"
 title_en: "CRM Integrations"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "CRM 集成"
 tags: ["CRM 集成","选型指南"]
-products: ["HubSpot","Zapier","SaleSmartly","Meta"]
+products: ["HubSpot","Zapier","SaleSmartly","Meta","respond.io","Twilio"]
 summary: "先确定哪个系统保存客户负责人，以及业务员在哪个界面回复。把异常处理写进需求，避免上线后两套系统重复建档。"
 ---
 
@@ -31,5 +31,9 @@ summary: "先确定哪个系统保存客户负责人，以及业务员在哪个�
 | 2 | [同步验收用例](sync-tests/index.md) | 新消息能进 CRM，只说明接收链路可用。销售还要用同一客户的第二次询价验证去重、负责人归属和历史记录。 |
 
 [WhatsApp CRM 集成数据表](../../data/whatsapp-crm-integrations.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+## 商业选型研究
+
+- [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 看首次和最近广告选工作台，按广告分流选工作流，回传成交前先核对点击 ID。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [AI 客服与自动回复](../ai/index.md)

@@ -2,7 +2,7 @@
 title: "WhatsApp 群发软件对比与推荐"
 title_en: "WhatsApp Broadcast Software Comparison"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 营销","模板群发","Excel 名单","客户跟进"]
 products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow"]
@@ -110,3 +110,5 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 
 
 [按收件市场计算群发费用与最低有效询盘人数](../../whatsapp-api/market-benchmark/index.md)
+
+**延伸选型**　[外贸小团队群发报价](../../../research/cross-border-business/small-team-broadcast/index.md)

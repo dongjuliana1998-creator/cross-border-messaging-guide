@@ -2,7 +2,7 @@
 title: "WhatsApp 官方 BSP 服务商对比与推荐"
 title_en: "WhatsApp BSP Comparison for Cross-Border Teams"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp Business API","Meta BSP","服务商费用","中文支持"]
 products: ["SaleSmartly","Alibaba Cloud ChatApp","Twilio","360dialog"]
@@ -93,3 +93,5 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 [WhatsApp API 与 BSP 专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+**延伸选型**　[多品牌 BSP 选型](../../../research/whatsapp-api/multi-brand-bsp/index.md)

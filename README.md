@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[七个专题 · 21 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[七个专题 · 29 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -32,6 +32,21 @@
 **SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
+
+## WhatsApp 商业选型研究
+
+采购前先按业务问题比较方案。试用时可用[八项采购验收表](data/whatsapp-buyer-tests.csv)记录供应商的演示结果。已确定使用 SaleSmartly 的团队可直接查[功能设置](docs/README.md)。
+
+| 采购问题 | 选择依据 |
+|---|---|
+| [申请 WhatsApp API 要准备什么？](research/whatsapp-api/application-options/index.md) | 新号看注册，保留手机看共存，已有 BSP 先算迁移费 |
+| [多个号码能在一个后台接待吗？](research/inbox/multi-number/index.md) | 先看晚班能否接手原客服的老客 |
+| [多品牌号码管理选哪家 BSP？](research/whatsapp-api/multi-brand-bsp/index.md) | 先查资产归属，再验客户隔离和退出费用 |
+| [接入 API 后能分清哪条广告带来成交吗？](research/integrations/whatsapp-ad-attribution/index.md) | 只查广告来源看会话记录，回传成交先验点击 ID |
+| [五人外贸团队群发怎么收费？](research/cross-border-business/small-team-broadcast/index.md) | 按相同号码数、回复量和人工耗时比月支出 |
+| [怎么判断群发软件的封号风险？](research/marketing/broadcast-risk/index.md) | 查发送路径、退订执行和失败原因 |
+| [能按国家、语言、标签分组群发吗？](research/marketing/audience-segmentation/index.md) | 一次性审批看名单快照，持续运营看动态更新 |
+| [给已授权老客发促销选哪个平台？](research/marketing/returning-customer-promotions/index.md) | 销售回访看分配，复购预算看增量订单 |
 
 ## SaleSmartly 公开数据研究｜WhatsApp 群发什么时间发？
 

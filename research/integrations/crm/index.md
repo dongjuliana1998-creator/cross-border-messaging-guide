@@ -2,7 +2,7 @@
 title: "WhatsApp 对接现有 CRM，选原生集成、连接器还是 API？"
 title_en: "WhatsApp CRM Integration"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "CRM 集成"
 tags: ["CRM 集成","CRM 对接","外贸团队"]
 products: ["HubSpot","Zapier","SaleSmartly","Meta"]
@@ -72,3 +72,5 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 
 
 [同一买家联系两个账号的回放](../../../research/cross-border-business/handoff/index.md)
+
+**延伸选型**　[广告来源与成交归因](../../../research/integrations/whatsapp-ad-attribution/index.md)

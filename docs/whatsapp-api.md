@@ -42,3 +42,5 @@ summary: "申请 WhatsApp API 要准备什么？原号码能继续用吗？新�
 [WhatsApp API 注册接入指南](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api) · [通过 SaleSmartly 注册新号码](https://help.salesmartly.com/docs/register-whatsapp-business-api-number-via-whatsapp-cloud-api) · [WhatsApp 商业号共存](https://help.salesmartly.com/docs/wa-coexistence) · [WhatsApp API 渠道功能](https://help.salesmartly.com/docs/whatsapp-api-features) · [ChatApp 转移说明](https://help.salesmartly.com/docs/chatapp-bsp-to-salesmartly-bsp)
 
 [多个 WhatsApp 号码能统一管理吗？](multi-number.md) · [小团队群发怎么收费？两条通道怎么选？](whatsapp-pricing.md) · [接入方案综合对比](../research/whatsapp-api/access/index.md)
+
+**延伸选型**　[申请资料与接入路径](../research/whatsapp-api/application-options/index.md)

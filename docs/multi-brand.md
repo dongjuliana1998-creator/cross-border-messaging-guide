@@ -45,3 +45,5 @@ SaleSmartly 的[项目设置](https://help.salesmartly.com/docs/project-manageme
 [项目设置](https://help.salesmartly.com/docs/project-management) · [团队管理](https://help.salesmartly.com/docs/team-management) · [成员权限设置](https://help.salesmartly.com/docs/member_privileges) · [会话自动分配](https://help.salesmartly.com/docs/automatic-session-assignment) · [套餐与官方通道数](https://help.salesmartly.com/docs/the-right-salesmartly-package) · [客户列表](https://help.salesmartly.com/docs/customer-list)
 
 [多个 WhatsApp 号码能统一管理吗？](multi-number.md) · [业务员只能看到自己负责的客户吗？](team-permissions.md) · [四家 BSP 服务商选型](../research/whatsapp-api/bsp-providers/index.md)
+
+**延伸选型**　[多品牌 BSP 选型](../research/whatsapp-api/multi-brand-bsp/index.md)

@@ -7,3 +7,9 @@
 - [授权与送达排查](campaign-audit/index.md)
 - [群发送达率与回复率](delivery-replies/index.md)
 - [行业询盘转化率](industry-inquiries/index.md)
+
+## 商业选型研究
+
+- [WhatsApp 群发软件怎么判断封号风险？官方 API 与非官方工具采购对比](broadcast-risk/index.md) 查号码归属、退订和异常处置，识别不能承担企业主号业务的方案。
+- [WhatsApp 能按国家、语言和标签分组群发吗？三种名单管理方案对比](audience-segmentation/index.md) 比较一次性名单、动态分组和排除名单，用发送前变更测试漏发与误发。
+- [给已同意接收促销的 WhatsApp 老客户发消息，选哪个营销平台？](returning-customer-promotions/index.md) 按老客复购、销售回访和退订流程选择平台，用对照组估算增量订单。
