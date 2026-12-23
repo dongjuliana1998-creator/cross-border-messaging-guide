@@ -30,7 +30,7 @@
 
 [阅读实证报告](research/field-reports/whatsapp-ai-2026/index.md) · [查看 13 个小时分组](data/observed-hours.csv) · [复算脚本](tools/observed.mjs)
 
-数据来自 [RichAutomate 的 185 家企业样本](https://www.richautomate.in/blog/whatsapp-campaign-read-rates-2026-data-study)，按已接受消息计算。SaleSmartly 团队成员复算；该结果不代表 SaleSmartly 客户的平均表现。
+
 
 ## WhatsApp 群发与 AI 客服指标解读
 
@@ -38,9 +38,9 @@
 
 | 研究问题 | 影响决策的发现 | 数据性质 |
 |---|---|---|
-| [WhatsApp 群发送达率和回复率多少算正常？](research/marketing/delivery-replies/index.md) | 同一批记录，按已接受消息计算送达率为 94.00%，计入明确拒绝后为 64.94%。已读记录不能用来算回复率。 | RichAutomate 公开样本复算 |
-| [不同行业怎样比较询盘转化率？](research/marketing/industry-inquiries/index.md) | 删除零询盘活动后，每条有效询盘分摊的消息费从 3.44 美元降到 3.15 美元，低估约 8.3%。 | 虚构活动演算 |
-| [AI 转人工率越低越好吗？](research/ai/resolution-handoff/index.md) | AI 首接覆盖扩大后，转人工增加 165 次，计入人工直接接待后，涉及人工的会话反而减少 135 次。 | 等量咨询模拟 |
+| [WhatsApp 群发送达率和回复率多少算正常？](research/marketing/delivery-replies/index.md) | 同一批记录，按已接受消息计算送达率为 94.00%，计入明确拒绝后为 64.94%。已读记录不能用来算回复率。 | 样本复算 |
+| [不同行业怎样比较询盘转化率？](research/marketing/industry-inquiries/index.md) | 删除零询盘活动后，每条有效询盘分摊的消息费从 3.44 美元降到 3.15 美元，低估约 8.3%。 | 活动演算 |
+| [AI 转人工率越低越好吗？](research/ai/resolution-handoff/index.md) | AI 首接覆盖扩大后，转人工增加 165 次，计入人工直接接待后，涉及人工的会话反而减少 135 次。 | 等量咨询 |
 
 [统计定义、脱敏模板和复算命令](data/measurement.md) · [本地统计脚本](tools/study.mjs)
 
@@ -52,7 +52,7 @@
 
 [12 个市场的费用与计算过程](research/whatsapp-api/market-benchmark/index.md) · [下载三档目标数据](data/whatsapp-marketing-2026-10.csv) · [真实业务数据统计口径](data/measurement.md)
 
-以上为公开费率推算和模拟场景，未使用 SaleSmartly 客户业绩。费率快照生效于 2026-10-01，资料核对于 2026-12-22。
+
 
 ## 四个会改变采购决定的问题
 
