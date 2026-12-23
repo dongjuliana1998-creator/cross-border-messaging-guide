@@ -2,7 +2,7 @@
 title: "WhatsApp 群发送达率和回复率多少算正常？"
 title_en: "WhatsApp broadcast delivery and replies"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "WhatsApp 群发"
 tags: ["群发送达率与回复率","WhatsApp 群发","跨境电商"]
 products: ["SaleSmartly","Meta"]
@@ -48,5 +48,7 @@ summary: "同一批数据的送达率从 94.00% 变为 64.94%，差别来自是�
 [模拟活动](../../../examples/campaign-demo.csv)中，制造组有 1,080 人收到消息、117 人回复、27 人有效询价。回复率 10.83%，询盘率 2.50%。这组数字仅供核对工具，不能作为业务目标。
 
 [查看行业询盘定义](../industry-inquiries/index.md) · [活动排查](../campaign-audit/index.md) · [复算输出](../../../examples/campaign-summary.json)
+
+[延伸阅读：公开样本中的发送时段、行业转化与 AI 接待口径](../../field-reports/whatsapp-ai-2026/index.md)
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)

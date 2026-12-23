@@ -1,0 +1,21 @@
+{
+  "source": "https://www.richautomate.in/blog/whatsapp-campaign-read-rates-2026-data-study",
+  "accessed": "2026-12-23",
+  "end": "2026-10-07",
+  "days": 90,
+  "businesses": 185,
+  "recorded": 48576,
+  "accepted": 24499,
+  "refused": 10964,
+  "delivered": 23028,
+  "read": 15991,
+  "byError": {
+    "130472": 488,
+    "131026": 2608,
+    "131031": 1000,
+    "131042": 1007,
+    "131048": 148,
+    "131049": 5373,
+    "131053": 340
+  }
+}

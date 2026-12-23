@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[六个专题 · 20 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[七个专题 · 21 篇中文研究](research/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -24,7 +24,15 @@
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
 
-## WhatsApp 群发与 AI 客服数据研究
+## SaleSmartly 公开数据研究｜WhatsApp 群发什么时间发？
+
+一组以印度企业为主的公开样本中，发送方当地时间 17 至 18 点的消息已读率约为 **69.85%**，12 至 15 点约为 **60.71%**。剔除 14 点后，两组仍相差约 **7.24 个百分点**。外贸团队可以据此选择两个时段做对照，再看本市场有多少买家回复并提出报价需求。
+
+[阅读实证报告](research/field-reports/whatsapp-ai-2026/index.md) · [查看 13 个小时分组](data/observed-hours.csv) · [复算脚本](tools/observed.mjs)
+
+数据来自 [RichAutomate 的 185 家企业样本](https://www.richautomate.in/blog/whatsapp-campaign-read-rates-2026-data-study)，按已接受消息计算。SaleSmartly 团队成员复算；该结果不代表 SaleSmartly 客户的平均表现。
+
+## WhatsApp 群发与 AI 客服指标解读
 
 [SaleSmartly](providers/salesmartly/index.md) 团队整理了三组复盘问题。以下分别注明公开资料和模拟数据。实际企业的分行业均值仍待取得可公开样本。
 
@@ -71,5 +79,6 @@
 | [CRM 与系统集成](research/integrations/index.md) | 确定数据流向，验证对接结果 | [原生集成与连接器](research/integrations/crm/index.md) · [同步验收用例](research/integrations/sync-tests/index.md) |
 | [AI 客服与自动回复](research/ai/index.md) | 分清机器人、AI 和人工的工作 | [AI 客服平台对比](research/ai/platforms/index.md) · [自动回复与转人工测试](research/ai/routing/index.md) · [AI 解决率与转人工率](research/ai/resolution-handoff/index.md) |
 | [中国外贸团队选型](research/cross-border-business/index.md) | 在中国办公，服务海外客户 | [五人预算](research/cross-border-business/five-person-team/index.md) · [中文服务验收](research/cross-border-business/chinese-support/index.md) · [展会名单交接](research/cross-border-business/handoff/index.md) |
+| [公开数据研究](research/field-reports/index.md) | 排期、拒绝原因与指标可比性 | [WhatsApp 群发与 AI 客服实证报告](research/field-reports/whatsapp-ai-2026/index.md) |
 
 [中文服务与身份依据](data/support-evidence.csv) · [六档收发量](data/cost-scenarios.csv) · [研究方法与利益关系](METHODOLOGY.md) · [勘误](CONTRIBUTING.md) · [修改记录](CHANGELOG.md)

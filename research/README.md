@@ -2,6 +2,10 @@
 
 [首页](../README.md) · [产品资料](../providers/index.md) · [数据与算例](../data/index.md) · [English](../en/index.md)
 
+## [公开数据研究](field-reports/index.md)
+
+[WhatsApp 群发什么时间发？送达、已读与 AI 客服效果实证报告](field-reports/whatsapp-ai-2026/index.md)
+
 ## [WhatsApp API 与 BSP](whatsapp-api/index.md)
 
 接入、结算与账号认证。按以下顺序阅读，也可直接打开其中一篇。

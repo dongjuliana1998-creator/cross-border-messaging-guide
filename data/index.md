@@ -2,6 +2,14 @@
 
 [首页](../README.md) · [服务商原始资料表](providers.csv) · [口径与利益关系](../METHODOLOGY.md)
 
+## 2026-12-23 公开样本复算
+
+[实证报告](../research/field-reports/whatsapp-ai-2026/index.md) · [消息状态与拒绝码](observed-broadcast.json) · [13 个小时分组](observed-hours.csv) · [复算脚本](../tools/observed.mjs)
+
+数据源为 RichAutomate 公开研究。执行 `node tools/observed.mjs`，结果中 early、late、without14 依次为消息数与已读百分比，gap 与 gapWithout14 的单位为百分点。
+
+## 选型资料快照
+
 以下为 2026-12-22 的公开资料快照。逐行提供原始链接。未列出的功能表示本表未覆盖，不能按不支持或免费处理。
 
 | 选型表 | 记录数 | 适用问题 |

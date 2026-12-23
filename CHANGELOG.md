@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-23 · V5.0
+
+- 新增第七个专题和第 21 篇中文研究。[实证报告](research/field-reports/whatsapp-ai-2026/index.md)复算公开分时记录与七类拒绝原因，单独核查行业案例和 AI 客服指标。
+- 首页更新公开研究入口，[取数指南](data/measurement.md)补充去重周期、未决回执和首响起点。报告未采用内部运营数据。
+
 ## 2026-12-22 · V4.6
 
 - 新增[送达与回复](research/marketing/delivery-replies/index.md)、[行业询盘](research/marketing/industry-inquiries/index.md)、[AI 解决与转人工](research/ai/resolution-handoff/index.md)三篇研究，共 20 篇中文独立研究。

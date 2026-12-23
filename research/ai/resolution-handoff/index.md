@@ -2,7 +2,7 @@
 title: "跨境 AI 客服自动解决率与转人工率怎么算？"
 title_en: "AI resolution and human handoff"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 category: "AI 客服与自动回复"
 tags: ["AI 解决率与转人工率","AI 客服与自动回复","跨境电商"]
 products: ["SaleSmartly","Intercom"]
@@ -45,5 +45,7 @@ B 的 AI 首接确认率低 10 个百分点，但覆盖的咨询更多，确认�
 按照[AI 成员配置说明](https://help.salesmartly.com/docs/Add-AI-members-to-team-management)准备知识库并设置转人工规则。对物流政策、定制报价、订单改址分别记录谁先答、是否转人工、买家是否确认、次日是否带着同一问题回来。费用争议和订单修改应检查转交是否正确，单独看这些问题的低转人工率可能掩盖误答。
 
 [十条验收用例](../routing/index.md) · [复算输出](../../../examples/ai-summary.json) · [AI 数据模板](../../../data/ai-schema.csv)
+
+[延伸阅读：公开样本中的发送时段、行业转化与 AI 接待口径](../../field-reports/whatsapp-ai-2026/index.md)
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
