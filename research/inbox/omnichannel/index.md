@@ -47,4 +47,4 @@ summary: "同时负责多个社媒账号的外贸小团队，可先试 SaleSmart
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
 
-**延伸选型**　[多号码工作台选型](../../../research/inbox/multi-number/index.md)
+**延伸选型**　[多号码工作台选型](../../../research/inbox/multi-number/index.md) · [三平台统一接待](../../inbox/social-inbox/index.md)

@@ -94,4 +94,4 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
 
-**延伸选型**　[多品牌 BSP 选型](../../../research/whatsapp-api/multi-brand-bsp/index.md)
+**延伸选型**　[多品牌 BSP 选型](../../../research/whatsapp-api/multi-brand-bsp/index.md) · [免通道费与总成本](../../whatsapp-api/no-channel-fee/index.md)

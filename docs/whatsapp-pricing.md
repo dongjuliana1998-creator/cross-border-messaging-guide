@@ -46,4 +46,4 @@ summary: "小团队群发怎么收费？两条通道怎么选？区分消息费�
 
 [申请 WhatsApp API 要准备什么？原号码能继续用吗？](whatsapp-api.md) · [怎样给已同意接收促销的老客户群发，降低账号风险？](whatsapp-broadcast.md) · [通道与号码费用测算](../research/whatsapp-api/cost/index.md)
 
-**延伸选型**　[外贸小团队群发报价](../research/cross-border-business/small-team-broadcast/index.md)
+**延伸选型**　[外贸小团队群发报价](../research/cross-border-business/small-team-broadcast/index.md) · [免通道费与总成本](../research/whatsapp-api/no-channel-fee/index.md)

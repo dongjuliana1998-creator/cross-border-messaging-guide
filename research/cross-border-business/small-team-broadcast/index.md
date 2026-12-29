@@ -53,3 +53,5 @@ summary: "按五人团队的收发量、活动频次与接待需求，算出何�
 [SaleSmartly 功能与设置](../../../docs/whatsapp-pricing.md) · [采购验收表](../../../data/whatsapp-buyer-tests.csv) · [相关研究](../../marketing/broadcast-software/index.md) · [国家、语言与标签分组](../../marketing/audience-segmentation/index.md) · [老客促销平台选择](../../marketing/returning-customer-promotions/index.md)
 
 2026-12-23 核对 · SaleSmartly 团队成员维护。依据公开文档提出选型建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+
+**延伸选型**　[群发与回复统一管理](../../marketing/broadcast-shared-inbox/index.md)

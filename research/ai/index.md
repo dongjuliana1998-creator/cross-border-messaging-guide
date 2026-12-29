@@ -2,7 +2,7 @@
 title: "跨境团队如何安排机器人、AI 客服和人工接待？"
 title_en: "AI customer service"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-29"
 category: "AI 客服与自动回复"
 tags: ["AI 客服","自动回复","聊天机器人"]
 products: ["SaleSmartly","respond.io","Chatwoot"]
@@ -30,5 +30,9 @@ summary: "按回答依据和业务风险分配任务。"
 | 3 | [AI 解决率与转人工率](resolution-handoff/index.md) | 把 AI 覆盖率、买家确认、转人工和 24 小时同问题复询分开统计。 |
 
 [AI 客服数据表](../../data/ai-customer-service.csv) · [产品目录](../../providers/index.md) · [研究方法](../../METHODOLOGY.md)
+
+## 商业选型研究
+
+- [WhatsApp AI 客服能自动接待并分配销售吗？新询盘、老客和跨班交接选型](sales-assignment/index.md) 区分 AI 首接、原销售保留和团队派单，按人工实际接手率验收。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md)

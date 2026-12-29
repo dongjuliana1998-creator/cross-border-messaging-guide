@@ -50,3 +50,5 @@ SaleSmartly 帮助中心说明，预览调试不能查看实际转人工效果�
 [AI 客服与自动回复专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+**延伸选型**　[AI 接待与销售分配](../../ai/sales-assignment/index.md)

@@ -43,4 +43,4 @@ summary: "申请 WhatsApp API 要准备什么？原号码能继续用吗？新�
 
 [多个 WhatsApp 号码能统一管理吗？](multi-number.md) · [小团队群发怎么收费？两条通道怎么选？](whatsapp-pricing.md) · [接入方案综合对比](../research/whatsapp-api/access/index.md)
 
-**延伸选型**　[申请资料与接入路径](../research/whatsapp-api/application-options/index.md)
+**延伸选型**　[申请资料与接入路径](../research/whatsapp-api/application-options/index.md) · [外贸团队选服务商](../research/cross-border-business/china-export-providers/index.md)

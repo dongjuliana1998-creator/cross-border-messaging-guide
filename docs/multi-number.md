@@ -45,4 +45,4 @@ summary: "多个 WhatsApp 号码能统一管理吗？逐号配置成员，再分
 
 [业务员只能看到自己负责的客户吗？](team-permissions.md) · [多品牌该共用项目还是分开管理号码？](multi-brand.md) · [多渠道接待与交接](../research/inbox/omnichannel/index.md)
 
-**延伸选型**　[多号码工作台选型](../research/inbox/multi-number/index.md)
+**延伸选型**　[多号码工作台选型](../research/inbox/multi-number/index.md) · [三平台统一接待](../research/inbox/social-inbox/index.md)

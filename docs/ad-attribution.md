@@ -66,4 +66,4 @@ summary: "能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？查看首�
 
 [WhatsApp 如何对接现有 CRM 并避免重复建档？](crm-integration.md) · [能按国家、语言和标签分组群发吗？](customer-segmentation.md) · [广告线索与 CRM 对接](../research/integrations/crm/index.md)
 
-**延伸选型**　[广告来源与成交归因](../research/integrations/whatsapp-ad-attribution/index.md)
+**延伸选型**　[广告来源与成交归因](../research/integrations/whatsapp-ad-attribution/index.md) · [Meta 广告转化回传](../research/integrations/whatsapp-conversion-tools/index.md)

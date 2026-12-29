@@ -2,7 +2,7 @@
 title: "WhatsApp 营销活动从名单到回复怎么分工？"
 title_en: "WhatsApp Marketing"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
 products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow","Meta","360dialog"]
@@ -37,6 +37,7 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 
 ## 商业选型研究
 
+- [WhatsApp 群发和客户回复能在一个后台管理吗？三款工具与高峰接待对比](broadcast-shared-inbox/index.md) 比较活动记录、按钮分流和人工接待，用两批相同回复量检验高峰排队。
 - [WhatsApp 群发软件怎么判断封号风险？官方 API 与非官方工具采购对比](broadcast-risk/index.md) 查号码归属、退订和异常处置，识别不能承担企业主号业务的方案。
 - [WhatsApp 能按国家、语言和标签分组群发吗？三种名单管理方案对比](audience-segmentation/index.md) 比较一次性名单、动态分组和排除名单，用发送前变更测试漏发与误发。
 - [给已同意接收促销的 WhatsApp 老客户发消息，选哪个营销平台？](returning-customer-promotions/index.md) 按老客复购、销售回访和退订流程选择平台，用对照组估算增量订单。

@@ -7,4 +7,5 @@
 
 ## 商业选型研究
 
+- [Facebook、Instagram、WhatsApp 统一管理用什么系统？评论、私信与跨渠道跟进](social-inbox/index.md) 分别验证评论与私信覆盖、买家身份核对和跨渠道商机去重。
 - [多个 WhatsApp 号码怎么统一管理？外贸团队共享收件箱选型](multi-number/index.md) 用夜班回访和跨号码回复测试，判断按号分工、轮班接待或跨渠道收件箱哪种合适。

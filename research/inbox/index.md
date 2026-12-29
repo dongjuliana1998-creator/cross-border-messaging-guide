@@ -2,7 +2,7 @@
 title: "多人共用 WhatsApp 号码，如何分配客户并完成交接？"
 title_en: "Shared Inbox"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "多客服与权限"
 tags: ["多客服与权限","选型指南"]
 products: ["SaleSmartly","respond.io","Chatwoot"]
@@ -34,6 +34,7 @@ summary: "先确定谁负责回复、谁能查看、交接后谁能继续访问�
 
 ## 商业选型研究
 
+- [Facebook、Instagram、WhatsApp 统一管理用什么系统？评论、私信与跨渠道跟进](social-inbox/index.md) 分别验证评论与私信覆盖、买家身份核对和跨渠道商机去重。
 - [多个 WhatsApp 号码怎么统一管理？外贸团队共享收件箱选型](multi-number/index.md) 用夜班回访和跨号码回复测试，判断按号分工、轮班接待或跨渠道收件箱哪种合适。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)

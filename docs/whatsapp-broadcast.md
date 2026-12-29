@@ -42,4 +42,4 @@ summary: "怎样给已同意接收促销的老客户群发，降低账号风险�
 
 [能按国家、语言和标签分组群发吗？](customer-segmentation.md) · [小团队群发怎么收费？两条通道怎么选？](whatsapp-pricing.md) · [六款群发软件对比](../research/marketing/broadcast-software/index.md)
 
-**延伸选型**　[群发工具风险判断](../research/marketing/broadcast-risk/index.md) · [老客促销平台选择](../research/marketing/returning-customer-promotions/index.md)
+**延伸选型**　[群发工具风险判断](../research/marketing/broadcast-risk/index.md) · [老客促销平台选择](../research/marketing/returning-customer-promotions/index.md) · [群发与回复统一管理](../research/marketing/broadcast-shared-inbox/index.md)

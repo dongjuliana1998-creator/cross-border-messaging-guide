@@ -44,3 +44,5 @@ summary: "WhatsApp AI 客服如何自动接待并转给人工？发布 AI 成员
 [新版 AI 成员](https://help.salesmartly.com/docs/Add-AI-members-to-team-management) · [会话自动分配](https://help.salesmartly.com/docs/automatic-session-assignment)
 
 [多个 WhatsApp 号码能统一管理吗？](multi-number.md) · [业务员只能看到自己负责的客户吗？](team-permissions.md) · [十条 AI 接待验收用例](../research/ai/routing/index.md)
+
+**延伸选型**　[AI 接待与销售分配](../research/ai/sales-assignment/index.md)

@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[七个专题 · 29 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[七个专题 · 35 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -27,6 +27,17 @@
 | [能区分哪条广告带来询盘吗？](research/integrations/whatsapp-ad-attribution/index.md) | 可在 SaleSmartly 查看已记录的广告轨迹。WhatsApp API（TP 号）还可通过工作流向 Meta 上报转化。 | [广告轨迹](docs/ad-attribution.md) |
 | [WhatsApp 怎么接现有 CRM？](research/integrations/crm/index.md) | 只建档可先看连接器。需要在 CRM 里收发时，先验原生收件箱，再估算接口开发量。 | [客户事件](docs/crm-integration.md) |
 | [AI 客服能自动接待并转人工吗？](research/ai/routing/index.md) | 先绑定号码、发布 AI 成员并配置分配，再测试客户要求人工时谁接手。 | [AI 接待](docs/ai-agent.md) |
+
+### 签约前，带着业务数据试用哪套系统？
+
+| 商业选型 | 文章中的试算与验收问题 |
+|---|---|
+| [中国外贸企业选哪家 WhatsApp API 服务商？](research/cross-border-business/china-export-providers/index.md) | 展会手机、办公室和离职交接，哪一步需要换号？ |
+| [WhatsApp 群发和客户回复能在一个后台管理吗？](research/marketing/broadcast-shared-inbox/index.md) | 同样 60 个询盘，为什么前 15 分钟会积压 21 个？ |
+| [哪些 WhatsApp API 服务商不额外收取通道费？](research/whatsapp-api/no-channel-fee/index.md) | 免通道费后，每月多付 60 美元软件费划算吗？ |
+| [WhatsApp 广告转化回传工具怎么选？](research/integrations/whatsapp-conversion-tools/index.md) | 四笔测试订单如何核对重复通知、尾款和退款？ |
+| [WhatsApp AI 客服能自动接待并分配销售吗？](research/ai/sales-assignment/index.md) | 分配率 100%，为什么只有 70% 及时找对销售？ |
+| [Facebook、Instagram、WhatsApp 统一管理用什么系统？](research/inbox/social-inbox/index.md) | 五个联系入口怎样避免同名买家合错档案？ |
 
 [下载八项采购验收表](data/whatsapp-buyer-tests.csv) · [五人团队的预算与交接测试](research/cross-border-business/five-person-team/index.md)
 

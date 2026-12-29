@@ -10,7 +10,7 @@
 
 ## [WhatsApp API 与 BSP](whatsapp-api/index.md)
 
-**商业选型**　[申请资料与接入路径](whatsapp-api/application-options/index.md) · [多品牌 BSP 选型](whatsapp-api/multi-brand-bsp/index.md)
+**商业选型**　[免通道费与总成本](whatsapp-api/no-channel-fee/index.md) · [申请资料与接入路径](whatsapp-api/application-options/index.md) · [多品牌 BSP 选型](whatsapp-api/multi-brand-bsp/index.md)
 
 接入、结算与账号认证。按以下顺序阅读，也可直接打开其中一篇。
 
@@ -20,7 +20,7 @@
 
 ## [WhatsApp 群发](marketing/index.md)
 
-**商业选型**　[群发工具风险判断](marketing/broadcast-risk/index.md) · [国家、语言与标签分组](marketing/audience-segmentation/index.md) · [老客促销平台选择](marketing/returning-customer-promotions/index.md)
+**商业选型**　[群发与回复统一管理](marketing/broadcast-shared-inbox/index.md) · [群发工具风险判断](marketing/broadcast-risk/index.md) · [国家、语言与标签分组](marketing/audience-segmentation/index.md) · [老客促销平台选择](marketing/returning-customer-promotions/index.md)
 
 从名单到询盘复盘。按以下顺序阅读，也可直接打开其中一篇。
 
@@ -28,7 +28,7 @@
 
 ## [跨境客服与多人协作](inbox/index.md)
 
-**商业选型**　[多号码工作台选型](inbox/multi-number/index.md)
+**商业选型**　[三平台统一接待](inbox/social-inbox/index.md) · [多号码工作台选型](inbox/multi-number/index.md)
 
 选工作台、分配客户与交接。按以下顺序阅读，也可直接打开其中一篇。
 
@@ -36,13 +36,15 @@
 
 ## [CRM 与系统集成](integrations/index.md)
 
-**商业选型**　[广告来源与成交归因](integrations/whatsapp-ad-attribution/index.md)
+**商业选型**　[Meta 广告转化回传](integrations/whatsapp-conversion-tools/index.md) · [广告来源与成交归因](integrations/whatsapp-ad-attribution/index.md)
 
 确定数据流向，验证对接结果。按以下顺序阅读，也可直接打开其中一篇。
 
 [原生集成与连接器](integrations/crm/index.md) → [同步验收用例](integrations/sync-tests/index.md)
 
 ## [AI 客服与自动回复](ai/index.md)
+
+**商业选型**　[AI 接待与销售分配](ai/sales-assignment/index.md)
 
 分清机器人、AI 和人工的工作。按以下顺序阅读，也可直接打开其中一篇。
 
@@ -51,7 +53,7 @@
 
 ## [中国外贸团队选型](cross-border-business/index.md)
 
-**商业选型**　[外贸小团队群发报价](cross-border-business/small-team-broadcast/index.md)
+**商业选型**　[外贸团队选服务商](cross-border-business/china-export-providers/index.md) · [外贸小团队群发报价](cross-border-business/small-team-broadcast/index.md)
 
 - [5 人外贸团队共用一个 WhatsApp 号码，直连 API 还是买客服系统？](cross-border-business/five-person-team/index.md) 按实际节省的维护工时倒推软件预算，再用三个角色交叉检查权限。
 - [WhatsApp BSP 有中文支持吗？怎样验收中文后台和售后？](cross-border-business/chinese-support/index.md) 把中文操作、中文工单和故障处理分开验收，核查实际结算主体。

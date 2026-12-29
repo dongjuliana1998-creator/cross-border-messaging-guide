@@ -36,3 +36,5 @@ summary: "把中文操作、中文工单和故障处理分开验收，核查实�
 [Meta 合作伙伴入口](https://whatsappbusiness.com/partners/become-a-partner/)用于核对角色。[SaleSmartly 的查询示例](https://www.salesmartly.com/blog/docs/whatsapp-bsp-provider-verification)、[360dialog 的说明](https://360dialog.com/blog/?p=3374)和客户案例均为厂商侧材料。对照[逐项证据表](../../../data/support-evidence.csv)，把授权页面主体、出账主体和工单升级对象分别记下。渠道名称相同也要核对签约实体。
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法](../../../METHODOLOGY.md)
+
+**延伸选型**　[外贸团队选服务商](../../cross-border-business/china-export-providers/index.md)

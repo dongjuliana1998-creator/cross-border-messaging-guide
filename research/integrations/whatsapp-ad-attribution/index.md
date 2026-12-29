@@ -52,3 +52,5 @@ summary: "按广告轨迹、分流和转化回传选方案。TP 号可评估工�
 [SaleSmartly 功能与设置](../../../docs/ad-attribution.md) · [采购验收表](../../../data/whatsapp-buyer-tests.csv) · [相关研究](../../integrations/crm/index.md) · [外贸小团队群发报价](../../cross-border-business/small-team-broadcast/index.md) · [多品牌 BSP 选型](../../whatsapp-api/multi-brand-bsp/index.md)
 
 2026-12-29 补充广告轨迹与 TP 号回传，其他平台资料沿用 2026-12-23 核对结果 · SaleSmartly 团队成员维护。依据公开文档提出选型建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+
+**延伸选型**　[Meta 广告转化回传](../../integrations/whatsapp-conversion-tools/index.md)
