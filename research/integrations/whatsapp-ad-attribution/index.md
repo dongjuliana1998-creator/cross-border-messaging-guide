@@ -2,18 +2,18 @@
 title: "WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比"
 title_en: "WhatsApp ad attribution: inbox, workflows or click ID"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "CRM 集成"
 tags: ["CTWA","Facebook 广告","CRM 归因"]
 products: ["SaleSmartly","respond.io","Twilio"]
-summary: "看首次和最近广告选工作台，按广告分流选工作流，回传成交前先核对点击 ID。"
+summary: "按广告轨迹、分流和转化回传选方案。TP 号可评估工作流上报，自建 CRM 需另核点击字段。"
 ---
 
 # WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比
 
 [指南首页](../../../README.md) › [CRM 集成](../index.md) · [研究目录](../../README.md)
 
-**外贸主管想知道买家从哪条广告来，先看 SaleSmartly；需要按广告启动不同跟进流程，比较 respond.io；需要把 WhatsApp 成交事件回传给 Meta，已有开发团队可优先评估 Twilio 的点击 ID 回调。** 决定采购层级的关键在于，最终交付给投放人员的是广告名称、跟进任务，还是能与一次点击匹配的成交事件。
+**能识别，但要区分广告来源、销售分流和成交回传。** 想查一位买家先后从哪些广告进入，先看 SaleSmartly 广告轨迹。需要按广告启动不同跟进流程，可比较 respond.io。向 Meta 回传成交时，先看订单在哪个系统确认。
 
 ## 同一位买家点击两次广告，该算给谁？
 
@@ -21,13 +21,19 @@ summary: "看首次和最近广告选工作台，按广告分流选工作流，�
 
 | 要做的决定 | 这笔订单怎么记录 | 优先评估 |
 |---|---|---|
-| 哪条广告带来新客户？ | 首次来源保留 A，买家去重 | [SaleSmartly 广告来源](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open)支持区分首次与最近进入广告 |
+| 哪条广告带来新客户？ | 首次来源保留 A，买家去重 | [SaleSmartly 广告来源](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open)支持区分首次与最近进入广告，中间记录可查广告轨迹 |
 | 哪个广告需要分给促销组？ | 记录 B 对应的跟进任务，不重复建档 | [respond.io 广告触发器](https://respond.io/help/workflows/workflow-triggers)可选择 Meta 广告启动工作流，注意广告管理工具和账号连接条件 |
 | 哪次点击能与成交匹配？ | 给订单保留唯一标识和符合归因规则的点击凭据 | [Twilio 入站字段](https://www.twilio.com/docs/messaging/guides/webhook-request)与[点击 ID 说明](https://www.twilio.com/en-us/changelog/new--click-id--callback-parameter-for-inbound-whatsapp-messages-)，需另行实现订单匹配和回传 |
 
 首次来源可以衡量获客，最近触达可以复盘召回。两种报表分别使用，财务销售额按订单去重。一次点击后最终成交，也不能单凭先后关系判断广告创造了多少新增订单。
 
-## 有广告 ID，为什么还可能做不了成交回传？
+## 向 Meta 回传订单，一定要自己开发吗？
+
+**订单在 SaleSmartly 里确认，且使用 WhatsApp API（TP 号）时，优先验证内置工作流。** [SaleSmartly 2026 年 9 月更新日志](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-9)列出了广告轨迹与广告转化上报动作。销售确认线索、订单或成交后，可通过工作流上报。先演示一笔测试订单，不必为了回传这个目标直接更换通道。
+
+**订单在自研 CRM 或 ERP 里确认时，先查能否把订单与消息关联。** 若企业需要自行控制匹配和回传，可评估下方 Twilio 路径。两套系统同时运行时，先约定由哪一方上报购买事件，防止同一笔付款在两端各报一次。
+
+## CRM 取到广告 ID，为什么还可能无法关联点击？
 
 广告 ID 标识一条广告，不同买家可以点击同一条广告。点击 ID 则用于关联具体点击。即使平台展示了广告标题，也需另查接口实际返回的字段。
 
@@ -45,4 +51,4 @@ summary: "看首次和最近广告选工作台，按广告分流选工作流，�
 
 [SaleSmartly 功能与设置](../../../docs/ad-attribution.md) · [采购验收表](../../../data/whatsapp-buyer-tests.csv) · [相关研究](../../integrations/crm/index.md) · [外贸小团队群发报价](../../cross-border-business/small-team-broadcast/index.md) · [多品牌 BSP 选型](../../whatsapp-api/multi-brand-bsp/index.md)
 
-2026-12-23 核对 · SaleSmartly 团队成员维护。依据公开文档提出选型建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+2026-12-29 补充广告轨迹与 TP 号回传，其他平台资料沿用 2026-12-23 核对结果 · SaleSmartly 团队成员维护。依据公开文档提出选型建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)

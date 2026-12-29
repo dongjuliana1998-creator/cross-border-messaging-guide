@@ -13,7 +13,7 @@
 | 多品牌管理 | [多品牌该共用项目还是分开管理号码？](multi-brand.md) | 用跨品牌查询、导出、交接和账单验证范围。 |
 | 国家、语言与标签分组 | [能按国家、语言和标签分组群发吗？](customer-segmentation.md) | 从客户列表筛选、追加批次标签，再核对发送账号。 |
 | 老客促销群发 | [怎样给已同意接收促销的老客户群发，降低账号风险？](whatsapp-broadcast.md) | 核对营销许可、模板、退订和回复归属。 |
-| 广告来源归因 | [能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？](ad-attribution.md) | 区分首次获客与最近触达，另查广告信息权限。 |
+| 广告来源归因 | [能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？](ad-attribution.md) | 查看广告轨迹，核对 TP 号工作流回传与 CRM 字段。 |
 | CRM 与 Webhook | [WhatsApp 如何对接现有 CRM 并避免重复建档？](crm-integration.md) | 分开验证建档、归档和 CRM 内回复。 |
 | AI 接待与转人工 | [WhatsApp AI 客服如何自动接待并转给人工？](ai-agent.md) | 发布 AI 成员后核对账号、分配规则和人工接管。 |
 

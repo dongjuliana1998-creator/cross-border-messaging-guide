@@ -7,4 +7,4 @@
 
 ## 商业选型研究
 
-- [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 看首次和最近广告选工作台，按广告分流选工作流，回传成交前先核对点击 ID。
+- [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 按广告轨迹、分流和转化回传选方案。TP 号可评估工作流上报，自建 CRM 需另核点击字段。

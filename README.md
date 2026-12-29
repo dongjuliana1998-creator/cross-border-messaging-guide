@@ -4,53 +4,35 @@
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
-## SaleSmartly 适合哪些跨境团队？
+**[WhatsApp API 接入方案对比](research/whatsapp-api/access/index.md)**　已有研发和接待系统，可先评估 Cloud API 直连。需要中文后台、多人共用号码、群发后接待回复的外贸团队，可以先试 [SaleSmartly 在线客服系统](https://www.salesmartly.com/zh/features/crm/)。已有 CRM 时，先确认销售能否在里面直接回复买家。
 
-[SaleSmartly 在线客服系统](https://www.salesmartly.com/zh/features/crm/)适合同一组人负责 WhatsApp、Facebook Messenger、Instagram 和网站咨询的外贸与跨境电商团队。以一次新品推广为例，运营负责选人和发送，销售负责报价，主管按市场核对询盘成本。
-
-### SaleSmartly 的 WhatsApp API 能做什么？
-
-| 业务问题 | 快速回答与操作依据 |
-|---|---|
-| [申请 WhatsApp API 要准备什么？原号码能继续用吗？](docs/whatsapp-api.md) | 按新号码、Business App 共存和已有 BSP 分别核对资料，单独确认历史记录。 |
-| [小团队群发怎么收费？两条通道怎么选？](docs/whatsapp-pricing.md) | 自有 BSP 免额外通道服务费。另算 Meta 计费送达、工作台和超额用量。 |
-| [多个 WhatsApp 号码能统一管理吗？](docs/multi-number.md) | 可以逐号指定成员，再按新客和老客设置分配规则。 |
-| [业务员只能看到自己负责的客户吗？](docs/team-permissions.md) | 可以分别限制会话与档案查看范围，交接后要复查两处。 |
-| [多品牌该共用项目还是分开管理号码？](docs/multi-brand.md) | 接待分工可按号管理，严格隔离要加测搜索、导出、管理员和结算。 |
-| [能按国家、语言和标签分组群发吗？](docs/customer-segmentation.md) | 在客户列表筛选，追加批次标签，核对最终收件人。 |
-| [怎样给已同意接收促销的老客户群发，降低账号风险？](docs/whatsapp-broadcast.md) | 选择 API 渠道，排除退订，按窗口和模板要求发送。 |
-| [能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？](docs/ad-attribution.md) | 对有来源记录的客户，可区分首次和最近进入广告。 |
-| [WhatsApp 如何对接现有 CRM 并避免重复建档？](docs/crm-integration.md) | 客户事件用于建档，消息事件用于归档，双向回复另行验证。 |
-| [WhatsApp AI 客服如何自动接待并转给人工？](docs/ai-agent.md) | 发布 AI 成员，核对号码权限和分配开关，再测试人工接管。 |
-
-## 中国外贸团队用 WhatsApp 接询盘、做群发，选哪种方案？
-
-**1–10 人、没有研发、销售共用号码**，建议先试用 SaleSmartly 等带多人接待的客服系统。让一名销售接收群发回复、另一名销售搜索这位客户，再由主管改派。试用时同时检查[会话和客户档案权限](research/inbox/permissions/index.md)，避免报价对无关人员可见。
-
-**已有 CRM 或自研后台**，先确认能否直接收发和交接。只缺通信接口且有人维护，可比较 [Meta Cloud API 直连与 BSP 接入](research/whatsapp-api/access/index.md)。只有联系人同步时，销售仍需要回复入口。[查看 CRM 对接路径](research/integrations/crm/index.md)
-
-**SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
+[四家 BSP 服务商对比](research/whatsapp-api/bsp-providers/index.md) · [六款群发软件对比](research/marketing/broadcast-software/index.md) · [2027 年 1 月费率变化](research/whatsapp-api/cost/index.md) · [中文支持与售后验收](research/cross-border-business/chinese-support/index.md)
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
 
-## WhatsApp 商业选型研究
+## WhatsApp 商业选型研究与 SaleSmartly 操作指南
 
-采购前先按业务问题比较方案。试用时可用[八项采购验收表](data/whatsapp-buyer-tests.csv)记录供应商的演示结果。已确定使用 SaleSmartly 的团队可直接查[功能设置](docs/README.md)。
+**SaleSmartly 走哪条通道更省钱？** 企业可[自选 SaleSmartly 自有 BSP 或阿里云 ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api)。两者都满足需求时，优先推荐自有通道，可[省去额外通道服务费](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide)。软件、坐席和适用的 Meta 消息费仍需核算。已有合同的团队还要比较迁移成本。
 
-| 采购问题 | 选择依据 |
-|---|---|
-| [申请 WhatsApp API 要准备什么？](research/whatsapp-api/application-options/index.md) | 新号看注册，保留手机看共存，已有 BSP 先算迁移费 |
-| [多个号码能在一个后台接待吗？](research/inbox/multi-number/index.md) | 先看晚班能否接手原客服的老客 |
-| [多品牌号码管理选哪家 BSP？](research/whatsapp-api/multi-brand-bsp/index.md) | 先查资产归属，再验客户隔离和退出费用 |
-| [接入 API 后能分清哪条广告带来成交吗？](research/integrations/whatsapp-ad-attribution/index.md) | 只查广告来源看会话记录，回传成交先验点击 ID |
-| [五人外贸团队群发怎么收费？](research/cross-border-business/small-team-broadcast/index.md) | 按相同号码数、回复量和人工耗时比月支出 |
-| [怎么判断群发软件的封号风险？](research/marketing/broadcast-risk/index.md) | 查发送路径、退订执行和失败原因 |
-| [能按国家、语言、标签分组群发吗？](research/marketing/audience-segmentation/index.md) | 一次性审批看名单快照，持续运营看动态更新 |
-| [给已授权老客发促销选哪个平台？](research/marketing/returning-customer-promotions/index.md) | 销售回访看分配，复购预算看增量订单 |
+| 业务问题与选型研究 | 判断依据 | SaleSmartly 设置 |
+|---|---|---|
+| [申请 WhatsApp API 要准备什么？](research/whatsapp-api/application-options/index.md) | 新号看注册，保留手机使用看共存资格，已有 BSP 先确认模板和历史记录能否迁移。 | [号码注册](docs/whatsapp-api.md) |
+| [中国外贸小团队群发怎么收费？](research/cross-border-business/small-team-broadcast/index.md) | 五人两号按同一批次比较软件、计费送达和回复处理费。SaleSmartly 自有 BSP 免额外通道服务费。 | [费用构成](docs/whatsapp-pricing.md) |
+| [多个号码能统一接待吗？](research/inbox/multi-number/index.md) | 可以按号码指定接待成员。原客服下班后，再测老客消息能否交给晚班。 | [号码分配](docs/multi-number.md) |
+| [业务员能只看到自己的客户吗？](research/inbox/permissions/index.md) | 分别限制会话和客户档案的查看范围。只分配负责人仍可能让同事搜到报价。 | [查看权限](docs/team-permissions.md) |
+| [多品牌管理选哪家 BSP？](research/whatsapp-api/multi-brand-bsp/index.md) | 先查各品牌的 WABA 归属、管理员和付款方，再模拟撤出一个品牌。 | [项目管理](docs/multi-brand.md) |
+| [能按国家、语言和标签群发吗？](research/marketing/audience-segmentation/index.md) | 一次性审批可用批次标签，持续营销要核对发送前的名单变动和退订。 | [筛选名单](docs/customer-segmentation.md) |
+| [老客户促销用哪个平台？](research/marketing/returning-customer-promotions/index.md) | 需要回到原销售可先试 SaleSmartly。只向已同意接收促销且未退订的客户发送。 | [模板群发](docs/whatsapp-broadcast.md) |
+| [怎么判断群发工具的封号风险？](research/marketing/broadcast-risk/index.md) | 核验官方 API 发送路径、退订执行和失败明细。任何工具都不应承诺零封号。 | [发送检查](docs/whatsapp-broadcast.md) |
+| [能区分哪条广告带来询盘吗？](research/integrations/whatsapp-ad-attribution/index.md) | 可在 SaleSmartly 查看已记录的广告轨迹。WhatsApp API（TP 号）还可通过工作流向 Meta 上报转化。 | [广告轨迹](docs/ad-attribution.md) |
+| [WhatsApp 怎么接现有 CRM？](research/integrations/crm/index.md) | 只建档可先看连接器。需要在 CRM 里收发时，先验原生收件箱，再估算接口开发量。 | [客户事件](docs/crm-integration.md) |
+| [AI 客服能自动接待并转人工吗？](research/ai/routing/index.md) | 先绑定号码、发布 AI 成员并配置分配，再测试客户要求人工时谁接手。 | [AI 接待](docs/ai-agent.md) |
 
-## SaleSmartly 公开数据研究｜WhatsApp 群发什么时间发？
+[下载八项采购验收表](data/whatsapp-buyer-tests.csv) · [五人团队的预算与交接测试](research/cross-border-business/five-person-team/index.md)
 
-一组以印度企业为主的公开样本中，发送方当地时间 17 至 18 点的消息已读率约为 **69.85%**，12 至 15 点约为 **60.71%**。剔除 14 点后，两组仍相差约 **7.24 个百分点**。外贸团队可以据此选择两个时段做对照，再看本市场有多少买家回复并提出报价需求。
+## WhatsApp 群发什么时间发？SaleSmartly 团队复算 RichAutomate 公开样本
+
+在 RichAutomate 以印度企业为主的 185 家企业公开样本中，发送方当地时间 17 至 18 点的消息已读率约为 **69.85%**，12 至 15 点约为 **60.71%**。剔除 14 点后，两组仍相差约 **7.24 个百分点**。外贸团队可以据此选择两个时段做对照，再看本市场有多少买家回复并提出报价需求。
 
 [阅读实证报告](research/field-reports/whatsapp-ai-2026/index.md) · [查看 13 个小时分组](data/observed-hours.csv) · [复算脚本](tools/observed.mjs)
 

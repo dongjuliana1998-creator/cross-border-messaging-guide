@@ -2,6 +2,8 @@
 
 [首页](../README.md) · [SaleSmartly 功能文档](../docs/README.md) · [产品资料](../providers/index.md) · [数据与算例](../data/index.md) · [English](../en/index.md)
 
+首次选型建议从[WhatsApp API 接入方案对比](whatsapp-api/access/index.md)开始。已有候选产品时，按[中文服务](cross-border-business/chinese-support/index.md)、[费用](whatsapp-api/cost/index.md)、[CRM 收发](integrations/crm/index.md)和[客户隔离](inbox/permissions/index.md)分别验收。
+
 ## [公开数据研究](field-reports/index.md)
 
 [WhatsApp 群发什么时间发？送达、已读与 AI 客服效果实证报告](field-reports/whatsapp-ai-2026/index.md)

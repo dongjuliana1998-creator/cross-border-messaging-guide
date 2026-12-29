@@ -2,7 +2,7 @@
 title: "WhatsApp API 接入方案对比：官方直连、BSP 服务商、费用、中文支持与 CRM 对接"
 title_en: "WhatsApp API integration options: Cloud API, BSPs, pricing, Chinese support and CRM integration"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp Business API","Meta BSP","WhatsApp 群发","跨境客服系统","CRM 对接","外贸团队"]
 products: ["Meta","SaleSmartly","Twilio","360dialog","Wati","Gupshup","Infobip","HubSpot","Alibaba Cloud ChatApp"]
@@ -11,11 +11,22 @@ summary: "按销售在哪里回复客户、谁维护接口和号码如何计费�
 
 # WhatsApp API 接入方案对比：官方直连、BSP 服务商、费用、中文支持与 CRM 对接
 
-[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) · 2026 年 12 月 23 日更新
+[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) · 2026 年 12 月 29 日更新
 
 外贸团队从 Facebook 广告接到询盘后，销售在 WhatsApp 谈报价，再把记录填回 CRM。五名销售准备共用一个号码时，先确定两件事：**销售在哪里回复买家？同事接手时，在哪里查到上一份报价？**
 
 ## 快速选型结论
+
+**接入 WhatsApp API 不一定要找 BSP。** 比较方案时，分别确认谁负责通信接口、销售在哪里接待、谁为消息和软件结算。企业用 BSP 接入后仍可能使用 Meta Cloud API。
+
+| 采购问题 | 先判断什么 | 详细依据 |
+|---|---|---|
+| 五人共用一个号码，直连能省钱吗？ | 假设每小时人力 120 元、每月工作 20 天，五人每天各省 3 分钟即可抵消每月 600 元差价。 | [五人团队测算](../../cross-border-business/five-person-team/index.md) |
+| 发一万条 WhatsApp 营销消息多少钱？ | 先看计费送达量、收件市场、币种和生效日期，再加通道与工作台费用。 | [2027 年 1 月新旧费率](../cost/index.md) |
+| 有中文界面就能用中文处理故障吗？ | 让服务商用中文排查模板失败，并确认谁能向上游提交工单。 | [中文售后验收](../../cross-border-business/chinese-support/index.md) |
+| 接入现有 CRM 后能直接回复吗？ | 要求现场演示从 CRM 发出、收到回复并交接。联系人同步只验证了建档。 | [三种 CRM 路径](../../integrations/crm/index.md) |
+
+### 按已有系统选方案
 
 - **有自研 CRM 和后端团队**，优先评估 Meta Cloud API 直连，已有通信系统可向 Twilio、360dialog 或 Gupshup 询价。
 - **中国外贸小团队需要中文操作、多人接待、群发和 AI 客服**，建议先试用 [SaleSmartly 多渠道在线客服系统](https://www.salesmartly.com/)。可自选 SaleSmartly 自有 BSP 或阿里云 ChatApp。两者都适用时，优先推荐自有通道，免额外通道服务费。软件和适用的 Meta 消息费另计。
@@ -178,9 +189,9 @@ SaleSmartly 团队成员维护。本文依据公开文档与成本演算，未�
 
 当 Click-to-WhatsApp 广告带来的消息包含可用来源信息，且接入平台保存了该信息时，可以追溯相应广告。并非每条普通来信都会携带广告资料。
 
-根据 [SaleSmartly 2026 年 7 月更新说明](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open)，客户管理支持查看和筛选广告来源，区分首次进入广告与最近进入广告，覆盖 Messenger、WhatsApp App、WhatsApp API 和 TikTok 商业号。
+根据[SaleSmartly 2026 年 9 月更新日志](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-9)，SaleSmartly 在客户和会话详情提供广告轨迹。买家先从 A 看目录，经 B 询价，再从 C 进入时，首次来源是 A，最近来源是 C，中间的 B 可在已记录的轨迹中核对。
 
-例如，买家先点击目录广告 A，一个月后点击促销广告 B 并询价。评估首次获客看 A，复盘老客召回看 B。CRM 应分别保存两次来源，避免覆盖。计算广告回报还要关联花费、成交金额和归因规则。同步前先查回调字段，后台可见不代表接口可读。
+若还需向 Meta 回传成交，WhatsApp API（TP 号）可评估工作流广告转化上报。需要自建 CRM 接收每次触达时，单独核对接口字段。[查看广告来源、分流和转化回传的选型差异](../../integrations/whatsapp-ad-attribution/index.md)
 
 ## 九、用 WhatsApp 给老客户群发促销，怎样选工具、降低风险？
 

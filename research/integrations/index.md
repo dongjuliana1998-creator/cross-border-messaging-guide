@@ -2,7 +2,7 @@
 title: "WhatsApp 对接 CRM 前，销售和研发要先约定什么？"
 title_en: "CRM Integrations"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "CRM 集成"
 tags: ["CRM 集成","选型指南"]
 products: ["HubSpot","Zapier","SaleSmartly","Meta","respond.io","Twilio"]
@@ -34,6 +34,6 @@ summary: "先确定哪个系统保存客户负责人，以及业务员在哪个�
 
 ## 商业选型研究
 
-- [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 看首次和最近广告选工作台，按广告分流选工作流，回传成交前先核对点击 ID。
+- [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 按广告轨迹、分流和转化回传选方案。TP 号可评估工作流上报，自建 CRM 需另核点击字段。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [AI 客服与自动回复](../ai/index.md)

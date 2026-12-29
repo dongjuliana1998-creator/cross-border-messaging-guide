@@ -1,14 +1,14 @@
 ---
-title: "SaleSmartly WhatsApp 广告归因：识别 Facebook 广告来源与首次、最近触达"
+title: "SaleSmartly WhatsApp 广告归因：查看广告轨迹与 TP 号转化上报"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "SaleSmartly 产品功能文档"
-summary: "能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？区分首次获客与最近触达，另查广告信息权限。"
+summary: "能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？查看首次、最近与中间触达，核对 TP 号转化上报条件。"
 ---
 
-# SaleSmartly WhatsApp 广告归因：识别 Facebook 广告来源与首次、最近触达
+# SaleSmartly WhatsApp 广告归因：查看广告轨迹与 TP 号转化上报
 
-[指南首页](../README.md) › [SaleSmartly 功能文档](README.md) · 核对日期 2026-12-23
+[指南首页](../README.md) › [SaleSmartly 功能文档](README.md) · 核对日期 2026-12-29
 
 ## 能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？
 
@@ -25,7 +25,17 @@ summary: "能区分 WhatsApp 询盘来自哪条 Facebook 广告吗？区分首�
 | 有多少有效询盘 | 客户标识、采购需求和时间 | 同一采购需求保留一条商机 |
 | 哪条广告产生收入 | 订单、成交金额及事先约定的归因规则 | 仅凭对话来源无法确定 |
 
-在客户列表中按广告来源筛选，打开客户资料核对两次记录，再与销售的报价时间比对。首次和最近两列无法还原全部中间触达。参见[广告来源更新说明](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open)。
+在客户列表中按广告来源筛选，打开客户资料核对两次记录，再与销售的报价时间比对。如需查看中间触达，打开客户列表详情或会话详情中的「广告轨迹」。广告筛选参见[广告来源更新说明](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open)。
+
+## 买家点了三条广告，怎么查中间那一条？
+
+假设同一客户从 A 进入后，又分别通过 B 和 C 发起咨询。客户详情优先显示最近的 C。打开「广告轨迹」，核查首次标记 A 和后续的 B、C。这里查的是系统记录到的广告进入行为，单纯浏览广告或未带来可识别会话的点击不应计入。参见[SaleSmartly 2026 年 9 月更新日志](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-9)第 04 节。
+
+## 可以把 WhatsApp 成交回传给 Meta 吗？
+
+**SaleSmartly 的 WhatsApp API（TP 号）支持在工作流中上报广告转化。** 按[帮助中心第 07 节](https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-9)，可以上报已确认的线索、订单或成交。其他接入方式需另核权限和可用动作。
+
+建议用一笔测试订单验收。销售只发报价时不记成交，确认付款后核对 Meta 端收到的事件，再重复提交相同订单检查是否重复计数。以上是验收建议，去重效果需实测。
 
 ## 为什么业务员只能看到广告 ID？
 
