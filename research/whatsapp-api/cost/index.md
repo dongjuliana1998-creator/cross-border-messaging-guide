@@ -27,13 +27,13 @@ summary: "对照 2027 年 1 月三地美元费率，再用一万条营销模板�
 |---|---:|---:|---:|
 | 印度 | 0.0118 → 0.0090 | 0.0014 → 0.0012 | 0.0304 → 0.0260 |
 | 印度尼西亚 | 0.0411 → 0.0327 | 0.0250 → 0.0199 | 0.1360 → 0.1081 |
-| 哥伦比亚 | 0.0125 → 0.0125 | 0.0008 → 0.0020 | 公告未列 |
+| 哥伦比亚 | 0.0125 → 0.0125 | 0.0008 → 0.0020 | 不适用（美元价表标为 n/a） |
 
 **跨月怎么核算？** 假设印尼营销模板在调价前后各有 5,000 条计费送达，合计 5,000 × 0.0411 + 5,000 × 0.0327 = **369 美元**。按账单所属费率期间拆分，先扣除适用免费量，再按实际阶梯或合同计费。客户发来的回复不计入企业发出的服务消息。
 
-**结算币种也会影响结果。** INR 价表的印度本地价格和 IDR 价表的印尼本地价格维持不变，两张价表中其他市场的价格上调。非美元账户请直接查对应币种价表。
+**结算币种也会影响结果。** 以 INR 结算时，发往印度的费率不变，发往其他市场的费率上调。以 IDR 结算时，发往印尼的费率不变；发往印度的营销费率下调，其他消息类别费率上调；发往其余市场的费率上调。非美元账户请查对应币种价表。
 
-2026-12-29 核对了 [YCloud 逐项美元价格](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027)、[Meta 通知摘录与币种说明](https://wapprika.com/en/updates/rate-card-updates-effective-january-1-2027)和[阿里云公告](https://www.aliyun.com/notice/118945)。结算前以 [Meta 对应价表](https://business.whatsapp.com/products/platform-pricing)和实际账单为准。
+2026-12-29 已对照 [Meta 官方 2026 年 10 月美元价表](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/#rate-cards-and-volume-tiers)与 [2027 年 1 月美元价表及调价公告](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/#future-updates)的基础单价，14 组新旧分类费率均与下载表一致。[YCloud 逐项美元价格](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027)、[Meta 通知摘录与币种说明](https://wapprika.com/en/updates/rate-card-updates-effective-january-1-2027)和[阿里云公告](https://www.aliyun.com/notice/118945)为补充参考。新费率于 2027-01-01 按消息账户时区生效；结算前以 Meta 对应币种价表、服务商适用报价和实际账单为准。
 
 [下载新旧费率和每万条差额](../../../data/whatsapp-rates-2027-01.csv) · [12 个市场的营销预算](../market-benchmark/index.md) · [离线试算](../../../tools/whatsapp-cost.html)
 
