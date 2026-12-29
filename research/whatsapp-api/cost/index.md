@@ -2,11 +2,11 @@
 title: "WhatsApp API 发一万条营销消息，不同 BSP 怎么比价？"
 title_en: "WhatsApp API Cost Comparison"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-29"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp API 与 BSP","费用测算","外贸团队"]
 products: ["Meta","Twilio","360dialog","SaleSmartly","Alibaba Cloud ChatApp"]
-summary: "用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。"
+summary: "对照 2027 年 1 月三地美元费率，再用一万条营销模板和两千条回复比较处理费、号码月费与通道服务费。"
 ---
 
 # WhatsApp API 发一万条营销消息，不同 BSP 怎么比价？
@@ -16,6 +16,26 @@ summary: "用一万条营销模板和两千条回复比较处理费、号码月�
 [English guide](../../../en/api-cost/index.md)
 
 **频繁收发时，优先核算双向处理费。** 在 SaleSmartly 内可以自选通道，两条路径都适用时建议先评估自有 BSP 通道。已有自研系统的团队，可以把 Twilio 的按条收费与 360dialog 的按号月费放在同一张预算表里。一万条计划发送量、一万条送达的营销模板和一万次收发操作可能对应三张不同的账单。先固定收件市场、模板类别、送达量、客户回复量、号码和坐席数，再比较总额。
+
+## 2027 年 1 月 1 日起，WhatsApp API 发一万条要多少钱？
+
+**按美元结算，向印度客户送达一万条计费营销模板，基础消息费从 118 美元降至 90 美元，印尼从 411 美元降至 327 美元。哥伦比亚仍为 125 美元。** 如果主要发送订单通知，哥伦比亚的预算则要上调。每万条计费实用消息从 8 美元涨至 20 美元，涨幅为 150%。
+
+下表为美元基础单价，箭头左侧为调价前，右侧为 2027-01-01 起。实用、普通身份验证和服务消息在这三个市场的单价相同，各自的计费量需分别核算。
+
+| 收件市场 | 营销 | 实用 / 普通验证 / 服务（各类每条） | 国际身份验证 |
+|---|---:|---:|---:|
+| 印度 | 0.0118 → 0.0090 | 0.0014 → 0.0012 | 0.0304 → 0.0260 |
+| 印度尼西亚 | 0.0411 → 0.0327 | 0.0250 → 0.0199 | 0.1360 → 0.1081 |
+| 哥伦比亚 | 0.0125 → 0.0125 | 0.0008 → 0.0020 | 公告未列 |
+
+**跨月怎么核算？** 假设印尼营销模板在调价前后各有 5,000 条计费送达，合计 5,000 × 0.0411 + 5,000 × 0.0327 = **369 美元**。按账单所属费率期间拆分，先扣除适用免费量，再按实际阶梯或合同计费。客户发来的回复不计入企业发出的服务消息。
+
+**结算币种也会影响结果。** INR 价表的印度本地价格和 IDR 价表的印尼本地价格维持不变，两张价表中其他市场的价格上调。非美元账户请直接查对应币种价表。
+
+2026-12-29 核对了 [YCloud 逐项美元价格](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027)、[Meta 通知摘录与币种说明](https://wapprika.com/en/updates/rate-card-updates-effective-january-1-2027)和[阿里云公告](https://www.aliyun.com/notice/118945)。结算前以 [Meta 对应价表](https://business.whatsapp.com/products/platform-pricing)和实际账单为准。
+
+[下载新旧费率和每万条差额](../../../data/whatsapp-rates-2027-01.csv) · [12 个市场的营销预算](../market-benchmark/index.md) · [离线试算](../../../tools/whatsapp-cost.html)
 
 ## 一万条营销模板加两千条回复，额外费用怎么比？
 

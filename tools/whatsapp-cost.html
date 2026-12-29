@@ -2,11 +2,13 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WhatsApp API 月成本与临界点</title>
 <style>
-body{max-width:880px;margin:3vw auto;padding:16px;background:#f4f7fa;color:#142d3c;font:16px/1.65 system-ui}h1{font-size:26px}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px}label,section{background:white;padding:12px;border-radius:9px}input{display:block;box-sizing:border-box;width:100%;font:inherit;border:1px solid #a9bccb;padding:6px;border-radius:5px}td,th{padding:6px;text-align:right;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}table{width:100%;border-collapse:collapse}section{overflow:auto;margin-top:16px}strong,a{color:#006355}button{background:#065f56;color:white;border:none;border-radius:5px;font:inherit;padding:8px}
+body{max-width:880px;margin:3vw auto;padding:16px;background:#f4f7fa;color:#142d3c;font:16px/1.65 system-ui}h1{font-size:26px}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px}label,section{background:white;padding:12px;border-radius:9px}input,select{display:block;box-sizing:border-box;width:100%;font:inherit;border:1px solid #a9bccb;padding:6px;border-radius:5px}td,th{padding:6px;text-align:right;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}table{width:100%;border-collapse:collapse}section{overflow:auto;margin-top:16px}strong,a{color:#006355}button{background:#065f56;color:white;border:none;border-radius:5px;font:inherit;padding:8px}
 </style>
 <h1>WhatsApp API 费用测算 · 美元</h1>
 <p><strong>教学算例，非厂商总报价。</strong>每次仅算一个市场、一类消息。请用账单中的计费送达量和有效单价替换假设值。所有方案共用同一软件与维护预算，以便单独比较通道项。</p>
 <form id="inputs">
+<label>美元价表生效日<select id="period"><option value="3">2027-01-01</option><option value="2">2026-10-01</option></select></label>
+<label>市场与消息类别<select id="preset"><option value="">自定义（保留输入值）</option></select></label>
 <label>客户市场<input name="market" value="马来西亚（模拟）"></label><label>消息类别<input name="category" value="营销模板"></label><label>费率日期／依据<input name="source" value="模拟单价，待替换"></label>
 <label>适用处理费的发出条数<input type="number" min="0" step="any" required name="sent" value="10000"></label>
 <label>适用处理费的收到条数<input type="number" min="0" step="any" required name="inbound" value="2000"></label>
@@ -22,8 +24,8 @@ body{max-width:880px;margin:3vw auto;padding:16px;background:#f4f7fa;color:#142d
 <label>ChatApp 额外月费 $<input type="number" min="0" step="any" required name="chatApp" value="15"></label>
 <button type="reset">恢复模拟值</button></form>
 <section aria-live="polite"><strong id="note"></strong><table><thead><tr><th>通道</th><th>通道项</th><th>月合计</th><th>年化</th></tr></thead><tbody id="rows"></tbody></table></section>
-<p>2026-12-22 费率快照 · <a href="https://www.twilio.com/en-us/whatsapp/pricing">Twilio</a> 每条 $0.005，<a href="https://360dialog.com/pricing">360dialog Regular</a> 每号每月 €49，<a href="https://help.salesmartly.com/docs/whatsapp-api-pricing-guide">SaleSmartly 自有通道</a>额外服务费为零。ChatApp 请填写按合同另算的月服务费，示例 $15 仅为假设。<a href="https://business.whatsapp.com/products/platform-pricing">查 Meta 价格</a></p>
-<p>年化按相同用量乘 12。未自动核算阶梯、折扣、失败费、特定营销加价或税费。市场与类别仅作备注。实际采购请分别替换各家适用费用，只读取对应行。此页在本地计算，不保存输入。</p>
+<p>2026-12-22 服务商费用快照 · <a href="https://www.twilio.com/en-us/whatsapp/pricing">Twilio</a> 每条 $0.005，<a href="https://360dialog.com/pricing">360dialog Regular</a> 每号每月 €49，<a href="https://help.salesmartly.com/docs/whatsapp-api-pricing-guide">SaleSmartly 自有通道</a>额外服务费为零。ChatApp 请填写按合同另算的月服务费，示例 $15 仅为假设。<a href="https://business.whatsapp.com/products/platform-pricing">查 Meta 价格</a></p>
+<p>年化按相同用量乘 12。未自动核算阶梯、折扣、失败费、特定营销加价或税费。预设含 12 个市场的营销价和三地公告所列其他类别，选择前请核对账期。手动改动后以输入值为准。实际采购请分别替换各家适用费用，只读取对应行。此页在本地计算，不保存输入。</p>
 <script>
 // One currency (USD), one market and one message category per estimate.
 function estimate(x) {
@@ -45,6 +47,49 @@ function estimate(x) {
 
 
 const form=document.querySelector('form'),note=document.querySelector('#note'),rows=document.querySelector('#rows');
+const rates=[
+ ["印度","营销","0.0118","0.0090"],
+ ["哥伦比亚","营销","0.0125","0.0125"],
+ ["印度尼西亚","营销","0.0411","0.0327"],
+ ["墨西哥","营销","0.0397","0.0397"],
+ ["尼日利亚","营销","0.0516","0.0516"],
+ ["巴西","营销","0.0625","0.0625"],
+ ["埃及","营销","0.0644","0.0644"],
+ ["新加坡","营销","0.0732","0.0732"],
+ ["中国香港","营销","0.0732","0.0732"],
+ ["马来西亚","营销","0.0860","0.0860"],
+ ["德国","营销","0.1365","0.1365"],
+ ["荷兰","营销","0.1597","0.1597"],
+ ["印度","实用","0.0014","0.0012"],
+ ["印度","身份验证","0.0014","0.0012"],
+ ["印度","服务","0.0014","0.0012"],
+ ["印度","国际身份验证","0.0304","0.0260"],
+ ["印度尼西亚","实用","0.0250","0.0199"],
+ ["印度尼西亚","身份验证","0.0250","0.0199"],
+ ["印度尼西亚","服务","0.0250","0.0199"],
+ ["印度尼西亚","国际身份验证","0.1360","0.1081"],
+ ["哥伦比亚","实用","0.0008","0.0020"],
+ ["哥伦比亚","身份验证","0.0008","0.0020"],
+ ["哥伦比亚","服务","0.0008","0.0020"]
+];
+const period=document.querySelector('#period'),preset=document.querySelector('#preset');
+rates.forEach(([market,category],i)=>preset.add(new Option(market+' · '+category,String(i))));
+function applyRate(){
+ if(preset.value==='') return;
+ const row=rates[preset.value],fields=form.elements;
+ fields.market.value=row[0];
+ fields.category.value=row[1];
+ fields.source.value=period.selectedOptions[0].text+' USD';
+ fields.rate.value=row[period.value];
+ draw();
+}
+period.onchange=preset.onchange=applyRate;
+for(const key of ['market','category','source','rate']){
+ form.elements[key].oninput=()=>{
+  if(preset.value!=='' && key!=='source') form.elements.source.value='自定义，请核对单价';
+  preset.value='';
+ };
+}
 function draw(){
  rows.replaceChildren();
  try{

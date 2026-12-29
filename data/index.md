@@ -35,9 +35,11 @@
 
 ## 原创数据研究
 
-[12 个市场的群发费用与询盘门槛](../research/whatsapp-api/market-benchmark/index.md) · [数据表](whatsapp-marketing-2026-10.csv) · [真实业务样本口径](measurement.md)
+[12 个市场的群发费用与询盘门槛](../research/whatsapp-api/market-benchmark/index.md) · [2027 年 1 月营销表](whatsapp-marketing-2027-01.csv) · [2026 年 10 月营销表](whatsapp-marketing-2026-10.csv) · [三地分项新旧价](whatsapp-rates-2027-01.csv) · [真实业务样本口径](measurement.md)
 
-在仓库根目录执行 `node tools/benchmark.mjs` 核对 12 行费用和 36 个询盘门槛。执行 `node tools/benchmark.mjs 500 4.11` 可查询 500 条计费送达、每条有效询盘目标 4.11 美元的结果。
+在仓库根目录执行 `node tools/benchmark.mjs 1000 5 2027-01`，按 1,000 条计费送达、每名有效询盘 5 美元复算。第三个参数为价表版本，默认 2027-01，用 2026-10 复核旧账。每次校验所选表内的 12 行费用和 36 个询盘门槛。
+
+分项表按美元计价，最后一列是每万条计费送达的费用增减。未列的类别不代表免费。[价格来源与适用范围](../research/whatsapp-api/cost/index.md)
 
 ## 六种月用量的费用演算
 

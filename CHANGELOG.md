@@ -1,5 +1,10 @@
 # 修改记录
 
+## 2026-12-29 · V6.3
+
+- 补充 [2027 年 1 月 1 日美元费率变化](research/whatsapp-api/cost/index.md)，区分三地营销、实用、验证及服务消息的预算影响。
+- 更新 [12 市场营销预算](research/whatsapp-api/market-benchmark/index.md)和混合投放案例。[离线计算器](tools/whatsapp-cost.html)与命令行均可选择新旧费率。保留 2026 年 10 月数据。
+
 ## 2026-12-23 · V6.2
 
 - [研究目录](research/README.md)新增八篇商业选型研究，覆盖五个专题，共 29 篇中文研究。原有功能文档保留设置说明，补充相应采购问题入口。

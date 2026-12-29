@@ -2,7 +2,7 @@
 title: "WhatsApp API Pricing and Provider Fees"
 title_en: "WhatsApp API Pricing and Provider Fees"
 lang: "en"
-last_updated: "2026-12-22"
+last_updated: "2026-12-29"
 category: "Buying guides"
 tags: ["WhatsApp Business API","comparison"]
 products: ["Meta","Twilio","360dialog","SaleSmartly"]
@@ -12,6 +12,10 @@ summary: "Compare processing charges, number licenses and channel fees separatel
 # WhatsApp API Pricing and Provider Fees
 
 Compare processing charges, number licenses and channel fees separately before calculating total cost.
+
+## What changes on January 1, 2027?
+
+For 10,000 billable marketing deliveries on the USD rate card, India moves from $118 to $90 and Indonesia from $411 to $327. Colombia stays at $125 for marketing, while 10,000 billable utility messages rise from $8 to $20. Split deliveries by billing period and apply provider fees separately. [USD changes by category](../../data/whatsapp-rates-2027-01.csv) · [Published rates](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027)
 
 ## One number, 10,000 outgoing messages and 2,000 replies
 

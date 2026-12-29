@@ -1,6 +1,7 @@
 import {readFileSync} from 'node:fs';
-const csv=readFileSync('data/whatsapp-marketing-2026-10.csv','utf8');
-const [volume='1000',target='5']=process.argv.slice(2);
+const [volume='1000',target='5',version='2027-01']=process.argv.slice(2);
+if(!['2026-10','2027-01'].includes(version)) throw Error('价表版本须为 2026-10 或 2027-01');
+const csv=readFileSync(`data/whatsapp-marketing-${version}.csv`,'utf8');
 if(!/^[1-9]\d{0,8}$/.test(volume)||!/^\d{1,7}(\.\d{1,2})?$/.test(target)||Number(target)<=0) throw Error('需要正整数送达量和正数美元目标，最多两位小数');
 const cents=Math.round(Number(target)*100);
 const rows=csv.trim().split(/\r?\n/).slice(1);

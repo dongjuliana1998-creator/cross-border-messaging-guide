@@ -1,7 +1,7 @@
 ---
 title: "SaleSmartly WhatsApp API 费用：自有 BSP、阿里云 ChatApp 与小团队群发预算"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 category: "SaleSmartly 产品功能文档"
 summary: "小团队群发怎么收费？两条通道怎么选？区分消息费、通道服务费和工作台成本。"
 ---
@@ -28,7 +28,7 @@ summary: "小团队群发怎么收费？两条通道怎么选？区分消息费�
 
 ## 群发 1,000 条促销，预算怎么估？
 
-假设同一市场发起 1,000 条营销模板，账单确认 960 条计费送达。若适用单价记作 P，当次基础消息费用是 **960 × P**。P 从[Meta 定价页](https://business.whatsapp.com/products/platform-pricing)和当期适用报价核对。多个市场先分别相乘再加总，不能把月租重复分摊到每个市场。
+假设同一市场发起 1,000 条营销模板，账单确认 960 条计费送达。若适用单价记作 P，当次基础消息费用是 **960 × P**。以印尼为例，按 2027 年 1 月 1 日起的美元营销单价计算，960 × 0.0327 = 31.392 美元，约 31.39 美元。[对照调价前后的消息费](../research/whatsapp-api/cost/index.md)。P 从[Meta 定价页](https://business.whatsapp.com/products/platform-pricing)和当期适用报价核对。多个市场先分别相乘再加总，不能把月租重复分摊到每个市场。
 
 若工作台本月已经付费，追加一次活动先看新增消息和用量支出。判断整月获客成本时，再加当月软件、通道和其他费用。两个数字回答的采购问题不同。
 
