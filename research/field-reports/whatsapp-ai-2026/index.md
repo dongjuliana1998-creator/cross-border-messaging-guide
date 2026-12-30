@@ -2,7 +2,7 @@
 title: "WhatsApp 群发什么时间发？送达、已读与 AI 客服效果实证报告"
 title_en: "WhatsApp broadcasts and AI support: a secondary analysis of public observations"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "公开数据研究"
 tags: ["WhatsApp 群发时间","WhatsApp 送达率","跨境客服","AI 客服解决率"]
 products: ["SaleSmartly","WhatsApp","RichAutomate","SendPulse","Klarna","Intercom"]
@@ -77,3 +77,9 @@ SaleSmartly 团队成员整理，2026 年 12 月 23 日。本文对公开汇总�
 在仓库根目录用 Node.js 20 或更新版本运行 `node tools/observed.mjs`。脚本读取[状态计数](../../../data/observed-broadcast.json)和[小时分组](../../../data/observed-hours.csv)，校验七类拒绝计数、送达与已读的关系，输出前两节结果。后两节为人工核对的公开案例，不参与消息样本合并。全部资料均为来源方披露，未独立审计后台或获得逐条客户记录。
 
 [复算脚本](../../../tools/observed.mjs) · [业务取数口径](../../../data/measurement.md) · [研究关系说明](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[WhatsApp 全球发送时间规划器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-send-time-planner.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-send-time-planner/)
+
+先用同类活动选择客户时段，再换算排期。缺少历史样本时先做分时小批量测试。

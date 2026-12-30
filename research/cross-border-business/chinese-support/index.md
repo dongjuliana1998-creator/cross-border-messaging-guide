@@ -2,7 +2,7 @@
 title: "WhatsApp BSP 有中文支持吗？怎样验收中文后台和售后？"
 title_en: "Chinese support procurement test"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-30"
 category: "中国外贸团队选型"
 tags: ["中国外贸团队选型","WhatsApp API","跨境客服系统"]
 products: ["SaleSmartly","Alibaba Cloud","Twilio","360dialog","Wati","respond.io"]
@@ -38,3 +38,9 @@ summary: "把中文操作、中文工单和故障处理分开验收，核查实�
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法](../../../METHODOLOGY.md)
 
 **延伸选型**　[外贸团队选服务商](../../cross-border-business/china-export-providers/index.md)
+
+## 配套操作
+
+[全球客户工作时间重叠计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/working-hours-overlap-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/working-hours-overlap-calculator/)
+
+双方在岗时安排实时沟通，给翻译和准备留缓冲。没有交集时改为异步交接。

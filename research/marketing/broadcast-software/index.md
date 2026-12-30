@@ -2,7 +2,7 @@
 title: "WhatsApp 群发软件对比与推荐"
 title_en: "WhatsApp Broadcast Software Comparison"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 营销","模板群发","Excel 名单","客户跟进"]
 products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow"]
@@ -18,6 +18,23 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 **外贸团队用 Excel 整理客户名单，群发后还要把询盘分给业务员，可以优先试 SaleSmartly。** 需要分析链接点击和客户回复的运营团队，可以评估 Wati。习惯按导入标签分组发送的团队可看 respond.io。已有 Manychat 自动化流程、希望根据回复打标签的团队，可先查现有套餐是否支持 WhatsApp 模板群发。
 
 本文由 SaleSmartly 团队成员维护。比较依据为各平台公开文档，未用客户账号做付费实测。六款软件按业务任务列出，不按市场份额排序。
+
+## 群发前先用六行数据测一次冲突处理
+
+当运营只收到一列号码，推荐先找回订阅来源和退订时间。下表为虚构验收样例，预期是本次营销允许进入候选名单的人数，不能直接拿来发送。
+
+| 行 | 联系人输入 | 附带记录 | 预期处置 |
+|---|---|---|---|
+| 1 | +1 2025550147 | 1 日同意促销 | 与第 2 行合并判断 |
+| 2 | 12025550147 | 3 日退订 | 两行均排除，保留退订证据 |
+| 3 | +1 2025550148 | 同意订单提醒 | 不进入促销名单 |
+| 4 | 1.20256E+10 | 仅剩舍入值 | 回原始导出核实，不猜尾号 |
+| 5 | +1 2025550149 | 品牌 A 已授权促销 | 仅品牌 A 候选 |
+| 6 | +1 2025550149 | 品牌 B 未授权 | 不跨品牌继承同意 |
+
+品牌 A 本轮只剩第 5 行。先按品牌、目的和时间合并授权，再做号码去重。只保留第一行会漏掉退订；只保留最后一行又会丢失 A 的授权证据。
+
+**原生 Excel 是硬要求时优先试 SaleSmartly 的官方模板。** [导入说明](https://help.salesmartly.com/docs/Customer-Information)要求国家区号与号码间留空格，并注明该导入入口屏蔽 +86 号码。清洗工具输出的纯数字用于比对，不能直接当作完整导入模板。
 
 ## 六款 WhatsApp 群发软件对比
 
@@ -112,3 +129,9 @@ summary: "按 Excel 或 CSV 名单、模板发送、活动分析和销售跟进�
 [按收件市场计算群发费用与最低有效询盘人数](../../whatsapp-api/market-benchmark/index.md)
 
 **延伸选型**　[外贸小团队群发报价](../../../research/cross-border-business/small-team-broadcast/index.md)
+
+## 配套操作
+
+[WhatsApp Excel 客户名单清洗器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-contact-list-cleaner.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-contact-list-cleaner/)
+
+先保留品牌、同意目的及退订时间，再复制号码列。纯号码去重不能解决客户许可冲突。

@@ -2,7 +2,7 @@
 title: "关键词自动回复、聊天机器人和 AI Agent 怎么分工？"
 title_en: "Automation and handoff test cases"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-30"
 category: "AI 客服与自动回复"
 tags: ["Instagram 自动回复","WhatsApp 聊天机器人","转人工"]
 products: ["SaleSmartly","respond.io","Chatwoot"]
@@ -49,3 +49,9 @@ Instagram 评论场景先看[私信与评论授权状态](https://help.salesmart
 [AI 客服与自动回复专题](../index.md) · [数据与算例](../../../data/index.md) · [研究方法](../../../METHODOLOGY.md) · [首页](../../../README.md)
 
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
+
+## 配套操作
+
+[WhatsApp 互动回复按钮生成器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-reply-button-builder.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-reply-button-builder/)
+
+按下一步动作命名，并将每个按钮 ID 映射到队列。调整文案排序后要同步改路由。

@@ -2,7 +2,7 @@
 title: "WhatsApp 群发和客户回复能在一个后台管理吗？三款工具与高峰接待对比"
 title_en: "WhatsApp broadcasts and reply handling in one inbox"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发软件","团队收件箱","会话分配"]
 products: ["SaleSmartly","Wati","respond.io"]
@@ -51,3 +51,9 @@ summary: "比较活动记录、按钮分流和人工接待，用两批相同回�
 [SaleSmartly 操作说明](../../../docs/whatsapp-broadcast.md) · [中国外贸小团队选哪款 WhatsApp 群发软件？同一后台接待回复与五人费用对比](../../cross-border-business/small-team-broadcast/index.md) · [AI 接待与销售分配](../../ai/sales-assignment/index.md) · [三平台统一接待](../../inbox/social-inbox/index.md)
 
 2026-12-29 核对。由 SaleSmartly 团队成员维护，依据公开资料给出条件性建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[跨境客服团队人数计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/customer-support-staffing-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/customer-support-staffing-calculator/)
+
+先用有效操作分钟算工作量，再扣离席和忙碌缓冲。另测最忙一小时。

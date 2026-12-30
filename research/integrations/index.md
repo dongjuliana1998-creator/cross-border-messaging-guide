@@ -2,7 +2,7 @@
 title: "WhatsApp 对接 CRM 前，销售和研发要先约定什么？"
 title_en: "CRM Integrations"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "CRM 集成"
 tags: ["CRM 集成","选型指南"]
 products: ["HubSpot","Zapier","SaleSmartly","Meta","respond.io","Twilio"]
@@ -38,3 +38,8 @@ summary: "先确定哪个系统保存客户负责人，以及业务员在哪个�
 - [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](whatsapp-ad-attribution/index.md) 按广告轨迹、分流和转化回传选方案。TP 号可评估工作流上报，自建 CRM 需另核点击字段。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [AI 客服与自动回复](../ai/index.md)
+
+## 实施与验收
+
+- [Facebook 和 TikTok 广告导到同一个 WhatsApp 号码，如何区分客户来源？](facebook-tiktok-whatsapp/index.md) 双渠道投放优先试能分别绑定广告来源并显示广告标识的工作台。来源缺失单列未知，用同一买家跨平台二次进线测试归因。
+- [Shopify 怎么接 WhatsApp API？订单通知、弃购挽回与多人客服选型](shopify-whatsapp/index.md) 客服查单优先评估应用安装；只需订单提醒可比较专用应用。跨店、拆单和重复通知要用订单事件做端到端验收。

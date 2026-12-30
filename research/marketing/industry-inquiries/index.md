@@ -2,7 +2,7 @@
 title: "WhatsApp API 不同行业的询盘转化率怎么比较？"
 title_en: "Qualified WhatsApp inquiries by industry"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["行业询盘转化率","WhatsApp 群发","跨境电商"]
 products: ["SaleSmartly","Meta"]
@@ -52,3 +52,9 @@ summary: "同一组数据中，回复率更高的团队，回复转成有效询�
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
 
 **延伸选型**　[老客促销平台选择](../../../research/marketing/returning-customer-promotions/index.md)
+
+## 配套操作
+
+[WhatsApp 短链接生成器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-link-generator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-link-generator/)
+
+为入口分配「网站报价 B」和「展会目录 A」等可读短语。需要按广告付费结算时，改查广告事件。

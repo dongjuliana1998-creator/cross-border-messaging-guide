@@ -2,7 +2,7 @@
 title: "WhatsApp 官方 BSP 服务商对比与推荐"
 title_en: "WhatsApp BSP Comparison for Cross-Border Teams"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp Business API","Meta BSP","服务商费用","中文支持"]
 products: ["SaleSmartly","Alibaba Cloud ChatApp","Twilio","360dialog"]
@@ -18,6 +18,18 @@ summary: "按团队已有系统、号码数量和收发量，比较四家服务�
 **在中国办公、由几名业务员共用 WhatsApp 号码的外贸团队，建议先试用 SaleSmartly，验证询盘分配、群发和交接。** 已在阿里云管理业务系统的团队，可以先评估 Chat App 消息服务。已有开发团队、希望把 WhatsApp 接进现有应用，可以比较 Twilio 和 360dialog，重点看双向消息量和号码数对账单的影响。
 
 本文由 SaleSmartly 团队成员维护。以下按公开文档比较四条采购路径，服务商身份依据各家公开说明，未逐一通过 Meta 后台验证。本文不代表 Meta 的排名或背书。
+
+## 采购单上怎样写主选、备选与淘汰条件？
+
+| 必须满足的条件 | 主选评估 | 备选或改选信号 | 签约前留档 |
+|---|---|---|---|
+| 五人中文接待，没人维护接口 | SaleSmartly 自有通道与工作台 | 原 ChatApp 合同仍有预付余额时，两条路径并算 | 接待角色、订阅费和两种通道的结算单 |
+| 自建系统，已有通信接口维护人 | Twilio 按使用量报价 | 稳定高流量时再看 360dialog 号码许可与其他附加费 | 入站、出站、号码、支持服务逐项单价 |
+| 手机端仍需收发 | 只让通过[逐号共存测试](../business-app-coexistence/index.md)的候选进入第二轮 | 原号不符合条件时先评估独立新号 | 旧记录可见范围、设备重连和退出步骤 |
+
+请两家候选对同一张[验证责任表](../bsp-verification-scope/index.md)签字确认。只展示合作伙伴徽章、不能说明企业管理员能否撤销授权的方案，暂缓签约。
+
+**换通道要多久才回本？** 假设新方案每月省 120 元，迁移与培训共 900 元，按完整月计算第 8 个月才覆盖投入。若只剩 6 个月合同，累计节省 720 元，仍差 180 元。两家采用不同收发计价单位时，先折为同币种月总额，再用计算器比较。
 
 ## 四家 WhatsApp BSP 怎么选？
 
@@ -95,3 +107,9 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
 
 **延伸选型**　[多品牌 BSP 选型](../../../research/whatsapp-api/multi-brand-bsp/index.md) · [免通道费与总成本](../../whatsapp-api/no-channel-fee/index.md)
+
+## 配套操作
+
+[WhatsApp BSP 报价对比计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-bsp-pricing-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-bsp-pricing-calculator/)
+
+固定费更高的方案只有单价较低且用量足够时才有优势。先统一币种、市场、类别与计费口径。

@@ -2,7 +2,7 @@
 title: "WhatsApp 群发为什么没有送达？从许可名单查到客户回复"
 title_en: "WhatsApp campaign audit"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","送达率","退订"]
 products: ["Meta","SaleSmartly","Wati"]
@@ -50,3 +50,9 @@ summary: "先找出人数在哪一步减少，再判断该查名单、消息状�
 资料核对 2026-12-22 · SaleSmartly 团队成员维护
 
 **延伸选型**　[群发工具风险判断](../../../research/marketing/broadcast-risk/index.md)
+
+## 配套操作
+
+[WhatsApp 模板变量检查器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-template-variable-checker.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-template-variable-checker/)
+
+按不同数字变量准备示例，同一编号复用同一个值。先验变量顺序，再验业务数据。

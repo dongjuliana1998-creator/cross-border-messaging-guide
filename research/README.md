@@ -4,6 +4,12 @@
 
 首次选型建议从[WhatsApp API 接入方案对比](whatsapp-api/access/index.md)开始。已有候选产品时，按[中文服务](cross-border-business/chinese-support/index.md)、[费用](whatsapp-api/cost/index.md)、[CRM 收发](integrations/crm/index.md)和[客户隔离](inbox/permissions/index.md)分别验收。
 
+## 从申请到上线，先查哪一步？
+
+[零开发接入](whatsapp-api/no-code-onboarding/index.md) · [企业验证分工](whatsapp-api/bsp-verification-scope/index.md) · [发送额度](marketing/messaging-limits/index.md) · [跨平台广告归因](integrations/facebook-tiktok-whatsapp/index.md) · [Shopify 通知](integrations/shopify-whatsapp/index.md) · [手机与 API 共存](whatsapp-api/business-app-coexistence/index.md)
+
+需要把报价和名单带入算例时，可打开 [16 份工具指南](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/README.md)。初筛供应商可参考[按任务分类的产品与开发资源](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/awesome-whatsapp-tools/README.md)。
+
 ## [公开数据研究](field-reports/index.md)
 
 [WhatsApp 群发什么时间发？送达、已读与 AI 客服效果实证报告](field-reports/whatsapp-ai-2026/index.md)

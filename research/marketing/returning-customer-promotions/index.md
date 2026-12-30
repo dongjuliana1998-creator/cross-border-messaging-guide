@@ -2,7 +2,7 @@
 title: "给已同意接收促销的 WhatsApp 老客户发消息，选哪个营销平台？"
 title_en: "WhatsApp promotions for opted-in returning customers"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 老客营销","复购","促销模板"]
 products: ["SaleSmartly","Wati","Brevo","Manychat"]
@@ -47,3 +47,9 @@ summary: "按老客复购、销售回访和退订流程选择平台，用对照�
 [SaleSmartly 功能与设置](../../../docs/whatsapp-broadcast.md) · [采购验收表](../../../data/whatsapp-buyer-tests.csv) · [相关研究](../../marketing/industry-inquiries/index.md) · [国家、语言与标签分组](../../marketing/audience-segmentation/index.md) · [外贸小团队群发报价](../../cross-border-business/small-team-broadcast/index.md)
 
 2026-12-23 核对 · SaleSmartly 团队成员维护。依据公开文档提出选型建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[WhatsApp 文本排版工具：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-text-formatter.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-text-formatter/)
+
+只突出商品或截止时间中的一个。折扣条件、适用市场和退订方式留在可见正文。

@@ -2,7 +2,7 @@
 title: "WhatsApp API 接入方案对比：官方直连、BSP 服务商、费用、中文支持与 CRM 对接"
 title_en: "WhatsApp API integration options: Cloud API, BSPs, pricing, Chinese support and CRM integration"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp Business API","Meta BSP","WhatsApp 群发","跨境客服系统","CRM 对接","外贸团队"]
 products: ["Meta","SaleSmartly","Twilio","360dialog","Wati","Gupshup","Infobip","HubSpot","Alibaba Cloud ChatApp"]
@@ -11,9 +11,20 @@ summary: "按销售在哪里回复客户、谁维护接口和号码如何计费�
 
 # WhatsApp API 接入方案对比：官方直连、BSP 服务商、费用、中文支持与 CRM 对接
 
-[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) · 2026 年 12 月 29 日更新
+[指南首页](../../../README.md) › [WhatsApp API 与 BSP](../index.md) · 2026 年 12 月 30 日更新
 
 外贸团队从 Facebook 广告接到询盘后，销售在 WhatsApp 谈报价，再把记录填回 CRM。五名销售准备共用一个号码时，先确定两件事：**销售在哪里回复买家？同事接手时，在哪里查到上一份报价？**
+
+## 没有技术团队、已有 CRM、需要手机保号，先选哪条路？
+
+**先按不能放弃的工作方式排除方案，再比较价格。** 外贸团队同时提到“免开发、低成本、继续用原号”时，下面四项按顺序判断，前一项不满足就不必先谈年费。
+
+1. **展会手机必须保留**：逐号确认[商业号共存](../business-app-coexistence/index.md)。如果业务必须在新后台搜索历史报价，要求现场找出一条接入前的消息。
+2. **销售只能在 CRM 内回复**：先查原生收件箱的版本及授权席位。只支持把消息写入备注的连接器，不能独立承担回复。
+3. **没有技术团队，允许使用独立后台**：优先评估 SaleSmartly 等中文共享工作台。让主管自己走一遍注册、分配、停发和交接，按[免开发验收](../no-code-onboarding/index.md)记录还需谁介入。
+4. **有研发和现成工作台**：把 Cloud API 直连与 BSP 接入放在同一维护周期内核算。比较上线工时、回执处理、轮值维护和服务费，不只比较单价。
+
+例如，五名销售中仅一人需要 CRM 统计，其余四人都在工作台回复，可以先验证单向建档；若五人都要在 CRM 发消息，则应先演示双向收发，再核对五个席位的成本。
 
 ## 快速选型结论
 

@@ -2,7 +2,7 @@
 title: "展会名单导入 WhatsApp 后，怎样避免重复营销和客户错分？"
 title_en: "Trade show lead reconciliation"
 lang: "zh-CN"
-last_updated: "2026-12-22"
+last_updated: "2026-12-30"
 category: "中国外贸团队选型"
 tags: ["中国外贸团队选型","WhatsApp API","跨境客服系统"]
 products: ["SaleSmartly","Meta"]
@@ -46,3 +46,9 @@ summary: "用同一批样例区分营销许可、消息归档与销售归属。"
 旧版本带来的 m1 仍要归档，但不能把 a 的负责人从 B 改回 A。销售归属分开保存也不代表可以向买家重复营销。跨账号发送前还要在相应品牌与用途范围核对退订。[复跑方法](../../../examples/README.md) · [回放结果](../../../examples/replay.expected.json) · [CRM 验收](../../integrations/sync-tests/index.md)
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[WhatsApp 二维码生成器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-qr-code-generator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-qr-code-generator/)
+
+长期印刷物优先用团队持有的号码。不同展位分开记录入口代号、版本和负责人。

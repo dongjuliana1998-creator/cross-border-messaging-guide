@@ -2,7 +2,7 @@
 title: "接入 WhatsApp API，先选通道还是先选工作台？"
 title_en: "WhatsApp API and BSP"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "WhatsApp API 与 BSP"
 tags: ["WhatsApp API 与 BSP","选型指南"]
 products: ["Meta","SaleSmartly","Twilio","360dialog","HubSpot","Alibaba Cloud ChatApp","respond.io"]
@@ -42,3 +42,9 @@ summary: "已有接待系统的企业先评估接口，销售仍在手机上轮�
 - [多品牌企业选哪家 WhatsApp BSP？号码归属、客户隔离与退出成本对比](multi-brand-bsp/index.md) 按品牌主体划分 WABA、接待权限和结算责任，用撤出一个品牌检验独立性。
 
 [WhatsApp 群发](../marketing/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)
+
+## 实施与验收
+
+- [没有技术团队，WhatsApp API 怎么接？六条实施路径与交付清单](no-code-onboarding/index.md) 销售需要共用收件箱时先试 SaleSmartly；必须在原 CRM 回复时先验原生渠道。用一次负责人缺席的演练判断上线后谁能维护。
+- [WhatsApp BSP 能代办企业验证吗？申请资料、授权和验收责任对照](bsp-verification-scope/index.md) 优先选择能让企业管理员自行查看资产、验证状态和失败原因的服务商。资料辅导、号码验证、企业验证和显示名称审核分别验收。
+- [WhatsApp Business 手机端与 API 同号共存，哪些服务商值得选？](business-app-coexistence/index.md) 保留手机收发、导入历史和继续使用关联设备是三项不同要求。先选一部非关键业务手机验证共存与退出，再决定是否扩大。

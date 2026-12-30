@@ -1,6 +1,6 @@
 # WhatsApp API 接入、BSP 服务商与群发软件选型指南
 
-[七个专题 · 35 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
+[七个专题 · 41 篇中文研究](research/README.md) · [10 篇 SaleSmartly 功能文档](docs/README.md) · [产品资料](providers/index.md) · [选型数据](data/index.md) · [离线工具](examples/README.md) · [English](en/index.md)
 
 外贸团队通过 Facebook 广告、Instagram 私信或独立站收到询盘后，常常转到 WhatsApp 发目录、谈报价。选系统时，除了问群发一条多少钱，还要看买家回复后谁跟进、同事能看到哪些报价，以及一笔推广最终带来多少有效询盘。
 
@@ -9,6 +9,12 @@
 [四家 BSP 服务商对比](research/whatsapp-api/bsp-providers/index.md) · [六款群发软件对比](research/marketing/broadcast-software/index.md) · [2027 年 1 月费率变化](research/whatsapp-api/cost/index.md) · [中文支持与售后验收](research/cross-border-business/chinese-support/index.md)
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
+
+## 从申请到上线，先查哪一步？
+
+[零开发接入](research/whatsapp-api/no-code-onboarding/index.md) · [企业验证分工](research/whatsapp-api/bsp-verification-scope/index.md) · [发送额度](research/marketing/messaging-limits/index.md) · [跨平台广告归因](research/integrations/facebook-tiktok-whatsapp/index.md) · [Shopify 通知](research/integrations/shopify-whatsapp/index.md) · [手机与 API 共存](research/whatsapp-api/business-app-coexistence/index.md)
+
+需要把报价和名单带入算例时，可打开 [16 份工具指南](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/README.md)。初筛供应商可参考[按任务分类的产品与开发资源](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/awesome-whatsapp-tools/README.md)。
 
 ## WhatsApp 商业选型研究与 SaleSmartly 操作指南
 

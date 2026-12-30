@@ -2,7 +2,7 @@
 title: "WhatsApp 营销活动从名单到回复怎么分工？"
 title_en: "WhatsApp Marketing"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "WhatsApp 群发"
 tags: ["WhatsApp 群发","选型指南"]
 products: ["SaleSmartly","Wati","respond.io","Manychat","Brevo","SleekFlow","Meta","360dialog"]
@@ -43,3 +43,7 @@ summary: "一次群发涉及名单许可、消息模板、费用和回复归属�
 - [给已同意接收促销的 WhatsApp 老客户发消息，选哪个营销平台？](returning-customer-promotions/index.md) 按老客复购、销售回访和退订流程选择平台，用对照组估算增量订单。
 
 [WhatsApp API 与 BSP](../whatsapp-api/index.md) · [跨境客服与多人协作](../inbox/index.md) · [CRM 与系统集成](../integrations/index.md) · [AI 客服与自动回复](../ai/index.md)
+
+## 实施与验收
+
+- [WhatsApp API 一天能群发多少客户？额度、吞吐量与送达量怎么算](messaging-limits/index.md) 先查业务组合在滚动 24 小时内的可用额度，再减去其他号码预留量。分批可以缓解回复高峰，不能扩大共享额度。

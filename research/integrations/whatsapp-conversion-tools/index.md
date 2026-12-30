@@ -2,7 +2,7 @@
 title: "WhatsApp 广告转化回传工具怎么选？Meta 线索、订单与付款事件对账"
 title_en: "WhatsApp conversion reporting tools and order reconciliation"
 lang: "zh-CN"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 category: "CRM 集成"
 tags: ["CTWA","Meta 广告","转化回传"]
 products: ["SaleSmartly","Twilio","Meta","respond.io"]
@@ -53,3 +53,9 @@ SaleSmartly 的广告轨迹可以帮助销售查来源。若订单保存在外�
 [SaleSmartly 操作说明](../../../docs/ad-attribution.md) · [WhatsApp API 能识别哪条 Facebook 广告带来了客户？三种归因方案对比](../../integrations/whatsapp-ad-attribution/index.md) · [群发与回复统一管理](../../marketing/broadcast-shared-inbox/index.md) · [三平台统一接待](../../inbox/social-inbox/index.md)
 
 2026-12-29 核对。由 SaleSmartly 团队成员维护，依据公开资料给出条件性建议，未做跨平台付费实测。[研究方法与利益关系](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[Click-to-WhatsApp 广告 ROI 计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/click-to-whatsapp-roi-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/click-to-whatsapp-roi-calculator/)
+
+把同周期归因收入换成毛利再扣营销成本，已经扣过的项目不能重复计费。

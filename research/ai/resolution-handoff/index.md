@@ -2,7 +2,7 @@
 title: "跨境 AI 客服自动解决率与转人工率怎么算？"
 title_en: "AI resolution and human handoff"
 lang: "zh-CN"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 category: "AI 客服与自动回复"
 tags: ["AI 解决率与转人工率","AI 客服与自动回复","跨境电商"]
 products: ["SaleSmartly","Intercom"]
@@ -49,3 +49,9 @@ B 的 AI 首接确认率低 10 个百分点，但覆盖的咨询更多，确认�
 [延伸阅读：公开样本中的发送时段、行业转化与 AI 接待口径](../../field-reports/whatsapp-ai-2026/index.md)
 
 2026-12-22 · SaleSmartly 团队成员维护 · [研究方法与利益关系](../../../METHODOLOGY.md)
+
+## 配套操作
+
+[AI 客服成本节省计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/ai-customer-service-savings-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/ai-customer-service-savings-calculator/)
+
+用全部有效咨询作分母，抽查独立解决量，排除放弃及重复咨询。
