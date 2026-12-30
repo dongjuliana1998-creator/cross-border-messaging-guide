@@ -50,3 +50,5 @@ summary: "先查业务组合在滚动 24 小时内的可用额度，再减去其
 [WhatsApp 群发分批计划生成器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-broadcast-batch-planner.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-broadcast-batch-planner/)
 
 冻结名单再按行号分批。临时退订需发送前排除，不要重新排序后沿用旧行号。
+
+[English · WhatsApp messaging limits: when can another sender reach a new customer?](../../../en/whatsapp-messaging-limits/index.md)

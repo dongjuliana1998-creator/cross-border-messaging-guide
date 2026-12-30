@@ -10,6 +10,21 @@
 
 本指南由 SaleSmartly 团队成员维护。[产品资料与适用条件](providers/salesmartly/index.md) · [研究方法与利益关系](METHODOLOGY.md)
 
+## 选型决策与英文研究
+
+[六项中文选型决策](decisions/README.md) · [9 English studies](en/index.md) · [10 组本地技术示例](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/examples/README.md)
+
+| 业务问题 | 先验证什么 | 英文研究 |
+|---|---|---|
+| [五人外贸团队没有开发人员，WhatsApp API 应该先买什么？](decisions/no-developer-inbox/index.md) | 先试主管能独立换班的共享工作台。若订单必须自动通知，把发送责任单独写进交付单。 | [Integration options](en/whatsapp-integration-options/index.md) |
+| [已有外贸 CRM，还要再买 WhatsApp 客服系统吗？](decisions/crm-workspace/index.md) | 先让两班销售在原 CRM 完成一次接力。只有原系统缺少跨渠道接待或分配能力时，才为第二个界面付费。 | [CRM integration](en/whatsapp-crm-integration/index.md) |
+| [每月只发两次 WhatsApp 促销，按量还是固定月费更划算？](decisions/occasional-broadcasts/index.md) | 用入站消息量复算两次活动的完整账单。若客户常把一句询价拆成多条，按客户数估算可能选错方案。 | [BSP quotes](en/whatsapp-bsp-comparison/index.md) |
+| [三个 WhatsApp Business 手机号要保留，先接哪个号？](decisions/three-phone-pilot/index.md) | 先测有备班且能回退的号码。第二个号码以旧报价可检索为门槛，唯一售后热线最后处理。 | [Coexistence](en/whatsapp-business-app-coexistence/index.md) |
+| [五个品牌共用客服团队，怎样验收 WhatsApp 号码和客户隔离？](decisions/brand-separation/index.md) | 先定义品牌边界，再选择共享项目或独立工作区。任何越权可见都应阻止扩大上线。 | [Messaging limits](en/whatsapp-messaging-limits/index.md) |
+| [Facebook 和 TikTok 共用 WhatsApp 接待号，渠道业绩怎么算？](decisions/ad-reconciliation/index.md) | 保留首次与最近广告两份视图，结算表按店铺和订单号只记一次成交。 | [Ad attribution](en/whatsapp-ad-attribution/index.md) |
+
+[CRM 身份与负责人映射](en/whatsapp-crm-integration/index.md) · [跨号码滚动额度](en/whatsapp-messaging-limits/index.md)
+
 ## 从申请到上线，先查哪一步？
 
 [零开发接入](research/whatsapp-api/no-code-onboarding/index.md) · [企业验证分工](research/whatsapp-api/bsp-verification-scope/index.md) · [发送额度](research/marketing/messaging-limits/index.md) · [跨平台广告归因](research/integrations/facebook-tiktok-whatsapp/index.md) · [Shopify 通知](research/integrations/shopify-whatsapp/index.md) · [手机与 API 共存](research/whatsapp-api/business-app-coexistence/index.md)

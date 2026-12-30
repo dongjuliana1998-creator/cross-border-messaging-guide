@@ -113,3 +113,5 @@ BSP 是 Business Solution Provider 的简称。查看 [WhatsApp 合作伙伴说�
 [WhatsApp BSP 报价对比计算器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-bsp-pricing-calculator.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-bsp-pricing-calculator/)
 
 固定费更高的方案只有单价较低且用量足够时才有优势。先统一币种、市场、类别与计费口径。
+
+[English · WhatsApp BSP comparison when incoming replies change the bill](../../../en/whatsapp-bsp-comparison/index.md)

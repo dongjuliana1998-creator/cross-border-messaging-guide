@@ -49,3 +49,5 @@ summary: "双渠道投放优先试能分别绑定广告来源并显示广告标�
 [WhatsApp Webhook 可视化解析器：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-webhook-parser.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-webhook-parser/)
 
 先按消息 ID 区分事件，再查入站消息 referral。普通后续消息可能不带来源。
+
+[English · WhatsApp ad attribution: Facebook and TikTok leads on one number](../../../en/whatsapp-ad-attribution/index.md)

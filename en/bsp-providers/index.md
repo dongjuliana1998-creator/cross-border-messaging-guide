@@ -31,3 +31,5 @@ Review [Meta’s partner roles](https://whatsappbusiness.com/partners/become-a-p
 [English guides](../index.md) · [中文详细版](../../research/whatsapp-api/bsp-providers/index.md) · [Methodology in Chinese](../../METHODOLOGY.md)
 
 Reviewed 2026-12-22. Maintained by a SaleSmartly team member using vendor documentation. No paid account testing was performed.
+
+Related study · [WhatsApp BSP comparison when incoming replies change the bill](../whatsapp-bsp-comparison/index.md)

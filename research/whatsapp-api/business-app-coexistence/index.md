@@ -49,3 +49,5 @@ summary: "保留手机收发、导入历史和继续使用关联设备是三项�
 [WhatsApp 24 小时客服窗口倒计时：输入与预期结果](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/blob/main/docs/whatsapp-24-hour-window.md) · [在线使用](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/zh-cn/tools/whatsapp-24-hour-window/)
 
 从客户最后一条入站消息算经过的 24 小时。客服主动回复不会重置。
+
+[English · WhatsApp Business App coexistence: a three-number pilot before migration](../../../en/whatsapp-business-app-coexistence/index.md)

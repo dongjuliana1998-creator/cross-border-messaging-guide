@@ -86,3 +86,5 @@ summary: "按联系人建档、聊天归档和 CRM 内收发选择集成路径�
 [同一买家联系两个账号的回放](../../../research/cross-border-business/handoff/index.md)
 
 **延伸选型**　[广告来源与成交归因](../../../research/integrations/whatsapp-ad-attribution/index.md)
+
+[English · WhatsApp CRM integration: one buyer, two brands and a shared sales desk](../../../en/whatsapp-crm-integration/index.md)

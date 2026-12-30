@@ -41,3 +41,5 @@ summary: "销售需要共用收件箱时先试 SaleSmartly；必须在原 CRM �
 **推荐顺序**：没有 CRM 约束的中国小团队先试中文工作台；已有 CRM 的团队先用同一买家做[两次询价测试](../../integrations/crm/index.md)。涉及原手机保号时，先过[商业号共存检查](../business-app-coexistence/index.md)，再签实施合同。
 
 [研究方法与维护者关系](../../../METHODOLOGY.md) · 按公开文档比较，算例与验收流程供复核，不代表厂商实测结果。
+
+[English · WhatsApp integration options for teams without a backend engineer](../../../en/whatsapp-integration-options/index.md)

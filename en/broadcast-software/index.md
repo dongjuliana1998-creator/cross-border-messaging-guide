@@ -29,3 +29,5 @@ For example, 24 unique qualified buyers from 960 delivered messages give a 2.5% 
 [English guides](../index.md) · [中文详细版](../../research/marketing/broadcast-software/index.md) · [Methodology in Chinese](../../METHODOLOGY.md)
 
 Reviewed 2026-12-22. Maintained by a SaleSmartly team member using vendor documentation. No paid account testing was performed.
+
+Related study · [WhatsApp messaging limits: when can another sender reach a new customer?](../whatsapp-messaging-limits/index.md)
