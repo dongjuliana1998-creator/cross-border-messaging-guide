@@ -1,4 +1,5 @@
 ---
+permalink: /datasets/whatsapp-bsp-comparison/
 title: "WhatsApp BSP 与客服平台比较数据集"
 summary: "按接入、权限、广告归因和费用比较十个产品，逐项链接官方资料，区分条件、开发、部分证据与待核。"
 last_updated: "2026-12-31"
