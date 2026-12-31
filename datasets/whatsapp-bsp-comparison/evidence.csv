@@ -1,201 +1,201 @@
-provider,dimension,finding,source,review_date
-SaleSmartly,合作身份与主体,自述BSP，签约主体另核,https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api,2026-12-31
-SaleSmartly,中文界面,中文角色配置图示,https://help.salesmartly.com/docs/member_privileges,2026-12-31
-SaleSmartly,中文人工,有中文联系页，人工时段待核,https://help.salesmartly.com/docs/contact-ways,2026-12-31
-SaleSmartly,核验协助,待核,,
-SaleSmartly,手机共存,Business App 共存有资格限制,https://help.salesmartly.com/docs/wa-coexistence,2026-12-31
-SaleSmartly,多号码,WhatsApp 多账号管理,https://www.salesmartly.com/,2026-12-31
-SaleSmartly,多品牌,可切换项目，跨项目隔离待验,https://help.salesmartly.com/docs/project-management,2026-12-31
-SaleSmartly,Excel导入导出,Excel 模板导入及筛选导出,https://help.salesmartly.com/docs/Customer-Information,2026-12-31
-SaleSmartly,模板群发,筛选受众发送模板并看送达,https://help.salesmartly.com/docs/whatsapp-bulk-messaging,2026-12-31
-SaleSmartly,标签,客户与会话标签分设,https://help.salesmartly.com/docs/tags-management,2026-12-31
-SaleSmartly,团队权限,本人会话与本人客户分设,https://help.salesmartly.com/docs/member_privileges,2026-12-31
-SaleSmartly,AI,AI 成员可配置转人工,https://help.salesmartly.com/docs/Add-AI-members-to-team-management,2026-12-31
-SaleSmartly,CRM,Max 事件通知，对接需开发,https://help.salesmartly.com/docs/webhook-use,2026-12-31
-SaleSmartly,Shopify,应用或脚本安装聊天插件,https://help.salesmartly.com/docs/shopify,2026-12-31
-SaleSmartly,Meta广告,首次和最近广告来源,https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open,2026-12-31
-SaleSmartly,TikTok广告,TikTok 商业号广告信息,https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open,2026-12-31
-SaleSmartly,通道费,自有通道零加收，ChatApp 另核,https://help.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-31
-SaleSmartly,号码费,待核,,
-SaleSmartly,席位费,可付费扩展成员,https://www.salesmartly.com/pricing,2026-12-31
-SaleSmartly,导出迁移,转入时历史聊天不自动同步,https://help.salesmartly.com/docs/chatapp-bsp-to-salesmartly-bsp,2026-12-31
-Alibaba Cloud ChatApp,合作身份与主体,FAQ 自述 BSP，合同主体另核,https://help.aliyun.com/zh/chatapp/support/faq,2026-12-31
-Alibaba Cloud ChatApp,中文界面,待核,,
-Alibaba Cloud ChatApp,中文人工,待核,,
-Alibaba Cloud ChatApp,核验协助,待核,,
-Alibaba Cloud ChatApp,手机共存,待核,,
-Alibaba Cloud ChatApp,多号码,待核,,
-Alibaba Cloud ChatApp,多品牌,待核,,
-Alibaba Cloud ChatApp,Excel导入导出,待核,,
-Alibaba Cloud ChatApp,模板群发,按钮与列表模板，群发界面待核,https://help.aliyun.com/zh/chatapp/support/faq,2026-12-31
-Alibaba Cloud ChatApp,标签,待核,,
-Alibaba Cloud ChatApp,团队权限,待核,,
-Alibaba Cloud ChatApp,AI,待核,,
-Alibaba Cloud ChatApp,CRM,待核,,
-Alibaba Cloud ChatApp,Shopify,待核,,
-Alibaba Cloud ChatApp,Meta广告,待核,,
-Alibaba Cloud ChatApp,TikTok广告,待核,,
-Alibaba Cloud ChatApp,通道费,分列 WhatsApp 和 Chat App 费用,https://www.alibabacloud.com/help/en/chatapp/notice-on-the-change-of-whatsapp-billing-rules-and-the-latest-catalog-price,2026-12-31
-Alibaba Cloud ChatApp,号码费,待核,,
-Alibaba Cloud ChatApp,席位费,待核,,
-Alibaba Cloud ChatApp,导出迁移,待核,,
-Twilio,合作身份与主体,BCP 案例中的 BSP 角色,https://customers.twilio.com/en-us/BCP,2026-12-31
-Twilio,中文界面,待核,,
-Twilio,中文人工,待核,,
-Twilio,核验协助,自助验证号码，非企业代审,https://www.twilio.com/docs/whatsapp/self-sign-up,2026-12-31
-Twilio,手机共存,待核,,
-Twilio,多号码,待核,,
-Twilio,多品牌,待核,,
-Twilio,Excel导入导出,待核,,
-Twilio,模板群发,代码发送模板，需自建批次逻辑,https://www.twilio.com/docs/whatsapp/tutorial/send-whatsapp-notification-messages-templates,2026-12-31
-Twilio,标签,待核,,
-Twilio,团队权限,待核,,
-Twilio,AI,待核,,
-Twilio,CRM,待核,,
-Twilio,Shopify,待核,,
-Twilio,Meta广告,待核,,
-Twilio,TikTok广告,待核,,
-Twilio,通道费,标准收发处理费 USD 0.005 每条,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-31
-Twilio,号码费,待核,,
-Twilio,席位费,待核,,
-Twilio,导出迁移,号码迁移需按来源核对流程,https://www.twilio.com/docs/whatsapp/migrate-numbers-and-senders,2026-12-31
-360dialog,合作身份与主体,厂商声明 Solution Partner,https://360dialog.com/blog/?p=3374,2026-12-31
-360dialog,中文界面,待核,,
-360dialog,中文人工,待核,,
-360dialog,核验协助,待核,,
-360dialog,手机共存,价格页列共存支持，逐号确认,https://360dialog.com/pricing,2026-12-31
-360dialog,多号码,待核,,
-360dialog,多品牌,待核,,
-360dialog,Excel导入导出,待核,,
-360dialog,模板群发,待核,,
-360dialog,标签,待核,,
-360dialog,团队权限,待核,,
-360dialog,AI,待核,,
-360dialog,CRM,待核,,
-360dialog,Shopify,待核,,
-360dialog,Meta广告,待核,,
-360dialog,TikTok广告,待核,,
-360dialog,通道费,待核,,
-360dialog,号码费,Regular 欧元月付每号 €49，另计 Meta,https://360dialog.com/pricing,2026-12-31
-360dialog,席位费,待核,,
-360dialog,导出迁移,部分方案列迁移协助,https://360dialog.com/pricing,2026-12-31
-Wati,合作身份与主体,待核,,
-Wati,中文界面,账号和组织可选中文,https://support.wati.io/en/articles/11462964-how-to-change-the-language-in-wati,2026-12-31
-Wati,中文人工,待核,,
-Wati,核验协助,待核,,
-Wati,手机共存,待核,,
-Wati,多号码,高阶方案列多号码,https://www.wati.io/pricing/,2026-12-31
-Wati,多品牌,待核,,
-Wati,Excel导入导出,CSV 导入，另核 Excel 原文件,https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup,2026-12-31
-Wati,模板群发,引导式 WhatsApp 营销活动,https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup,2026-12-31
-Wati,标签,待核,,
-Wati,团队权限,待核,,
-Wati,AI,列 AI 线索筛选,https://www.wati.io/pricing/,2026-12-31
-Wati,CRM,列 CRM 集成，按套餐核对,https://www.wati.io/pricing/,2026-12-31
-Wati,Shopify,Shopify 部分方案需附加项,https://www.wati.io/pricing/,2026-12-31
-Wati,Meta广告,列广告账号连接，点击字段待核,https://www.wati.io/pricing/,2026-12-31
-Wati,TikTok广告,待核,,
-Wati,通道费,待核,,
-Wati,号码费,待核,,
-Wati,席位费,含用户数和增购单价分方案,https://www.wati.io/pricing/,2026-12-31
-Wati,导出迁移,待核,,
-respond.io,合作身份与主体,待核,,
-respond.io,中文界面,移动端简繁中文,https://respond.io/help/mobile-app/configuring-mobile-app-settings,2026-12-31
-respond.io,中文人工,待核,,
-respond.io,核验协助,待核,,
-respond.io,手机共存,待核,,
-respond.io,多号码,待核,,
-respond.io,多品牌,待核,,
-respond.io,Excel导入导出,支持 CSV 导入,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31
-respond.io,模板群发,可对导入分组广播,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31
-respond.io,标签,导入标签分组,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31
-respond.io,团队权限,可限制坐席联系人访问,https://respond.io/help/workspace-settings/users,2026-12-31
-respond.io,AI,AI 可指派给成员或团队,https://respond.io/help/ai-skills/ai-skill-assign-to-agent-or-team,2026-12-31
-respond.io,CRM,列 HubSpot 和 Salesforce,https://respond.io/help/quick-start/what-is-respondio,2026-12-31
-respond.io,Shopify,主题安装聊天组件,https://respond.io/integrations/shopify,2026-12-31
-respond.io,Meta广告,待核,,
-respond.io,TikTok广告,待核,,
-respond.io,通道费,订阅未含 WhatsApp 费用，另核加价,https://respond.io/pricing,2026-12-31
-respond.io,号码费,待核,,
-respond.io,席位费,额外用户按月计,https://respond.io/pricing,2026-12-31
-respond.io,导出迁移,联系人可导出，核对角色,https://respond.io/help/contacts/contacts-overview,2026-12-31
-HubSpot,合作身份与主体,待核,,
-HubSpot,中文界面,待核,,
-HubSpot,中文人工,待核,,
-HubSpot,核验协助,待核,,
-HubSpot,手机共存,列 App 共存路径,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31
-HubSpot,多号码,单 WABA 关联号码有上限,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31
-HubSpot,多品牌,待核,,
-HubSpot,Excel导入导出,待核,,
-HubSpot,模板群发,同步模板，核对共享限额,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31
-HubSpot,标签,待核,,
-HubSpot,团队权限,待核,,
-HubSpot,AI,待核,,
-HubSpot,CRM,收件箱可回复 WhatsApp,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31
-HubSpot,Shopify,待核,,
-HubSpot,Meta广告,待核,,
-HubSpot,TikTok广告,待核,,
-HubSpot,通道费,待核,,
-HubSpot,号码费,待核,,
-HubSpot,席位费,待核,,
-HubSpot,导出迁移,待核,,
-Chatwoot,合作身份与主体,待核,,
-Chatwoot,中文界面,待核,,
-Chatwoot,中文人工,待核,,
-Chatwoot,核验协助,待核,,
-Chatwoot,手机共存,待核,,
-Chatwoot,多号码,待核,,
-Chatwoot,多品牌,待核,,
-Chatwoot,Excel导入导出,待核,,
-Chatwoot,模板群发,待核,,
-Chatwoot,标签,待核,,
-Chatwoot,团队权限,自定义角色区分参与会话权限,https://www.chatwoot.com/hc/user-guide/articles/1741923706-manage-team-access-control-with-flexible-role_based-permissions,2026-12-31
-Chatwoot,AI,Captain 助手,https://www.chatwoot.com/hc/user-guide/articles/1738101283-captain-_-introduction,2026-12-31
-Chatwoot,CRM,待核,,
-Chatwoot,Shopify,待核,,
-Chatwoot,Meta广告,待核,,
-Chatwoot,TikTok广告,待核,,
-Chatwoot,通道费,待核,,
-Chatwoot,号码费,待核,,
-Chatwoot,席位费,云方案按坐席计,https://www.chatwoot.com/pricing/,2026-12-31
-Chatwoot,导出迁移,待核,,
-Brevo,合作身份与主体,待核,,
-Brevo,中文界面,待核,,
-Brevo,中文人工,待核,,
-Brevo,核验协助,待核,,
-Brevo,手机共存,待核,,
-Brevo,多号码,待核,,
-Brevo,多品牌,待核,,
-Brevo,Excel导入导出,待核,,
-Brevo,模板群发,模板获批后可排期,https://help.brevo.com/hc/en-us/articles/4416169133074-Send-a-WhatsApp-campaign,2026-12-31
-Brevo,标签,待核,,
-Brevo,团队权限,待核,,
-Brevo,AI,待核,,
-Brevo,CRM,待核,,
-Brevo,Shopify,待核,,
-Brevo,Meta广告,待核,,
-Brevo,TikTok广告,待核,,
-Brevo,通道费,待核,,
-Brevo,号码费,待核,,
-Brevo,席位费,待核,,
-Brevo,导出迁移,待核,,
-SleekFlow,合作身份与主体,待核,,
-SleekFlow,中文界面,待核,,
-SleekFlow,中文人工,待核,,
-SleekFlow,核验协助,待核,,
-SleekFlow,手机共存,待核,,
-SleekFlow,多号码,待核,,
-SleekFlow,多品牌,待核,,
-SleekFlow,Excel导入导出,待核,,
-SleekFlow,模板群发,移动端管理广播,https://help.sleekflow.io/en_US/sleekflow-mobile-app/manage-broadcasts-on-sleekflow-mobile,2026-12-31
-SleekFlow,标签,待核,,
-SleekFlow,团队权限,列角色访问控制,https://sleekflow.io/pricing,2026-12-31
-SleekFlow,AI,AI Agent 可执行 Shopify 操作,https://sleekflow.io/pricing,2026-12-31
-SleekFlow,CRM,待核,,
-SleekFlow,Shopify,列 Shopify，按套餐核对,https://sleekflow.io/pricing,2026-12-31
-SleekFlow,Meta广告,待核,,
-SleekFlow,TikTok广告,待核,,
-SleekFlow,通道费,待核,,
-SleekFlow,号码费,待核,,
-SleekFlow,席位费,有席位增购项,https://sleekflow.io/pricing,2026-12-31
-SleekFlow,导出迁移,待核,,
+provider,dimension,finding,source,review_date,status
+SaleSmartly,合作身份与主体,自述BSP，签约主体另核,https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api,2026-12-31,条件
+SaleSmartly,中文界面,中文角色配置图示，其他模块另核,https://help.salesmartly.com/docs/member_privileges,2026-12-31,部分
+SaleSmartly,中文人工,官方提供中文联系页及支持邮箱，人工中文服务时段待核,https://help.salesmartly.com/docs/contact-ways,2026-12-31,部分
+SaleSmartly,核验协助,号码注册可接收验证码，企业认证代办未确认,https://help.salesmartly.com/docs/register-whatsapp-business-api-number-via-whatsapp-cloud-api,2026-12-31,部分
+SaleSmartly,手机共存,商业号共存须符合号码资格,https://help.salesmartly.com/docs/wa-coexistence,2026-12-31,条件
+SaleSmartly,多号码,WhatsApp 多账号管理,https://www.salesmartly.com/,2026-12-31,条件
+SaleSmartly,多品牌,可切换项目，品牌跨项目隔离需验收,https://help.salesmartly.com/docs/project-management,2026-12-31,部分
+SaleSmartly,Excel导入导出,Excel 模板导入及筛选导出,https://help.salesmartly.com/docs/Customer-Information,2026-12-31,支持
+SaleSmartly,模板群发,筛选受众发送模板并看送达,https://help.salesmartly.com/docs/whatsapp-bulk-messaging,2026-12-31,支持
+SaleSmartly,标签,客户与会话标签分设,https://help.salesmartly.com/docs/tags-management,2026-12-31,支持
+SaleSmartly,团队权限,本人会话与本人客户分设,https://help.salesmartly.com/docs/member_privileges,2026-12-31,支持
+SaleSmartly,AI,AI 成员可配置转人工,https://help.salesmartly.com/docs/Add-AI-members-to-team-management,2026-12-31,条件
+SaleSmartly,CRM,Max 事件通知可供开发集成，不保证 CRM 内收发,https://help.salesmartly.com/docs/webhook-use,2026-12-31,开发
+SaleSmartly,Shopify,应用或脚本安装聊天插件,https://help.salesmartly.com/docs/shopify,2026-12-31,条件
+SaleSmartly,Meta广告,首次和最近广告来源,https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open,2026-12-31,条件
+SaleSmartly,TikTok广告,TikTok 商业号广告信息,https://help.salesmartly.com/docs/geng-xin-ri-zhi-2026-07/open,2026-12-31,条件
+SaleSmartly,通道费,自有通道零加收，ChatApp 另核,https://help.salesmartly.com/docs/whatsapp-api-pricing-guide,2026-12-31,条件
+SaleSmartly,号码费,WhatsApp API 属官方通道，按套餐核账号额度，非单号月租报价,https://help.salesmartly.com/docs/the-right-salesmartly-package,2026-12-31,部分
+SaleSmartly,席位费,可付费扩展成员,https://www.salesmartly.com/pricing,2026-12-31,条件
+SaleSmartly,导出迁移,转入时历史聊天不自动同步,https://help.salesmartly.com/docs/chatapp-bsp-to-salesmartly-bsp,2026-12-31,条件
+Alibaba Cloud ChatApp,合作身份与主体,FAQ 自述 BSP，合同主体另核,https://help.aliyun.com/zh/chatapp/support/faq,2026-12-31,条件
+Alibaba Cloud ChatApp,中文界面,有中文发送任务操作指引，完整界面语言另核,https://help.aliyun.com/zh/chatapp/user-guide/send-messages-1,2026-12-31,部分
+Alibaba Cloud ChatApp,中文人工,待核,,,待核
+Alibaba Cloud ChatApp,核验协助,提供短信或语音号码验证，企业代审另核,https://help.aliyun.com/zh/chatapp/user-guide/waba-registration-and-management,2026-12-31,部分
+Alibaba Cloud ChatApp,手机共存,待核,,,待核
+Alibaba Cloud ChatApp,多号码,发送账号可新增和管理号码，数量受账号条件限制,https://help.aliyun.com/zh/chatapp/user-guide/waba-registration-and-management,2026-12-31,条件
+Alibaba Cloud ChatApp,多品牌,待核,,,待核
+Alibaba Cloud ChatApp,Excel导入导出,可用 Excel 上传接收号码，导出另核,https://help.aliyun.com/zh/chatapp/user-guide/send-messages-1,2026-12-31,部分
+Alibaba Cloud ChatApp,模板群发,有按钮和列表模板，批量营销资格另核,https://help.aliyun.com/zh/chatapp/support/faq,2026-12-31,条件
+Alibaba Cloud ChatApp,标签,可用联系人群组组织名单，标签交集另验,https://help.aliyun.com/zh/chatapp/user-guide/group-management,2026-12-31,部分
+Alibaba Cloud ChatApp,团队权限,RAM 可按资源组授权，另验坐席会话范围,https://help.aliyun.com/zh/chatapp/use-cases/fine-grained-resource-control-using-resource-groups-9,2026-12-31,部分
+Alibaba Cloud ChatApp,AI,智能客户旅程可用自然语言编排，非自动解决率承诺,https://help.aliyun.com/zh/chatapp/product-overview/chat-flow-overview,2026-12-31,条件
+Alibaba Cloud ChatApp,CRM,统一 API 可对接 CRM，需映射回调,https://help.aliyun.com/zh/chatapp/product-overview/what-is-chatapp-message-service,2026-12-31,开发
+Alibaba Cloud ChatApp,Shopify,待核,,,待核
+Alibaba Cloud ChatApp,Meta广告,可查询点击 Facebook 或 Instagram 广告后进线的广告信息,https://help.aliyun.com/zh/chatapp/user-guide/advertising-information,2026-12-31,支持
+Alibaba Cloud ChatApp,TikTok广告,待核,,,待核
+Alibaba Cloud ChatApp,通道费,分列 WhatsApp 和 Chat App 费用,https://www.alibabacloud.com/help/en/chatapp/notice-on-the-change-of-whatsapp-billing-rules-and-the-latest-catalog-price,2026-12-31,条件
+Alibaba Cloud ChatApp,号码费,待核,,,待核
+Alibaba Cloud ChatApp,席位费,待核,,,待核
+Alibaba Cloud ChatApp,导出迁移,可从其他 BSP 转入号码，模板保留范围按迁移要求,https://help.aliyun.com/zh/chatapp/use-cases/migrate-phone-numbers-to-a-different-waba,2026-12-31,条件
+Twilio,合作身份与主体,BCP 案例中的 BSP 角色,https://customers.twilio.com/en-us/BCP,2026-12-31,条件
+Twilio,中文界面,待核,,,待核
+Twilio,中文人工,待核,,,待核
+Twilio,核验协助,自助验证号码，非企业代审,https://www.twilio.com/docs/whatsapp/self-sign-up,2026-12-31,部分
+Twilio,手机共存,Twilio 所述 App 迁入路径要求释放原号，不能继续在 App 使用该号码,https://www.twilio.com/docs/whatsapp/migrate-numbers-and-senders,2026-12-31,不支持
+Twilio,多号码,支持多个发送号码，受 WABA 上限约束,https://www.twilio.com/docs/api/errors/63104,2026-12-31,条件
+Twilio,多品牌,每个 Twilio 子账号分别对应 WABA，实际品牌隔离需验证,https://www.twilio.com/docs/whatsapp/key-concepts,2026-12-31,部分
+Twilio,Excel导入导出,待核,,,待核
+Twilio,模板群发,代码发送模板，需自建批次逻辑,https://www.twilio.com/docs/whatsapp/tutorial/send-whatsapp-notification-messages-templates,2026-12-31,开发
+Twilio,标签,待核,,,待核
+Twilio,团队权限,Flex 用户角色区分管理员与主管，需单独评估 Flex,https://static1.twilio.com/docs/flex/admin-guide/setup/flex-ui-users,2026-12-31,条件
+Twilio,AI,Flex Agent Copilot 辅助坐席，核对测试版范围,https://www.twilio.com/docs/flex/end-user-guide/copilot,2026-12-31,条件
+Twilio,CRM,Flex 有 Salesforce 集成，需配置对应许可,https://static1.twilio.com/docs/flex/admin-guide/integrations/salesforce,2026-12-31,条件
+Twilio,Shopify,待核,,,待核
+Twilio,Meta广告,入站广告回调可带点击 ID，需接收并保存,https://www.twilio.com/en-us/changelog/new--click-id--callback-parameter-for-inbound-whatsapp-messages-,2026-12-31,开发
+Twilio,TikTok广告,待核,,,待核
+Twilio,通道费,标准处理费 USD 0.005 每条，适用收发量另核,https://www.twilio.com/en-us/whatsapp/pricing,2026-12-31,条件
+Twilio,号码费,使用租赁号码时查控制台月租，自有号码另计,https://help.twilio.com/articles/223182908,2026-12-31,条件
+Twilio,席位费,Flex 可按活跃用户小时计费，与通信费分开,https://www.twilio.com/en-us/flex/pricing,2026-12-31,条件
+Twilio,导出迁移,号码迁移需按来源核对流程,https://www.twilio.com/docs/whatsapp/migrate-numbers-and-senders,2026-12-31,条件
+360dialog,合作身份与主体,厂商声明 Solution Partner,https://360dialog.com/blog/?p=3374,2026-12-31,条件
+360dialog,中文界面,待核,,,待核
+360dialog,中文人工,待核,,,待核
+360dialog,核验协助,有 Meta 企业验证指南，无代审承诺,https://docs.360dialog.com/docs/resources/meta-business-verification,2026-12-31,条件
+360dialog,手机共存,价格页列共存支持，逐号确认,https://360dialog.com/pricing,2026-12-31,条件
+360dialog,多号码,多号码受 Meta 企业资产组合额度约束,https://docs.360dialog.com/docs/resources/meta-business-manager,2026-12-31,条件
+360dialog,多品牌,Partner Hub 可管理多个客户，品牌权限需另验,https://docs.360dialog.com/partner/partner-hub/overview,2026-12-31,条件
+360dialog,Excel导入导出,待核,,,待核
+360dialog,模板群发,营销消息使用模板，批次管理界面另核,https://docs.360dialog.com/docs/resources/marketing-messages,2026-12-31,条件
+360dialog,标签,待核,,,待核
+360dialog,团队权限,客户可授权合作伙伴管理 API 密钥，不能推定坐席可见范围,https://docs.360dialog.com/partner/partner-hub/api-keys,2026-12-31,部分
+360dialog,AI,示例需另接 AI 模型和客服工作台,https://360dialog.com/blog/whatsapp-ai-human-handoff/,2026-12-31,开发
+360dialog,CRM,可通过 API 接入 CRM,https://360dialog.com/whatsapp-api,2026-12-31,开发
+360dialog,Shopify,可通过 Make 在 Shopify 发货后触发模板,https://360dialog.com/blog/make-whatsapp-integration/,2026-12-31,第三方
+360dialog,Meta广告,Webhook 的 referral 可含 source_id,https://docs.360dialog.com/docs/messaging-api/api-reference/webhooks,2026-12-31,开发
+360dialog,TikTok广告,待核,,,待核
+360dialog,通道费,Cloud API 发送营销模板另加 7%，Marketing Messages API 不收此项,https://docs.360dialog.com/docs/resources/marketing-messages,2026-12-31,条件
+360dialog,号码费,Regular 欧元月付每号 €49，另计 Meta,https://360dialog.com/pricing,2026-12-31,条件
+360dialog,席位费,待核,,,待核
+360dialog,导出迁移,部分方案列迁移协助,https://360dialog.com/pricing,2026-12-31,条件
+Wati,合作身份与主体,自述 Meta Business Partner，签约实体另核,https://www.wati.io/whatsapp-business-api/,2026-12-31,条件
+Wati,中文界面,账号与组织可选中文，人工语言另核,https://support.wati.io/en/articles/11462964-how-to-change-the-language-in-wati,2026-12-31,支持
+Wati,中文人工,待核,,,待核
+Wati,核验协助,提供 Meta 企业验证状态查询步骤,https://support.wati.io/en/articles/11463213-how-to-check-your-business-verification-status-in-meta-business-manager,2026-12-31,条件
+Wati,手机共存,共存支持受设备和账号限制,https://support.wati.io/en/articles/14818473-understanding-whatsapp-coexistence-coex-limitations,2026-12-31,条件
+Wati,多号码,高阶方案列多号码,https://www.wati.io/pricing/,2026-12-31,条件
+Wati,多品牌,单账号可连接多个号码，品牌隔离待验,https://support.wati.io/en/articles/11375155-wati-overview-features-channels-and-integrations,2026-12-31,部分
+Wati,Excel导入导出,CSV 导入，另核 Excel 原文件,https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup,2026-12-31,条件
+Wati,模板群发,引导式 WhatsApp 营销活动,https://support.wati.io/en/articles/15165095-send-your-first-whatsapp-campaign-with-guided-setup,2026-12-31,条件
+Wati,标签,可用联系人自定义属性分类，另验标签交集,https://support.wati.io/en/articles/11463439-how-to-add-and-use-contact-attributes-in-wati,2026-12-31,部分
+Wati,团队权限,团队分配可控制成员会话范围,https://support.wati.io/en/articles/11463021-how-to-create-and-manage-teams-in-wati,2026-12-31,支持
+Wati,AI,列 AI 线索筛选,https://www.wati.io/pricing/,2026-12-31,条件
+Wati,CRM,列 CRM 集成，按套餐核对,https://www.wati.io/pricing/,2026-12-31,条件
+Wati,Shopify,Shopify 部分方案需附加项,https://www.wati.io/pricing/,2026-12-31,条件
+Wati,Meta广告,列广告账号连接，点击字段待核,https://www.wati.io/pricing/,2026-12-31,部分
+Wati,TikTok广告,可连接 TikTok 点击 WhatsApp 广告并配置转化,https://support.wati.io/en/articles/13030997-how-to-connect-tiktok-click-to-whatsapp-ads-with-wati,2026-12-31,条件
+Wati,通道费,消息费用另计，按费率表及钱包余额核算,https://support.wati.io/en/articles/11462993-understanding-wati-s-pricing-structure,2026-12-31,条件
+Wati,号码费,每个额外 WhatsApp 号码需购买附加项,https://support.wati.io/en/articles/11561205-manage-multiple-whatsapp-numbers-in-a-single-wati-account,2026-12-31,条件
+Wati,席位费,含用户数和增购单价分方案,https://www.wati.io/pricing/,2026-12-31,条件
+Wati,导出迁移,支持按套餐导出聊天记录，不能据此推定可导入历史,https://support.wati.io/en/articles/11874200-how-to-export-chat-history-from-wati,2026-12-31,条件
+respond.io,合作身份与主体,自述 WhatsApp BSP 与 Meta Premier Partner,https://respond.io/whatsapp-business-api,2026-12-31,条件
+respond.io,中文界面,移动端简繁中文,https://respond.io/help/mobile-app/configuring-mobile-app-settings,2026-12-31,条件
+respond.io,中文人工,支持通话可用 AI 中文翻译，未证实中文母语坐席,https://respond.io/book-support-call,2026-12-31,部分
+respond.io,核验协助,提供 Meta 企业验证指引,https://respond.io/help/whatsapp/meta-business-verification,2026-12-31,条件
+respond.io,手机共存,提供共存配置，按号码核对资格,https://respond.io//help/whatsapp/whatsapp-business-platform-api-channel-configuration,2026-12-31,条件
+respond.io,多号码,可添加多个号码和渠道，受 Meta 限制,https://respond.io/help/whatsapp/whatsapp-business-platform-api-channel-configuration,2026-12-31,条件
+respond.io,多品牌,可按工作区拆分，完全独立运营时评估不同组织,https://respond.io/help/organization-settings/organization-overview,2026-12-31,条件
+respond.io,Excel导入导出,支持 CSV 导入,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31,部分
+respond.io,模板群发,可对导入分组广播,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31,支持
+respond.io,标签,导入标签分组,https://respond.io/help/broadcasts/import-contacts-send-whatsapp-broadcast,2026-12-31,条件
+respond.io,团队权限,可限制坐席联系人访问,https://respond.io/help/workspace-settings/users,2026-12-31,支持
+respond.io,AI,AI 可指派给成员或团队,https://respond.io/help/ai-skills/ai-skill-assign-to-agent-or-team,2026-12-31,条件
+respond.io,CRM,列 HubSpot 和 Salesforce,https://respond.io/help/quick-start/what-is-respondio,2026-12-31,条件
+respond.io,Shopify,主题安装聊天组件,https://respond.io/integrations/shopify,2026-12-31,条件
+respond.io,Meta广告,Meta 点击聊天广告可触发工作流,https://respond.io/help/workflows/workflow-triggers,2026-12-31,条件
+respond.io,TikTok广告,待核,,,待核
+respond.io,通道费,官方说明 WhatsApp 费率不加价，软件订阅另计,https://respond.io/faqs/how-much-does-whatsapp-business-api-cost-and-are-there-any-hidden-charges,2026-12-31,支持
+respond.io,号码费,待核,,,待核
+respond.io,席位费,额外用户按月计,https://respond.io/pricing,2026-12-31,条件
+respond.io,导出迁移,联系人可导出，核对角色,https://respond.io/help/contacts/contacts-overview,2026-12-31,条件
+HubSpot,合作身份与主体,待核,,,待核
+HubSpot,中文界面,官方列简繁中文，部分新功能可能延后,https://knowledge.hubspot.com/help-and-resources/hubspot-language-offerings,2026-12-31,支持
+HubSpot,中文人工,官方支持文章列出的聊天和邮件语言未列中文，另核当地服务,https://knowledge.hubspot.com/help-and-resources/get-help-with-hubspot,2026-12-31,条件
+HubSpot,核验协助,WhatsApp 接入列 Meta 验证要求，企业代审另核,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31,部分
+HubSpot,手机共存,有 App 共存路径，核对账号资格,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31,条件
+HubSpot,多号码,单 WABA 关联号码有上限,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31,条件
+HubSpot,多品牌,可关联品牌资产，不保证不同品牌会话隔离,https://knowledge.hubspot.com/branding/associate-assets-with-brands,2026-12-31,条件
+HubSpot,Excel导入导出,可导入 CSV 和 XLSX 或 XLS 联系人文件,https://knowledge.hubspot.com/import-and-export/import-contacts-quick-import,2026-12-31,支持
+HubSpot,模板群发,工作流可发 WhatsApp 消息，另核模板与套餐，非批量额度承诺,https://knowledge.hubspot.com/send-whatsapp-messages-in-hubspot,2026-12-31,条件
+HubSpot,标签,可按过滤条件维护联系人分群，非通用标签承诺,https://knowledge.hubspot.com/segments/edit-or-delete-lists,2026-12-31,部分
+HubSpot,团队权限,可指定查看收件箱的用户和团队,https://knowledge.hubspot.com/account-security/limit-access-to-your-hubspot-assets,2026-12-31,支持
+HubSpot,AI,Customer Agent 可部署到 WhatsApp,https://knowledge.hubspot.com/customer-agent/deploy-the-customer-agent-to-channels,2026-12-31,条件
+HubSpot,CRM,收件箱可回复 WhatsApp,https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox,2026-12-31,支持
+HubSpot,Shopify,Shopify Data Sync 需连接商店并配置同步,https://knowledge.hubspot.com/integrations/connect-hubspot-and-shopify-via-data-sync,2026-12-31,条件
+HubSpot,Meta广告,Facebook 线索广告可同步联系人，另核 CTWA 字段,https://knowledge.hubspot.com/ads/facebook-lead-ads-faq,2026-12-31,部分
+HubSpot,TikTok广告,可连接 TikTok 广告账户，非 WhatsApp 点击级归因保证,https://knowledge.hubspot.com/ads/connect-your-tiktok-ad-account-to-hubspot,2026-12-31,部分
+HubSpot,通道费,有 WhatsApp 消息额度扩展包，另核消息处理费,https://legal.hubspot.com/hubspot-product-and-services-catalog,2026-12-31,部分
+HubSpot,号码费,待核,,,待核
+HubSpot,席位费,按订阅分配席位，先核对所需权限,https://knowledge.hubspot.com/account-management/manage-seats,2026-12-31,条件
+HubSpot,导出迁移,可导出联系人等记录,https://knowledge.hubspot.com/import-and-export/export-records,2026-12-31,支持
+Chatwoot,合作身份与主体,待核,,,待核
+Chatwoot,中文界面,待核,,,待核
+Chatwoot,中文人工,待核,,,待核
+Chatwoot,核验协助,有企业验证状态排障说明，不含代审承诺,https://www.chatwoot.com/hc/user-guide/articles/1768986869-common-whats_app-issues-and-how-to-fix-them,2026-12-31,部分
+Chatwoot,手机共存,支持符合条件的 App 共存接入,https://app.chatwoot.com/hc/user-guide/articles/1791465157-2-choose-how-to-connect-whats_app,2026-12-31,条件
+Chatwoot,多号码,同一账号可添加多个 WhatsApp 号码收件箱,https://app.chatwoot.com/hc/user-guide/articles/1677492191-adding-inboxes,2026-12-31,支持
+Chatwoot,多品牌,移动端可切换多个账号，品牌间数据边界另验,https://www.chatwoot.com/mobile-apps,2026-12-31,部分
+Chatwoot,Excel导入导出,可用 CSV 导入联系人,https://www.chatwoot.com/hc/user-guide/articles/1677498364-understanding-contacts,2026-12-31,部分
+Chatwoot,模板群发,可用模板发起 WhatsApp 营销活动,https://www.chatwoot.com/blog/whatsapp-campaigns,2026-12-31,条件
+Chatwoot,标签,标签可组织联系人和会话,https://www.chatwoot.com/features/labels,2026-12-31,支持
+Chatwoot,团队权限,自定义角色区分参与会话权限,https://www.chatwoot.com/hc/user-guide/articles/1741923706-manage-team-access-control-with-flexible-role_based-permissions,2026-12-31,条件
+Chatwoot,AI,Captain 助手，按部署方式和套餐核对,https://www.chatwoot.com/hc/user-guide/articles/1738101283-captain-_-introduction,2026-12-31,条件
+Chatwoot,CRM,内置 CRM 工作区可从联系人档案发起对话，外部同步另核,https://www.chatwoot.com/product/crm-workspace,2026-12-31,支持
+Chatwoot,Shopify,连接 Shopify 商店后在客服工作区查看业务资料,https://www.chatwoot.com/hc/user-guide/articles/1742395545-how-to-track-orders-with-shopify-integration,2026-12-31,条件
+Chatwoot,Meta广告,点击 WhatsApp 广告后会话可能显示广告预览,https://www.chatwoot.com/blog/whatsapp-ad-previews-flows,2026-12-31,条件
+Chatwoot,TikTok广告,待核,,,待核
+Chatwoot,通道费,产品页声明不加价，另核 Meta 和软件费用,https://www.chatwoot.com/features/whatsapp-for-business,2026-12-31,支持
+Chatwoot,号码费,待核,,,待核
+Chatwoot,席位费,云方案按坐席计,https://www.chatwoot.com/pricing/,2026-12-31,条件
+Chatwoot,导出迁移,提供联系人导出功能,https://www.chatwoot.com/blog/v2-18,2026-12-31,支持
+Brevo,合作身份与主体,迁移说明以 Brevo 为接收 BSP，合同主体另核,https://help.brevo.com/hc/en-us/articles/7516552096786-Migrate-from-one-Business-Solution-Provider-to-Brevo-to-use-WhatsApp-features,2026-12-31,条件
+Brevo,中文界面,官方列出的六种账户界面语言未列中文,https://help.brevo.com/hc/en-us/articles/6961371487762-Change-the-language-of-your-Brevo-account,2026-12-31,部分
+Brevo,中文人工,官方列出的支持语言未列中文,https://help.brevo.com/hc/en-us/articles/360020434360-Contact-the-support-team,2026-12-31,部分
+Brevo,核验协助,提供 WhatsApp 企业账号验证指引,https://help.brevo.com/hc/en-us/articles/5114947280786-Part-2-Verify-your-WhatsApp-Business-account,2026-12-31,条件
+Brevo,手机共存,所引标准注册流程不允许沿用在用 App 账号并行使用,https://help.brevo.com/hc/en-us/articles/7516664855186-Can-I-use-the-same-number-for-WhatsApp-Business-Platform-and-a-regular-WhatsApp-account,2026-12-31,不支持
+Brevo,多号码,支持向 WABA 添加多个号码,https://help.brevo.com/hc/en-us/articles/5726755315090-Add-multiple-phone-numbers-to-your-WhatsApp-Business-Account,2026-12-31,条件
+Brevo,多品牌,经典管理后台可分子账号，具体套餐另核,https://help.brevo.com/hc/en-us/articles/9003097317138-Classic-Admin-account-What-is-sub-accounts-management,2026-12-31,条件
+Brevo,Excel导入导出,可制作 CSV 导入联系人,https://help.brevo.com/hc/en-us/articles/208729849-Create-a-file-to-import-your-contacts,2026-12-31,条件
+Brevo,模板群发,模板获批后可排期,https://help.brevo.com/hc/en-us/articles/4416169133074-Send-a-WhatsApp-campaign,2026-12-31,条件
+Brevo,标签,支持动态分群，另核 WhatsApp 受众选择,https://help.brevo.com/hc/en-us/articles/8423408941330-Use-segments-contact-management-email-campaigns-automations,2026-12-31,部分
+Brevo,团队权限,可按用户设置权限，另验联系人查看范围,https://help.brevo.com/hc/en-us/articles/360001079439-Add-users-and-assign-permissions-in-Brevo,2026-12-31,条件
+Brevo,AI,Aura 辅助营销内容生成，非 WhatsApp 自动接待承诺,https://help.brevo.com/hc/en-us/articles/11994642550674-Generate-marketing-content-with-Aura-Brevo-s-AI-powered-assistant,2026-12-31,条件
+Brevo,CRM,Deals 用于跟进商机和销售管道,https://help.brevo.com/hc/en-us/articles/16896790383762-Getting-started-with-Deals,2026-12-31,支持
+Brevo,Shopify,提供 Shopify 插件，另验订单事件范围,https://help.brevo.com/hc/en-us/articles/208739189-Connect-your-website-or-another-platform-to-Brevo,2026-12-31,条件
+Brevo,Meta广告,可通过 LeadSync 同步 Facebook 表单线索,https://help.brevo.com/hc/en-us/articles/360002281779-Integrating-LeadSync-with-Brevo,2026-12-31,第三方
+Brevo,TikTok广告,TikTok Ads 集成可同步受众，另验点击到 WhatsApp,https://help.brevo.com/hc/en-us/articles/35609817973394-TikTok-Ads-integration-by-Brevo-Sync-Brevo-segments-to-TikTok-custom-audiences,2026-12-31,部分
+Brevo,通道费,部分套餐可增购 WhatsApp 预付额度,https://help.brevo.com/hc/en-us/articles/4409354969746-Customize-your-plan-with-add-ons,2026-12-31,条件
+Brevo,号码费,待核,,,待核
+Brevo,席位费,席位成本按账户与套餐变化,https://help.brevo.com/hc/en-us/articles/360001079439-Add-users-and-assign-permissions-in-Brevo,2026-12-31,条件
+Brevo,导出迁移,可导出 CSV 联系人,https://help.brevo.com/hc/en-us/articles/5310065850642-Export-your-contacts-from-Brevo,2026-12-31,支持
+SleekFlow,合作身份与主体,接入帮助自述 BSP，签约主体另核,https://help.sleekflow.io/en_US/whatsapp/connecting-your-whatsapp-business-api-account,2026-12-31,条件
+SleekFlow,中文界面,待核,,,待核
+SleekFlow,中文人工,待核,,,待核
+SleekFlow,核验协助,有 Meta 企业验证状态和限制排查指引,https://help.sleekflow.io/en_US/whatsapp/troubleshoot-whatsapp-business-connection-issues,2026-12-31,部分
+SleekFlow,手机共存,提供 WhatsApp App 共存，按账号核验,https://help.sleekflow.io/en_US/whatsapp/whatsapp-coexistence,2026-12-31,条件
+SleekFlow,多号码,连接额度按套餐，核对包含的 WhatsApp 通道数,https://help.sleekflow.io/en_US/connecting-your-whatsapp-business-api-account-with-a-free-number,2026-12-31,条件
+SleekFlow,多品牌,可为不同品牌建立独立工作区,https://help.sleekflow.io/en_US/managing-multiple-workspace-in-sleekflow,2026-12-31,支持
+SleekFlow,Excel导入导出,可导入 CSV 与 XLSX 联系人,https://help.sleekflow.io/en_US/buat-kontak-di-sleekflow,2026-12-31,支持
+SleekFlow,模板群发,移动端管理广播,https://help.sleekflow.io/en_US/sleekflow-mobile-app/manage-broadcasts-on-sleekflow-mobile,2026-12-31,条件
+SleekFlow,标签,联系人标签可作快速标记,https://help.sleekflow.io/contact-management/contact-lists,2026-12-31,支持
+SleekFlow,团队权限,角色访问控制按地区与套餐核对，参考新加坡报价,https://sleekflow.io/en-sg/pricing,2026-12-31,条件
+SleekFlow,AI,AI Agent 能力和 API 集成按套餐区分,https://sleekflow.io/en-sg/pricing,2026-12-31,条件
+SleekFlow,CRM,可连接 HubSpot，需配置同步,https://help.sleekflow.io/en_US/hubspot-integration,2026-12-31,条件
+SleekFlow,Shopify,价格页列 Shopify 相关功能，订单写入需另验,https://sleekflow.io/en-sg/pricing,2026-12-31,条件
+SleekFlow,Meta广告,点击 WhatsApp 广告可触发互动流程,https://help.sleekflow.io/en_US/configuring-interaction-trigger-nodes,2026-12-31,条件
+SleekFlow,TikTok广告,TikTok 消息广告可接入，核对地区和目标渠道,https://help.sleekflow.io/en_US/tiktok-messaging-ads-integration,2026-12-31,部分
+SleekFlow,通道费,按送达、市场与类别核算 Meta 费用，平台加价另核,https://help.sleekflow.io/pricing,2026-12-31,部分
+SleekFlow,号码费,所列免费号码接入路径标准连接费每号每月等值 15 美元，核对套餐豁免,https://help.sleekflow.io/en_US/connecting-your-whatsapp-business-api-account-with-a-free-number,2026-12-31,条件
+SleekFlow,席位费,新加坡套餐含不同数量席位，超额另核,https://sleekflow.io/en-sg/pricing,2026-12-31,条件
+SleekFlow,导出迁移,可将联系人列表导出至 CSV,https://help.sleekflow.io/contact-management/contact-lists,2026-12-31,支持

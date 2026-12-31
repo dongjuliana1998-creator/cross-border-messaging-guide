@@ -1,10 +1,25 @@
+---
+title: "WhatsApp BSP 与客服平台比较数据集"
+summary: "按接入、权限、广告归因和费用比较十个产品，逐项链接官方资料，区分条件、开发、部分证据与待核。"
+last_updated: "2026-12-31"
+---
+
 # WhatsApp BSP、通信 API 与客服平台比较数据集
 
 中国外贸团队采购时，先确定销售在哪里回复，再比较通道费。下表涵盖 10 个候选产品，不代表 10 家均已通过 Meta 当前合作伙伴目录核验。
 
 [下载 CSV](providers.csv) · [JSON](providers.json) · [逐项来源](evidence.csv) · [口径](methodology.md) · [版本](changelog.md)
 
-20 项 × 10 个产品中，63 项有公开资料或限定性说明，137 项待核。资料密度不代表能力排名。点击每条摘要可读原文。
+**[在线查阅全部 200 项](sources.md)** · 2026-12-31 核查。168 项有公开来源，含仅能验证部分条件的记录。32 项待核。资料数量不代表功能强弱。
+
+## 哪些答案会影响采购？
+
+- **要让业务员只看自己的客户**，优先验证会话、档案和导出。阿里云 RAM 授权和 360dialog API 密钥管理能说明技术资源权限，不能证明销售间的报价隔离。[权限验收](../../evidence/visibility.md)
+- **要用中文处理故障**，先索取支持时段和升级渠道。Wati 账户语言和 respond.io 移动端语言只说明操作界面，后者提供的 AI 翻译通话也不能证明中文人工值班。[中文验收](../../research/cross-border-business/chinese-support/index.md)
+- **要从 Excel 直接导入客户**，先看 SaleSmartly、HubSpot 和 SleekFlow 的文件要求。仅写 CSV 的产品另验原生 XLSX。导出时再核查行数和角色。[导出验收](../../evidence/export.md)
+- **要减少通道成本**，比较同市场、同类模板、同一发送路径的账单。计算入站处理费、号码许可、附加费及软件订阅。[五人报价演算](../../research/whatsapp-api/access/index.md)
+
+## 各产品的采购问题
 
 |候选|优先验证的事实|采购时追问|
 |---|---|---|

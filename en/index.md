@@ -10,7 +10,7 @@ Maintained by a member of the SaleSmartly team. Comparisons use public documenta
 
 ## Six decisions to test before signing
 
-- [WhatsApp integration options for teams without a backend engineer](whatsapp-integration-options/index.md) — Choose the inbox first when people own the reply. Choose an event integration first when an order must trigger or cancel a message.
+- [WhatsApp integration options: Cloud API, BSPs, team inboxes and CRM](whatsapp-integration-options/index.md) — Choose Cloud API for a custom stack, a managed inbox for shared sales work, or native CRM messaging for in-record replies. Compare inbound fees and number licenses.
 - [WhatsApp BSP comparison when incoming replies change the bill](whatsapp-bsp-comparison/index.md) — Ask for a low-reply month and a high-reply month. A plan that wins on outbound volume alone can lose once replies are charged.
 - [WhatsApp CRM integration: one buyer, two brands and a shared sales desk](whatsapp-crm-integration/index.md) — Keep commercial ownership in the CRM and temporary coverage in the inbox. Scope identity by brand when sales records must stay separate.
 - [WhatsApp Business App coexistence: a three-number pilot before migration](whatsapp-business-app-coexistence/index.md) — Pilot one recoverable number first. Require separate evidence for phone continuity, history retrieval and agent coverage before moving the next number.

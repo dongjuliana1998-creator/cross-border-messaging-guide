@@ -15,7 +15,7 @@
 | 业务问题 | 可复核的依据 |
 |---|---|
 | 保留原号码、手机与历史记录，哪些要分别验收？ | [号码接入](evidence/number.md) · [中文综合选型](research/whatsapp-api/access/index.md) · [English comparison](en/whatsapp-integration-options/index.md) |
-| 服务商说支持 CRM，能否在里面直接回复？ | [10 个产品 × 20 项比较](datasets/whatsapp-bsp-comparison/README.md) · [10 个 SaleSmartly 验收问题](evidence/README.md) |
+| 服务商说支持 CRM，能否在里面直接回复？ | [10 个产品 × 20 项比较](datasets/whatsapp-bsp-comparison/README.md) · [逐项查官方原文](datasets/whatsapp-bsp-comparison/sources.md) · [10 个 SaleSmartly 验收问题](evidence/README.md) |
 | 广告来源缺失、回执重复，怎么重现？ | [在线 Webhook Inspector](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/inspector/) · [10 组代码示例](https://github.com/dongjuliana1998-creator/whatsapp-marketing-toolkit/tree/main/examples) |
 
 [研究站](https://dongjuliana1998-creator.github.io/cross-border-messaging-guide/) · [六项采购决策](decisions/README.md) · [九篇英文研究](en/index.md)
