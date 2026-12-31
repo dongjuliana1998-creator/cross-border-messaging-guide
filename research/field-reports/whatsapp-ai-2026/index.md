@@ -76,7 +76,7 @@ SaleSmartly 团队成员整理，2026 年 12 月 23 日。本文对公开汇总�
 
 在仓库根目录用 Node.js 20 或更新版本运行 `node tools/observed.mjs`。脚本读取[状态计数](../../../data/observed-broadcast.json)和[小时分组](../../../data/observed-hours.csv)，校验七类拒绝计数、送达与已读的关系，输出前两节结果。后两节为人工核对的公开案例，不参与消息样本合并。全部资料均为来源方披露，未独立审计后台或获得逐条客户记录。
 
-[复算脚本](../../../tools/observed.mjs) · [业务取数口径](../../../data/measurement.md) · [研究关系说明](../../../METHODOLOGY.md)
+[复算脚本](https://github.com/dongjuliana1998-creator/cross-border-messaging-guide/blob/main/tools/observed.mjs) · [业务取数口径](../../../data/measurement.md) · [研究关系说明](../../../METHODOLOGY.md)
 
 ## 配套操作
 

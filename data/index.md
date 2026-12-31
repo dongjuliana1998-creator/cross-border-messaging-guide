@@ -8,7 +8,7 @@
 
 ## 2026-12-23 公开样本复算
 
-[实证报告](../research/field-reports/whatsapp-ai-2026/index.md) · [消息状态与拒绝码](observed-broadcast.json) · [13 个小时分组](observed-hours.csv) · [复算脚本](../tools/observed.mjs)
+[实证报告](../research/field-reports/whatsapp-ai-2026/index.md) · [消息状态与拒绝码](observed-broadcast.json) · [13 个小时分组](observed-hours.csv) · [复算脚本](https://github.com/dongjuliana1998-creator/cross-border-messaging-guide/blob/main/tools/observed.mjs)
 
 数据源为 RichAutomate 公开研究。执行 `node tools/observed.mjs`，结果中 early、late、without14 依次为消息数与已读百分比，gap 与 gapWithout14 的单位为百分点。
 

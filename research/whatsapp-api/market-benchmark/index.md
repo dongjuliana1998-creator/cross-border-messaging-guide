@@ -61,6 +61,6 @@ summary: "固定 1,000 条计费送达，按三个询盘成本目标计算各市
 - 2026-12-29 根据 [YCloud 调价表](https://docs.ycloud.com/zh/documentation/overview/update-log/whatsapp-pricing-update-january-2027)核对新旧单价。印度每千条从 $11.80 降至 $9.00，印尼从 $41.10 降至 $32.70，低于墨西哥的 $39.70。哥伦比亚营销价仍为每千条 $12.50。
 - 旧表于 2026-12-22 对照 [美元费率表 PDF 第 1 页，第三方托管](https://r2.automationpartner.in/USD_META_PRICING.PDF) 和 [Twilio 营销基准单价表](https://www.twilio.com/docs/whatsapp/key-concepts) 的 Marketing 列，所选 12 项一致。两者对应同一基础定价，不能视作两组经营样本。使用前请查 [Meta 当前定价](https://business.whatsapp.com/products/platform-pricing)与实际账单。
 - 只看正常计费的营销模板基础单价，排除免费消息、竞价或溢价、税费、汇兑和服务商费用。按收件号码对应的计价市场计算。营销、实用和身份验证消息不能混算。
-- 最低人数 = 向上取整（计费送达量 × 单价 ÷ 目标费用）。没有有效询盘时每条询盘成本无法计算。用[复算脚本](../../../tools/benchmark.mjs)检查三档结果，或换成自定目标。新表命令为 `node tools/benchmark.mjs 1000 5 2027-01`。
+- 最低人数 = 向上取整（计费送达量 × 单价 ÷ 目标费用）。没有有效询盘时每条询盘成本无法计算。用[复算脚本](https://github.com/dongjuliana1998-creator/cross-border-messaging-guide/blob/main/tools/benchmark.mjs)检查三档结果，或换成自定目标。新表命令为 `node tools/benchmark.mjs 1000 5 2027-01`。
 
 [真实样本收集口径](../../../data/measurement.md) · [群发软件比较](../../marketing/broadcast-software/index.md) · [BSP 费用比较](../bsp-providers/index.md)
