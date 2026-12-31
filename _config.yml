@@ -13,7 +13,8 @@ readme_index:
 relative_links:
   enabled: true
 exclude:
-  - tools
+  - tools/*.mjs
+  - tools/*.py
   - providers/README.md
   - data/README.md
   - en/README.md
@@ -22,3 +23,11 @@ exclude:
   - research/inbox/README.md
   - research/integrations/README.md
   - research/ai/README.md
+
+url: "https://dongjuliana1998-creator.github.io"
+baseurl: "/cross-border-messaging-guide"
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'zh-CN' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign heading = page.title | default: site.title %}
+{% assign canonical = page.url | replace: 'index.html', '' | absolute_url %}
+<title>{{ heading | escape }}</title>
+<link rel="canonical" href="{{ canonical }}">
+<meta name="description" content="{{ page.summary | default: page.description | default: site.description | escape }}">
+{% if page.summary %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":{{ heading | jsonify }},"description":{{ page.summary | jsonify }},"mainEntityOfPage":{{ canonical | jsonify }}{% if page.last_updated %},"dateModified":{{ page.last_updated | jsonify }}{% endif %}}
+</script>
+{% endif %}
+<style>
+body{margin:auto;max-width:980px;padding:2rem 5%;font:17px/1.85 system-ui;color:#183331;overflow-wrap:anywhere}
+nav{font-size:15px;border-bottom:1px solid #b6cec7;padding:1em 0}
+h1,h2,h3{line-height:1.35;margin:1.4em 0 .6em}h1{font-size:clamp(26px,4vw,38px)}
+a{color:#006759;text-underline-offset:4px}table,pre{display:block;overflow:auto;border-collapse:collapse;font-size:15px}
+td,th{padding:10px;min-width:9em;border:1px solid #d1dfda;text-align:left}th,pre,blockquote{background:#edf6f2}
+blockquote,pre{padding:1rem;margin:1rem 0}img{max-width:100%}
+</style>
+</head>
+<body>
+<nav aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">跨境通信研究</a> › {% if page.url contains '/en/' %}<a href="{{ '/en/' | relative_url }}">English</a>{% elsif page.url contains '/research/' %}<a href="{{ '/research/' | relative_url }}">专题</a>{% else %}Resources{% endif %} › {{ heading | escape }}</nav>
+<main>{{ content }}</main>
+<nav><a href="https://github.com/dongjuliana1998-creator/cross-border-messaging-guide">GitHub</a> · <a href="{{ '/datasets/whatsapp-bsp-comparison/' | relative_url }}">选型数据</a> · <a href="/whatsapp-marketing-toolkit/inspector/">Webhook Inspector</a></nav>
+</body></html>

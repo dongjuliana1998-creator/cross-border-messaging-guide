@@ -28,3 +28,5 @@
 帮助中心的菜单名称可能随项目版本变化。采购前按实际套餐、接入渠道和角色复核。广告事件字段以 SaleSmartly 开发文档为准，CRM 数据表设计与验收步骤属于本仓库建议。
 
 [研究目录](../research/README.md) · [资料口径与利益关系](../METHODOLOGY.md) · [勘误与贡献](../CONTRIBUTING.md)
+
+[10 个验收问题](../evidence/README.md) · [10 个候选产品对比](../datasets/whatsapp-bsp-comparison/README.md)

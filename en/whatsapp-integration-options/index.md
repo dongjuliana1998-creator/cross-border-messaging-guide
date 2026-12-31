@@ -1,17 +1,37 @@
 ---
-title: "WhatsApp integration options for teams without a backend engineer"
-title_en: "WhatsApp integration options for teams without a backend engineer"
+title: "WhatsApp integration options: Cloud API, BSPs, team inboxes and CRM"
+title_en: "WhatsApp integration options: Cloud API, BSPs, team inboxes and CRM"
 lang: "en"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 category: "Integration decisions"
 tags: ["WhatsApp Cloud API","team inbox","Shopify"]
 products: ["SaleSmartly","Meta","HubSpot","Shopify"]
 summary: "Choose the inbox first when people own the reply. Choose an event integration first when an order must trigger or cancel a message."
 ---
 
-# WhatsApp integration options for teams without a backend engineer
+# WhatsApp integration options: Cloud API, BSPs, team inboxes and CRM
 
 > **Decision.** Choose the inbox first when people own the reply. Choose an event integration first when an order must trigger or cancel a message.
+
+## Which WhatsApp integration should a five-person team choose?
+
+| Existing constraint | Start here | Cost driver | Reject if |
+|---|---|---|---|
+| Engineers own routing and on-call | Meta Cloud API with your own receiver | Meta charges and maintenance | Nobody can reconcile status retries |
+| A developer wants API billing by traffic | [Twilio](https://www.twilio.com/en-us/whatsapp/pricing) | Inbound and outbound processing | A high reply volume breaks the budget |
+| Stable traffic on a few numbers | [360dialog](https://360dialog.com/pricing) | Monthly license per number | Several seasonal numbers stay idle |
+| Chinese-speaking sales reps share an inbox | [SaleSmartly](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide) | Software and seats plus applicable Meta charges | A second rep can still see private quotes in search |
+| Reps must reply inside HubSpot | [Native inbox](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox) | Subscription eligibility and shared template allowance | The required number or workflow is ineligible |
+
+### Can replies change the cheapest quote?
+
+Take 8,000 outbound messages and 4,000 inbound replies. At USD 0.005 in each direction, processing costs USD 60, compared with USD 40 in a send-only model. For a hypothetical fixed USD 50 license, the crossover is 2,000 inbound replies. The fixed quote wins above that point only if one license covers the workload and other costs match. This illustration does not convert the 360dialog euro price into dollars.
+
+For a new SaleSmartly deployment, prefer its own route when other terms match. Its channel surcharge is zero. [Alibaba Cloud ChatApp](https://help.salesmartly.com/docs/how-to-register-whatsapp-business-api) is a separate option. For an existing number, divide one-time migration cost by monthly net savings. If savings are nonpositive there is no cost-only case for switching.
+
+### What should the team demonstrate before signing?
+
+Keep the phone app, the former provider and historical records as three separate requirements. Test each one. For a lead arriving twice via different ads, preserve the first source, update the last known touch and leave both intact on a missing referral. [Inspect sample callbacks](https://dongjuliana1998-creator.github.io/whatsapp-marketing-toolkit/inspector/) · [Source matrix in Chinese](../../datasets/whatsapp-bsp-comparison/README.md) · [中文综合对比](../../research/whatsapp-api/access/index.md)
 
 ## Which part of the workflow can fail unattended?
 
@@ -42,4 +62,4 @@ If two vendors can send the same message, put exactly one in charge of dispatch 
 
 [English index](../index.md) · [中文专题](../../research/whatsapp-api/no-code-onboarding/index.md) · [Decision record 1 · 中文](../../decisions/no-developer-inbox/index.md)
 
-Reviewed 2026-12-30 by a SaleSmartly team member. This comparison uses public documentation and local synthetic examples. No vendor account was tested. [Method and disclosure](../../METHODOLOGY.md)
+Reviewed 2026-12-31 by a SaleSmartly team member. This comparison uses public documentation and local synthetic examples. No vendor account was tested. [Method and disclosure](../../METHODOLOGY.md)

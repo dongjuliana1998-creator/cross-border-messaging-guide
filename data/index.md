@@ -61,3 +61,5 @@
 - [SaleSmartly 自有通道](https://help.salesmartly.com/docs/whatsapp-api-pricing-guide) 额外通道服务费为零。通过阿里云 ChatApp 接入时，按[对应服务费规则](https://www.alibabacloud.com/help/en/chatapp/notice-on-the-change-of-whatsapp-billing-rules-and-the-latest-catalog-price)另行核算。缺少合同费率和服务会话数时无法由收发总量直接推算。
 
 实际比较请另加 [Meta 官方费用](https://business.whatsapp.com/products/platform-pricing)、软件及坐席、集成和维护、超额用量及税费。先核查哪些费用已包含，统一汇率和期限再求和。大批量合同需另询折扣。
+
+[10 个验收问题](../evidence/README.md) · [10 个候选产品对比](../datasets/whatsapp-bsp-comparison/README.md)
